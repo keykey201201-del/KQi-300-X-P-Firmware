@@ -29,6 +29,8 @@ Wer die separate Test-App **NIU Patch 5** (`com.niu.patchv5`) verwendet: zuerst 
 
 ## Firmware Analyse im Überblick
 
+**Vollständiges experimentelles Analysepaket:** [ZIP mit DE/EU/US-Originalen, dekodierten Nutzdaten und Rückkodierungswerkzeug](300X/decoded/NIU_300X_Analysepaket_2026-11-29.zip), [Prüfsumme](300X/decoded/SHA256SUMS.txt) und [verständliche Anleitung](docs/firmware-codec.md). Gleich lange geänderte Nutzdaten können einschließlich der beobachteten Vorspann-Wortsumme neu kodiert werden. **Ihre Annahme durch das Fahrzeug ist nicht nachgewiesen; es wurde kein Scooter aktualisiert.**
+
 Im normalen schnellen Fahrmodus beträgt der maximale interne Geschwindigkeitssollwert **3560 für DE, 4160 für EU und 6288 für US**. Die eigene Telemetrieumrechnung bildet diese auf **21,7 / 25,4 / 38,4 km/h** ab. Die nominellen Custom-Grenzen sind **20,0 / 25,0 / 38,0 km/h**; DE verwendet eine zusätzliche Korrektur. Ein Nutzer berichtete etwa 21 km/h DE und 38 km/h US. Unabhängige Fahr- oder GPS-Messprotokolle, insbesondere für EU, liegen nicht vor.
 
 ## Firmware und Update Links
@@ -51,6 +53,7 @@ Die JSON-Dateien beschreiben ausschließlich `FOC`. Dateigrößen und MD5-Werte 
 
 | Thema | Dokumentation |
 |---|---|
+| Dekodieren, Rückkodieren und beobachtete Vorspann-Prüfsumme | [Codec und verständliche Anleitung](docs/firmware-codec.md) |
 | Aufbau, Kodierung, Versionen und Byteunterschiede | [Firmwarevergleich](docs/firmware-comparison.md) |
 | Begrenzungsstellen, Dateioffsets und Reglerpfad | [Geschwindigkeitsbegrenzung](docs/speed-limits.md) |
 | EU-Codeanalyse und Vergleich mit DE und US | [EU-Firmware](docs/eu-speed-limits.md) |

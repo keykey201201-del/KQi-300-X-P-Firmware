@@ -30,6 +30,11 @@ jobs:
         run: python analysis/scripts/analyze.py
       - name: Normalize and align firmware payloads
         run: python analysis/scripts/decode_compare.py
+      - name: Inspect known header fields and test offline repacking
+        run: |
+          python analysis/scripts/inspect_firmware_header.py
+          python analysis/scripts/test_firmware_codec.py
+          python analysis/scripts/build_decoded_package.py analysis/generated/codec-package
       - name: Execute original limit routines
         run: python analysis/scripts/emulate_limits.py
       - name: Reproduce disassembly

@@ -29,7 +29,7 @@ DE: K = 0x0002FC23
 EU: K = 0x0007154A
 ```
 
-Die Konstanten wurden aus wiederholten Vektortabelleneinträgen abgeleitet. Plausibler ARM-Thumb-Startcode, eine konsistente Vektortabelle und die Versionskennungen stützen die Normalisierung. Erneutes Addieren stellt jedes analysierte Nutzdatenbyte exakt wieder her. Die genaue Funktion des Vorspanns und ein mögliches Signaturformat wurden damit nicht bestimmt.
+Die Konstanten wurden aus wiederholten Vektortabelleneinträgen abgeleitet. Plausibler ARM-Thumb-Startcode, eine konsistente Vektortabelle und die Versionskennungen stützen die Normalisierung. Erneutes Addieren stellt jedes analysierte Nutzdatenbyte exakt wieder her. Ergänzend wurden am 29.11.2026 im Vorspann jeder Datei die Nutzdatenlänge, K und die exakte Summe der dekodierten Little-Endian-32-Bit-Wörter modulo 2³² gefunden; diese drei Werte sind dort Big Endian gespeichert. Das [Codec-Werkzeug](firmware-codec.md) kann gleich lange geänderte Nutzdaten kodieren und diese Wortsumme aktualisieren. Weitere Vorspannfelder, ein mögliches Signaturformat und die Annahme geänderter Dateien durch das Fahrzeug wurden nicht bestimmt.
 
 Beispiel: Das Wort bei Dateioffset `0x410` ist in US `0x000C2F3F`, in DE `0x0002FC23`. Nach der jeweiligen Subtraktion ergeben beide null.
 

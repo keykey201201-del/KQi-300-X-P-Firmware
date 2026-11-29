@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import struct
+import zipfile
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -36,6 +37,30 @@ def main():
         assert hashlib.sha256(data).hexdigest() == identity['sha256']
         assert hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest() == identity['git_blob_sha1']
         print(f'{region}: original binary, descriptor size, hashes and canonical URL verified')
+    package_root = ROOT / '300X/decoded'
+    expected, package_name = (package_root/'SHA256SUMS.txt').read_text().strip().split('  ', 1)
+    package = package_root/package_name
+    assert hashlib.sha256(package.read_bytes()).hexdigest() == expected
+    with zipfile.ZipFile(package) as archive:
+        assert archive.testzip() is None
+        names = archive.namelist()
+        assert len(names) == len(set(names)) == 31
+        assert all(not n.startswith('/') and '..' not in n.split('/') for n in names)
+        inner = archive.read('SHA256SUMS.txt').decode().splitlines()
+        assert {line.split('  ', 1)[1] for line in inner} == set(names)-{'SHA256SUMS.txt'}
+        for line in inner:
+            digest, name = line.split('  ', 1)
+            assert hashlib.sha256(archive.read(name)).hexdigest() == digest
+        meta = json.loads((ROOT/'analysis/results/normalized-comparison.json').read_text())['files']
+        for identity in manifest['firmware_files']:
+            region = identity['region']
+            name = Path(identity['path']).name
+            assert archive.read(f'{region}/{name}') == (ROOT/identity['path']).read_bytes()
+            assert hashlib.sha256(archive.read(f'{region}/payload_decoded.analysis.dat')).hexdigest() == meta[region]['normalized_sha256']
+        for name in ['firmware_codec.py', 'test_firmware_codec.py', 'decode_300x.py']:
+            assert archive.read(name) == (ROOT/'analysis/scripts'/name).read_bytes()
+        assert archive.read('Liesmich.md') == (ROOT/'docs/firmware-codec.md').read_bytes()
+    print('Complete decoded ZIP: archive hash, all inner hashes, originals, payloads, scripts and guide verified')
     image_root = ROOT / 'docs/assets/niu-patch'
     image_manifest = json.loads((image_root / 'manifest.json').read_text(encoding='utf-8'))
     assert len(image_manifest['annotated_exports']) == 9

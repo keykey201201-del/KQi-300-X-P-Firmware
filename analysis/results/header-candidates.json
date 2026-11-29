@@ -1,0 +1,560 @@
+{
+  "DE": {
+    "source_sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+    "common_prefix": "200002feaa793611",
+    "candidates": {
+      "payload_length": {
+        "value": 28292,
+        "hex": "0x6e84",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            142
+          ]
+        }
+      },
+      "encoding_key": {
+        "value": 195619,
+        "hex": "0x2fc23",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            107
+          ]
+        }
+      },
+      "encoded_payload_crc32": {
+        "value": 2929615385,
+        "hex": "0xae9e6219",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_adler32": {
+        "value": 3456228749,
+        "hex": "0xce01dd8d",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_byte_sum32": {
+        "value": 2612035,
+        "hex": "0x27db43",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_<": {
+        "value": 54518255,
+        "hex": "0x33fe1ef",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_>": {
+        "value": 654583206,
+        "hex": "0x270425a6",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_crc32": {
+        "value": 633317238,
+        "hex": "0x25bfa776",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_adler32": {
+        "value": 1242129621,
+        "hex": "0x4a0964d5",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_byte_sum32": {
+        "value": 2384568,
+        "hex": "0x2462b8",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_word_sum32_<": {
+        "value": 2965872364,
+        "hex": "0xb0c79eec",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            40
+          ]
+        }
+      },
+      "decoded_payload_word_sum32_>": {
+        "value": 462012718,
+        "hex": "0x1b89c12e",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_crc32": {
+        "value": 1478251407,
+        "hex": "0x581c538f",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_adler32": {
+        "value": 2052347951,
+        "hex": "0x7a54582f",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_byte_sum32": {
+        "value": 2708935,
+        "hex": "0x2955c7",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_<": {
+        "value": 54518160,
+        "hex": "0x33fe190",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_>": {
+        "value": 654583111,
+        "hex": "0x27042547",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      }
+    },
+    "digests": {
+      "encoded_payload_md5": {
+        "hex": "5228987c082dad5b433b29168a78a03c",
+        "header_offsets": []
+      },
+      "encoded_payload_sha1": {
+        "hex": "e342b16a8795a9ef6829a10057eeaecc5e4ed862",
+        "header_offsets": []
+      },
+      "encoded_payload_sha256": {
+        "hex": "b38d34bcff9d84492cb7ecb9d362802dcface77222c4bf238ec02afe8e1241b3",
+        "header_offsets": []
+      },
+      "decoded_payload_md5": {
+        "hex": "75bae4202cc6ef0fc740f9661e817364",
+        "header_offsets": []
+      },
+      "decoded_payload_sha1": {
+        "hex": "3ce4e35c49635e2c3472de79505035b47b4e2a7b",
+        "header_offsets": []
+      },
+      "decoded_payload_sha256": {
+        "hex": "b981f8eff55f024eeedae5bafc612a5379110414dae32de973f114e117abd7e3",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_md5": {
+        "hex": "ecb050e92dc075ab5655634cef2c557a",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha1": {
+        "hex": "1717486347dec4284b92fb9dfcdc0fff59499b3c",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha256": {
+        "hex": "ab2168beff6060475229888d84c7c84411cff21d8a7a8e2ca433bef1a4a650c6",
+        "header_offsets": []
+      }
+    }
+  },
+  "EU": {
+    "source_sha256": "9e91ea7dab2050556fcdb967e5573e8b932d9ef2be30d9b55b3aa9cb0de2ad1e",
+    "common_prefix": "200002feaa793611",
+    "candidates": {
+      "payload_length": {
+        "value": 28560,
+        "hex": "0x6f90",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            156
+          ]
+        }
+      },
+      "encoding_key": {
+        "value": 464202,
+        "hex": "0x7154a",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            109
+          ]
+        }
+      },
+      "encoded_payload_crc32": {
+        "value": 2472871229,
+        "hex": "0x9365053d",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_adler32": {
+        "value": 1577831325,
+        "hex": "0x5e0bcb9d",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_byte_sum32": {
+        "value": 2738485,
+        "hex": "0x29c935",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_<": {
+        "value": 2559130747,
+        "hex": "0x98893c7b",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_>": {
+        "value": 4215750915,
+        "hex": "0xfb474103",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_crc32": {
+        "value": 458663741,
+        "hex": "0x1b56a73d",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_adler32": {
+        "value": 158980180,
+        "hex": "0x979d854",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_byte_sum32": {
+        "value": 2414135,
+        "hex": "0x24d637",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_word_sum32_<": {
+        "value": 3539695763,
+        "hex": "0xd2fb7893",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            68
+          ]
+        }
+      },
+      "decoded_payload_word_sum32_>": {
+        "value": 3765564204,
+        "hex": "0xe071f32c",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_crc32": {
+        "value": 3493927653,
+        "hex": "0xd0411ae5",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_adler32": {
+        "value": 414268220,
+        "hex": "0x18b13b3c",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_byte_sum32": {
+        "value": 2767045,
+        "hex": "0x2a38c5",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_<": {
+        "value": 2559130719,
+        "hex": "0x98893c5f",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_>": {
+        "value": 4215750887,
+        "hex": "0xfb4740e7",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      }
+    },
+    "digests": {
+      "encoded_payload_md5": {
+        "hex": "1ab4e1badea7ae78d69b54b7e19665dd",
+        "header_offsets": []
+      },
+      "encoded_payload_sha1": {
+        "hex": "d90aea3c9c2be7f44de6acd61c0d9c2c4c59b6b8",
+        "header_offsets": []
+      },
+      "encoded_payload_sha256": {
+        "hex": "bac39e2598603b62e0e9391f9cfe419bc44947f0dd46ef19805677c16bb9da6e",
+        "header_offsets": []
+      },
+      "decoded_payload_md5": {
+        "hex": "0e7c8da5234f189956a90ba6cdb5cc8f",
+        "header_offsets": []
+      },
+      "decoded_payload_sha1": {
+        "hex": "6a1669546bf229b2e6080c9fdf6b2875a5a44a3a",
+        "header_offsets": []
+      },
+      "decoded_payload_sha256": {
+        "hex": "6060413fccc29d8f655c340401bef002d8b3b3a516aa6a0d44f9c67e76601593",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_md5": {
+        "hex": "28bc5f9baac72f7f53c40d10c53ccd5b",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha1": {
+        "hex": "1fa1e627db792f259b630abce85de9de33a8fd20",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha256": {
+        "hex": "6162fc48513a8c385e2c5b5b448f6c90d150d67b9eb72c7fff2de1337b769594",
+        "header_offsets": []
+      }
+    }
+  },
+  "US": {
+    "source_sha256": "fbc1390c7f0befbd4e66958a36454cec045d4a0e0517e8dca006b6cf9f169f3e",
+    "common_prefix": "200002feaa793611",
+    "candidates": {
+      "payload_length": {
+        "value": 28564,
+        "hex": "0x6f94",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            124
+          ]
+        }
+      },
+      "encoding_key": {
+        "value": 798527,
+        "hex": "0xc2f3f",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            105
+          ]
+        }
+      },
+      "encoded_payload_crc32": {
+        "value": 1173345672,
+        "hex": "0x45efd588",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_adler32": {
+        "value": 1596566782,
+        "hex": "0x5f29acfe",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_byte_sum32": {
+        "value": 2730646,
+        "hex": "0x29aa96",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_<": {
+        "value": 2669118177,
+        "hex": "0x9f1782e1",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_word_sum32_>": {
+        "value": 1582355382,
+        "hex": "0x5e50d3b6",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_crc32": {
+        "value": 2087128120,
+        "hex": "0x7c670c38",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_adler32": {
+        "value": 1230953753,
+        "hex": "0x495edd19",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_byte_sum32": {
+        "value": 2415356,
+        "hex": "0x24dafc",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "decoded_payload_word_sum32_<": {
+        "value": 1261804166,
+        "hex": "0x4b359a86",
+        "header_offsets": {
+          "little": [],
+          "big": [
+            69
+          ]
+        }
+      },
+      "decoded_payload_word_sum32_>": {
+        "value": 3566546595,
+        "hex": "0xd4952ea3",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_crc32": {
+        "value": 1433363056,
+        "hex": "0x556f6270",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_adler32": {
+        "value": 1190336673,
+        "hex": "0x46f318a1",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_byte_sum32": {
+        "value": 2758186,
+        "hex": "0x2a162a",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_<": {
+        "value": 2669118150,
+        "hex": "0x9f1782c6",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      },
+      "encoded_payload_and_padding_word_sum32_>": {
+        "value": 1582355355,
+        "hex": "0x5e50d39b",
+        "header_offsets": {
+          "little": [],
+          "big": []
+        }
+      }
+    },
+    "digests": {
+      "encoded_payload_md5": {
+        "hex": "d86dc5b3c92d936d91be097578749326",
+        "header_offsets": []
+      },
+      "encoded_payload_sha1": {
+        "hex": "04d026463e3cb714a25615b4f5e5c61265f59c11",
+        "header_offsets": []
+      },
+      "encoded_payload_sha256": {
+        "hex": "f0dd24ac562db19a500ac2e51f90c285a76fcffadad992abb9458cf6f65775bd",
+        "header_offsets": []
+      },
+      "decoded_payload_md5": {
+        "hex": "5c71f3f8bf1b82d8ad2a99a0f6407c94",
+        "header_offsets": []
+      },
+      "decoded_payload_sha1": {
+        "hex": "ee1c0b7cb7d6be53a780cde2428d6b52301d7add",
+        "header_offsets": []
+      },
+      "decoded_payload_sha256": {
+        "hex": "8102c464c9d0b45336f65c722d8991cd477543326d14881f1ef82112cbc0745b",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_md5": {
+        "hex": "52d5624c2b95897fde58a899e508e091",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha1": {
+        "hex": "bcf77bd09acf2dabc8721b9f3cc4697152002457",
+        "header_offsets": []
+      },
+      "encoded_payload_and_padding_sha256": {
+        "hex": "a32bae988386a5549667a7eb27079afbe91361e5702d1b28e963653da5b0572c",
+        "header_offsets": []
+      }
+    }
+  }
+}

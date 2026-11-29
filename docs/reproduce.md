@@ -43,6 +43,24 @@ Berichte liegen unter [analysis/results](../analysis/results/), die Disassemblie
 
 Die Emulation verwendet die Originalbefehle der normalisierten Firmware. ROM, RAM und benötigte Adressbereiche sind isoliert abgebildet. Am Reglereintritt wird der übergebene Sollwert protokolliert; die komplette elektromechanische Regelstrecke wird nicht simuliert. Die Testfälle prüfen insbesondere DE/EU/US 3560/4160/6288, die normalen Ausgabewerte 217/254/384 und die Custom-Ergebnisse 213/254/384. Die DE- und US-Testergebnisse bleiben durch die EU-Ergänzung unverändert.
 
+## Zusätzlich: vollständiges Analysepaket und Rückkodierung
+
+Die [Codec-Anleitung](firmware-codec.md) erklärt Originalrekonstruktion und
+experimentelle Rückkodierung gleich langer Änderungen mit aktualisierter
+Vorspann-Wortsumme. Für die folgenden Schritte genügt die Python-Standardbibliothek;
+bei installiertem Capstone wird das lineare Listing neu erzeugt, andernfalls aus
+den vorhandenen Repository-Belegen übernommen. Der Ausgabeordner muss neu sein.
+
+```sh
+python analysis/scripts/inspect_firmware_header.py
+python analysis/scripts/test_firmware_codec.py
+python analysis/scripts/build_decoded_package.py analysis/generated/NIU_300X_Analysepaket_2026-11-29
+```
+
+Der Builder erzeugt Ordner und ZIP, prüft die Original- und Payload-Hashes,
+führt die mitgelieferten Tests gegen die gepackten Originale aus und prüft die
+ZIP-Dateien gegen `SHA256SUMS.txt`. Das ist kein Fahrzeug-Annahmetest.
+
 ## Ghidra Analyse erneut erzeugen
 
 Die [Java-Skripte](../analysis/ghidra-scripts/) konfigurieren Cortex/Thumb, legen RAM- und IO-Bereiche an, verwenden die Vektortabelle und exportieren Funktionen und Referenzen. Eine ergänzende Suche nach `push ... lr`-Prologen erschließt weitere Routinen. Diese Suche ist heuristisch; nicht jede automatisch erkannte Funktion ist damit semantisch validiert. Die relevanten Begrenzungspfade wurden zusätzlich mit Originalbefehlen geprüft.
