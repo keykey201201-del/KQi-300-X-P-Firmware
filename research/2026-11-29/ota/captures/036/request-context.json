@@ -1,0 +1,64 @@
+{
+  "source": "p300_original_version_lookup",
+  "test_index": 4,
+  "test_label": "300P DE · Nutzer-D03 / P02 Revision vermutet",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "ECU_BT",
+      "soft_version": "KBQ44V01",
+      "hard_version": ""
+    },
+    {
+      "devicetype": "DB",
+      "soft_version": "KBC38V05",
+      "hard_version": "KBC38V16"
+    },
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE38D03",
+      "hard_version": "KBE38P02"
+    },
+    {
+      "devicetype": "BMS",
+      "soft_version": "K3D35V13",
+      "hard_version": "K3D35V10"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "ECU_BT,DB,FOC,BMS",
+  "manually_declared_versions": true,
+  "version_evidence": "300P owner reports DE KBE38D03; hardware KBE38P02 is an unverified regional/revision hypothesis.",
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "ECU_BT",
+        "soft_version": "KBQ44V01",
+        "hard_version": ""
+      },
+      {
+        "devicetype": "DB",
+        "soft_version": "KBC38V05",
+        "hard_version": "KBC38V16"
+      },
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE38D03",
+        "hard_version": "KBE38P02"
+      },
+      {
+        "devicetype": "BMS",
+        "soft_version": "K3D35V13",
+        "hard_version": "K3D35V10"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  }
+}

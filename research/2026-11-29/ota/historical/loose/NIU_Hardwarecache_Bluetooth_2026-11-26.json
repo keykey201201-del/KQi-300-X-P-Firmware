@@ -1,0 +1,53 @@
+{
+  "findings": [],
+  "components": {},
+  "conflicts": [],
+  "usable_foc_hardware": false,
+  "format": "niu-hardware-cache-audit-1",
+  "source": "original_app_local_cache_only",
+  "inspected_at_epoch_ms": 1795713449749,
+  "vehicle_sn_suffix": "<REDACTED>",
+  "vehicle_sn_sha256": "<REDACTED>",
+  "sources": [
+    {
+      "reader": "com.niu.cloud.cache.a",
+      "scope": "only keys associated with selected vehicle",
+      "t_bytes": 3406,
+      "v_bytes": 649,
+      "selected_vehicle_keys_scanned": 4
+    },
+    {
+      "reader": "com.niu.cloud.store.a",
+      "scope": "only keys associated with selected vehicle",
+      "selected_vehicle_keys_scanned": 7
+    },
+    {
+      "reader": "com.niu.cloud.store.c",
+      "scope": "only keys associated with selected vehicle",
+      "selected_vehicle_keys_scanned": 0
+    },
+    {
+      "reader": "com.niu.cloud.store.g",
+      "scope": "only keys associated with selected vehicle",
+      "selected_vehicle_keys_scanned": 2
+    },
+    {
+      "reader": "LocalDeviceInfo.carDetailsJson",
+      "bytes": 2176
+    },
+    {
+      "reader": "existing MMKV tables; selected-vehicle keys only",
+      "existing_tables_inspected": 11,
+      "selected_vehicle_keys_scanned": 13
+    }
+  ],
+  "generic_vehicle_version_fields_not_used_as_component_hardware": {
+    "getDevice_version": "",
+    "getSoft_version": "",
+    "getBMS_firmware_ver": "",
+    "getLastUpdateTime": 1795713414029
+  },
+  "bluetooth_used": false,
+  "server_request_sent": false,
+  "scope_note": "Capture app private storage and original read-only cache getters; not another Android package's private data or firmware files."
+}

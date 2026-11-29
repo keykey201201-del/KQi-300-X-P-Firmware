@@ -1,0 +1,72 @@
+{
+  "findings": [
+    {
+      "devicetype": "ECU_BT",
+      "field": "soft_version",
+      "value": "KBQ44V01",
+      "source": "original_ota_request.devices[0].soft_version"
+    },
+    {
+      "devicetype": "DB",
+      "field": "soft_version",
+      "value": "KBC38V05",
+      "source": "original_ota_request.devices[1].soft_version"
+    },
+    {
+      "devicetype": "DB",
+      "field": "hard_version",
+      "value": "KBC38V16",
+      "source": "original_ota_request.devices[1].hard_version"
+    },
+    {
+      "devicetype": "FOC",
+      "field": "soft_version",
+      "value": "KBE13D03",
+      "source": "original_ota_request.devices[2].soft_version"
+    },
+    {
+      "devicetype": "FOC",
+      "field": "hard_version",
+      "value": "KBE13M02",
+      "source": "original_ota_request.devices[2].hard_version"
+    },
+    {
+      "devicetype": "BMS",
+      "field": "soft_version",
+      "value": "K3D35V13",
+      "source": "original_ota_request.devices[3].soft_version"
+    },
+    {
+      "devicetype": "BMS",
+      "field": "hard_version",
+      "value": "K3D35V10",
+      "source": "original_ota_request.devices[3].hard_version"
+    }
+  ],
+  "components": {
+    "ECU_BT": {
+      "soft_version": "KBQ44V01"
+    },
+    "DB": {
+      "soft_version": "KBC38V05",
+      "hard_version": "KBC38V16"
+    },
+    "FOC": {
+      "soft_version": "KBE13D03",
+      "hard_version": "KBE13M02"
+    },
+    "BMS": {
+      "soft_version": "K3D35V13",
+      "hard_version": "K3D35V10"
+    }
+  },
+  "conflicts": [],
+  "usable_foc_hardware": true,
+  "format": "niu-hardware-observed-request-1",
+  "source": "observed_original_authenticated_ota_request",
+  "inspected_at_epoch_ms": 1795713760481,
+  "vehicle_sn_suffix": "<REDACTED>",
+  "vehicle_sn_sha256": "<REDACTED>",
+  "request_modified": false,
+  "scope_note": "Allowlisted component versions and identifiers from the original app OTA check; no request credentials, no firmware transfer."
+}

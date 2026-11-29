@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-29",
+  "scooter_commands_sent": 0,
+  "update_started": false,
+  "bootloader_emulated": false,
+  "crc_interpreter_scope": "official SDK integer routines f/e/k only",
+  "official_apk_sha256": "3a08bb1d728c5debe7cd07e27f55b17e84e45ff5766a28d27233ce332c8f627b",
+  "sdk_crc_source_sha256": "228811230b9f11e3114d3d5bd148fd9ba54586042e0d41eb3b7e2a3e8984222a",
+  "crc_known_answer_and_cross_checks": [
+    {
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "polynomial": "0xa001",
+      "crc": "0xffff"
+    },
+    {
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "polynomial": "0xe38a",
+      "crc": "0xffff"
+    },
+    {
+      "input_sha256": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+      "bytes": 9,
+      "polynomial": "0xa001",
+      "crc": "0x4b37"
+    },
+    {
+      "input_sha256": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+      "bytes": 9,
+      "polynomial": "0xe38a",
+      "crc": "0xd43a"
+    },
+    {
+      "input_sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+      "bytes": 256,
+      "polynomial": "0xa001",
+      "crc": "0xde6c"
+    },
+    {
+      "input_sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+      "bytes": 256,
+      "polynomial": "0xe38a",
+      "crc": "0xad21"
+    }
+  ],
+  "firmware_cases": {
+    "DE": {
+      "repack": {
+        "region": "DE",
+        "template_sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+        "output_sha256": "4a075ae6a6ae5bad5e424240f83ccb6e01256e1f3e0acbd30d953b83e700902f",
+        "output_md5": "7d2b84e149a049e62acf6e86df8d14e3",
+        "output_bytes": 29696,
+        "payload_bytes": 28292,
+        "payload_sha256": "ce159b9687ad87411ce3ab335152971a9fb3a892d7fb7d5cb100a6f95d6dfa59",
+        "payload_modified": true,
+        "header_word_sum_before": "0xb0c79eec",
+        "header_word_sum_after": "0xb0c79eeb",
+        "header_word_sum_offset": "0x28",
+        "known_header_fields_checked": true,
+        "payload_roundtrip_byte_exact": true,
+        "whole_original_restored_byte_exact": false,
+        "device_acceptance_tested": false,
+        "manufacturer_signature_generated": false,
+        "unknown_header_bytes": "preserved; semantics and further validation unknown",
+        "classification": "experimental modified package"
+      },
+      "original_md5": "f356c2e4fb9a128c1ddf17f7166e57cb",
+      "original_md5_still_matches_modified": false,
+      "stale_header_rejected_by_observed_word_sum_model": true,
+      "sdk_crc_over_entire_file": {
+        "0xa001": {
+          "original": "0xffe0",
+          "modified": "0x3e26"
+        },
+        "0xe38a": {
+          "original": "0xdece",
+          "modified": "0xc1d8"
+        }
+      },
+      "default_16_byte_packet_count": 1856,
+      "bootloader_acceptance": "unknown; no bootloader execution or device test"
+    },
+    "EU": {
+      "repack": {
+        "region": "EU",
+        "template_sha256": "9e91ea7dab2050556fcdb967e5573e8b932d9ef2be30d9b55b3aa9cb0de2ad1e",
+        "output_sha256": "e219a2a07642d81af7206defeb229309ddbb0dda701725352ce596980b902d1d",
+        "output_md5": "5062ac7f629d787fa47219e37b0ddc45",
+        "output_bytes": 29696,
+        "payload_bytes": 28560,
+        "payload_sha256": "3594064a116df13d1b9b3766888afebe9086c3b52fb8c9802c4f63962e89d3fe",
+        "payload_modified": true,
+        "header_word_sum_before": "0xd2fb7893",
+        "header_word_sum_after": "0xd2fb7892",
+        "header_word_sum_offset": "0x44",
+        "known_header_fields_checked": true,
+        "payload_roundtrip_byte_exact": true,
+        "whole_original_restored_byte_exact": false,
+        "device_acceptance_tested": false,
+        "manufacturer_signature_generated": false,
+        "unknown_header_bytes": "preserved; semantics and further validation unknown",
+        "classification": "experimental modified package"
+      },
+      "original_md5": "86288174560d2190d75251707ee3996c",
+      "original_md5_still_matches_modified": false,
+      "stale_header_rejected_by_observed_word_sum_model": true,
+      "sdk_crc_over_entire_file": {
+        "0xa001": {
+          "original": "0x3792",
+          "modified": "0x4cf2"
+        },
+        "0xe38a": {
+          "original": "0x81fb",
+          "modified": "0x92b3"
+        }
+      },
+      "default_16_byte_packet_count": 1856,
+      "bootloader_acceptance": "unknown; no bootloader execution or device test"
+    },
+    "US": {
+      "repack": {
+        "region": "US",
+        "template_sha256": "fbc1390c7f0befbd4e66958a36454cec045d4a0e0517e8dca006b6cf9f169f3e",
+        "output_sha256": "4663966fedad002baaab4b6b5c93d6b3a61441dda17adedd171f3524210b3140",
+        "output_md5": "c2aa80771a2f4fcb87ed0a3e153a89c5",
+        "output_bytes": 29696,
+        "payload_bytes": 28564,
+        "payload_sha256": "e330792c5facd718a75f5897d59d44ef1b82dedfceed60a288cfb01cf874c6fd",
+        "payload_modified": true,
+        "header_word_sum_before": "0x4b359a86",
+        "header_word_sum_after": "0x4b359a85",
+        "header_word_sum_offset": "0x45",
+        "known_header_fields_checked": true,
+        "payload_roundtrip_byte_exact": true,
+        "whole_original_restored_byte_exact": false,
+        "device_acceptance_tested": false,
+        "manufacturer_signature_generated": false,
+        "unknown_header_bytes": "preserved; semantics and further validation unknown",
+        "classification": "experimental modified package"
+      },
+      "original_md5": "125b01730f8b095d88adca2e800c1426",
+      "original_md5_still_matches_modified": false,
+      "stale_header_rejected_by_observed_word_sum_model": true,
+      "sdk_crc_over_entire_file": {
+        "0xa001": {
+          "original": "0xef84",
+          "modified": "0xe22f"
+        },
+        "0xe38a": {
+          "original": "0x4d8",
+          "modified": "0x796a"
+        }
+      },
+      "default_16_byte_packet_count": 1856,
+      "bootloader_acceptance": "unknown; no bootloader execution or device test"
+    }
+  },
+  "application_static_audit": {
+    "DE": {
+      "payload_bytes": 28292,
+      "reset_vector": "0x1000149",
+      "reset_indirect_targets": [
+        "0x1000681",
+        "0x10000c1"
+      ],
+      "ghidra_call_references": 236,
+      "ghidra_call_references_outside_payload": [],
+      "limitation": "Exported Ghidra references are incomplete for indirect calls and jump tables; absence is not proof."
+    },
+    "EU": {
+      "payload_bytes": 28560,
+      "reset_vector": "0x1000149",
+      "reset_indirect_targets": [
+        "0x1000681",
+        "0x10000c1"
+      ],
+      "ghidra_call_references": 236,
+      "ghidra_call_references_outside_payload": [],
+      "limitation": "Exported Ghidra references are incomplete for indirect calls and jump tables; absence is not proof."
+    },
+    "US": {
+      "payload_bytes": 28564,
+      "reset_vector": "0x1000149",
+      "reset_indirect_targets": [
+        "0x1000681",
+        "0x10000c1"
+      ],
+      "ghidra_call_references": 236,
+      "ghidra_call_references_outside_payload": [],
+      "limitation": "Exported Ghidra references are incomplete for indirect calls and jump tables; absence is not proof."
+    }
+  },
+  "conclusion": "Known repack invariants and SDK transport CRC verified offline. Device acceptance remains unknown.",
+  "audited_app_sources": [
+    {
+      "path": "smali_classes5/com/niu/cloud/modules/skate/SkateOtaActivity.smali",
+      "sha256": "b7ca73eb08b8ae211ae95fe8efd2859f799681373a9c2710b1bdabf65d61098b",
+      "methods": [
+        "w2(Lcom/niu/cloud/modules/skate/util/f;)V",
+        "x2(Lcom/niu/blesdk/ble/b;Lcom/niu/cloud/modules/skate/util/f;J)V"
+      ],
+      "direct_standard_digest_or_signature_references": [],
+      "limitation": "Direct-reference scan only; not proof that all possible checks are absent"
+    },
+    {
+      "path": "smali_classes4/com/niu/blesdk/ble/m0.smali",
+      "sha256": "7464ee9171c69e7a871d0449a966f5085c2f5148579c27a921af55f3151b60ee",
+      "methods": [
+        "I(Landroid/content/Context;Lcom/niu/blesdk/ble/m0$d;Lcom/niu/blesdk/ble/m0;Lcom/niu/blesdk/ble/b;Lg0/i;)V"
+      ],
+      "direct_standard_digest_or_signature_references": [],
+      "limitation": "Direct-reference scan only; not proof that all possible checks are absent"
+    },
+    {
+      "path": "smali_classes5/com/niu/cloud/modules/carble/d.smali",
+      "sha256": "713567088ee20a08e01ead05dbd4a359701fa8989e34df325cf0771937257b5f",
+      "methods": [
+        "M(Ljava/lang/String;Z)J"
+      ],
+      "direct_standard_digest_or_signature_references": [],
+      "limitation": "Direct-reference scan only; not proof that all possible checks are absent"
+    },
+    {
+      "path": "smali_classes3/com/niu/net/http/okhttp/callback/FileCallBack.smali",
+      "sha256": "846ec0f3bc62d6af80ac351cdbf4591e92083d9c6a51cce9b8a8332e6e00c105",
+      "methods": [
+        "whole_class"
+      ],
+      "direct_standard_digest_or_signature_references": [],
+      "limitation": "Direct-reference scan only; not proof that all possible checks are absent"
+    },
+    {
+      "path": "smali_classes5/com/niu/cloud/modules/skate/SkateOtaActivity$d.smali",
+      "sha256": "33390b43bcd59c79be3137ce6249e0f77ff09e883d8bd3f6e64486bda8283c05",
+      "methods": [
+        "whole_class"
+      ],
+      "direct_standard_digest_or_signature_references": [],
+      "limitation": "Direct-reference scan only; not proof that all possible checks are absent"
+    }
+  ]
+}

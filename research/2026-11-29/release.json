@@ -1,0 +1,20 @@
+{
+  "release_tag": "niu-research-2026-11-29-r1",
+  "date": "2026-11-29",
+  "classification": "experimental research collection",
+  "release_url": "https://github.com/mojomedia1812/KQi-300-X-P-Firmware/releases/tag/niu-research-2026-11-29-r1",
+  "complete_bundle": "NIU_Gesamtergebnisse_2026-11-29.zip",
+  "complete_bundle_layout": "repository snapshot at archive root; capture APK in release-assets/; no Git metadata, private original captures or signing files",
+  "capture_apk": {
+    "filename": "NIU_Patch_OTA_Capture.apk",
+    "sha256": "abe6d6918e188bb36dc9a89e543250e15761765bf5f5e689369848a41335ff83",
+    "bytes": 96519960,
+    "package": "com.niu.lxckb9p",
+    "base_version": "5.12.2"
+  },
+  "checksum_asset": "SHA256SUMS.txt",
+  "new_300p_firmware": false,
+  "matching_300x_bootloader_dump": false,
+  "modified_firmware_accepted_by_scooter_verified": false,
+  "scooter_changes_during_publication": false
+}

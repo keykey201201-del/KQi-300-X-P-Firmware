@@ -1,0 +1,12 @@
+{
+  "format": "niu-ota-capture-1",
+  "captured_at_utc": "2026-11-26T17:24:39.127Z",
+  "endpoint": "https://app-api-fk.niu.com/v5/ota/checkupdate",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "body_bytes": 647,
+  "body_sha256": "4b328cd8114a63b4c9bf193644bc8203faa67365bb41aa27f0bf0b030b3f0b92",
+  "firmware_download_started": false,
+  "firmware_install_started": false,
+  "body_note": "OkHttp response body before NIU decoding; HTTP transport decompression may already have occurred."
+}

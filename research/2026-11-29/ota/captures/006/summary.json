@@ -1,0 +1,43 @@
+{
+  "valid_json": true,
+  "server_status": 0,
+  "items": [
+    {
+      "devicetype": "ECU_BT",
+      "hasnew": false,
+      "soft_version": "KBQ44V01",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    },
+    {
+      "devicetype": "DB",
+      "hasnew": false,
+      "soft_version": "KBC38V05",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    },
+    {
+      "devicetype": "FOC",
+      "hasnew": false,
+      "soft_version": "KBE01D01",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    },
+    {
+      "devicetype": "BMS",
+      "hasnew": false,
+      "soft_version": "K3D35V13",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    }
+  ],
+  "download_links": []
+}

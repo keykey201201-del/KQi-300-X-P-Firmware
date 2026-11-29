@@ -1,0 +1,13 @@
+{
+  "data": {
+    "acc_on": false,
+    "downloadProcess": "",
+    "focDownloadProcess": "",
+    "gsmSignal": "0",
+    "isBatteryConnect": false,
+    "isOnline": false
+  },
+  "desc": "成功",
+  "status": 0,
+  "trace": "成功"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "manual_server_check_with_user_screenshot_versions",
+  "screenshot_date": "2026-11-24",
+  "vehicle_identity_source": "selected_bound_vehicle_from_original_niu_app_cache",
+  "vehicle_name": "NIU 1",
+  "product_type": "ble_kick_scooter",
+  "vehicle_sn_suffix": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "ECU_BT",
+      "soft_version": "KBQ44V01"
+    },
+    {
+      "devicetype": "DB",
+      "soft_version": "KBC38V05"
+    },
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE38D03"
+    },
+    {
+      "devicetype": "BMS",
+      "soft_version": "K3D35V13"
+    }
+  ],
+  "versions_read_from_bluetooth": false,
+  "hardware_versions_known": false,
+  "bluetooth_used": false,
+  "requested_operation": "v5/ota/checkupdate only; no download or install"
+}

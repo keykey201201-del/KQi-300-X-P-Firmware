@@ -16,6 +16,7 @@ REVIEWED_SOURCE_LINKS = {
     'https://github.com/jerridev/300X-US',
     'https://github.com/Laufbursche42/niu-update',
 }
+RESEARCH_ROOT = ROOT / 'research/2026-11-29'
 
 
 def main():
@@ -111,6 +112,13 @@ def main():
             if url.netloc == 'github.com':
                 reviewed_source = (path == ROOT / 'docs/niu-patch-quellen.md'
                                    and target in REVIEWED_SOURCE_LINKS)
+                # Research reports cite inspected external repositories. Operational
+                # firmware descriptors remain covered by the canonical URL checks above.
+                if path.is_relative_to(RESEARCH_ROOT) and (RESEARCH_ROOT/'bootloader/dump-hunt/Repositoryinventar.json').exists():
+                    inventory = json.loads((RESEARCH_ROOT/'bootloader/dump-hunt/Repositoryinventar.json').read_text())
+                    reviewed_source = any(target == f'https://github.com/{row["repo"]}'
+                        or target.startswith(f'https://github.com/{row["repo"]}/')
+                        for row in inventory['repositories'])
                 assert (target.startswith(CANONICAL + '/') or target == CANONICAL
                         or reviewed_source), (path, target)
             if url.scheme or target.startswith('#'):
@@ -118,7 +126,7 @@ def main():
             resolved = (path.parent / unquote(url.path)).resolve()
             assert resolved.is_relative_to(ROOT.resolve()), (path, target)
             assert resolved.exists(), (path, target)
-    print('Markdown links verified; external GitHub citations limited to reviewed-source page')
+    print('Markdown links verified; operational URLs canonical, external citations limited to reviewed sources')
 
 
 if __name__ == '__main__':

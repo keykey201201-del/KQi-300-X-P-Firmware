@@ -1,0 +1,23 @@
+[
+  {
+    "hardware_candidate": "KBE38P01",
+    "url": "https://fota.niu.com/download/static/upload/20240603/a06a04/KBE38P01.bin",
+    "path_hypothesis_only": true,
+    "offered_by_niu_update_api": false,
+    "http_status": 404
+  },
+  {
+    "hardware_candidate": "KBE13P01",
+    "url": "https://fota.niu.com/download/static/upload/20240603/a06a04/KBE13P01.bin",
+    "path_hypothesis_only": true,
+    "offered_by_niu_update_api": false,
+    "http_status": 404
+  },
+  {
+    "hardware_candidate": "KBE01P01",
+    "url": "https://fota.niu.com/download/static/upload/20240603/a06a04/KBE01P01.bin",
+    "path_hypothesis_only": true,
+    "offered_by_niu_update_api": false,
+    "http_status": 404
+  }
+]

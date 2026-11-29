@@ -1,0 +1,12 @@
+Bluetooth-Auslesung und erneute NIU-Servertests am 26.11.2026
+Fahrzeug: derselbe gespeicherte KQi 300X.
+Live ausgelesene Software: Bluetooth KBQ44V01, Dashboard KBC38V05, Motor KBE13D03, Akku K3D35V13.
+Hardware in der originalen authentifizierten OTA-Anfrage: Dashboard KBC38V16, Motor KBE13M02, Akku K3D35V10. Bluetooth-Hardwarefeld leer.
+Diese Hardwarewerte stammen aus der originalen Anfrage nach der Bluetooth-Auslesung. Sie waren in den zuvor untersuchten Fahrzeugcaches nicht gespeichert.
+Erneut getestete MCU-Softwarestrings: DE KBE38D02/KBE38D01, EU KBE01D02/KBE01D01, US KBE13D02/KBE13D01.
+Alle sechs HTTP 200, NIU-Status 0; alle Komponenten hasnew=false; alle Download-URLs leer.
+Anfragekontexte bestätigen echte, unveränderte Hardwarewerte. Es wurde nur der gemeldete Softwareversionsstring geändert; keine Fahrzeugkennung oder Scooter-Einstellung geändert.
+Die regionalen Testprofile sind keine Simulation eigenständiger regionaler Fahrzeuge. EU KBE01D02 stammt aus einem Nutzerbericht; die übrigen niedrigeren Versionsstrings sind synthetische Testwerte.
+Die Bluetooth-Verbindung wurde zum Auslesen verwendet. Die anschließenden manuellen HTTP-Prüfmethoden rufen Bluetooth nicht auf; der Bluetooth-Funk am Handy wurde nicht ausgeschaltet.
+Keine Firmware heruntergeladen, übertragen oder installiert. Auf keinen Update-Startknopf gedrückt. Die drei Firmwaredownload-/OTA-Einstiegsmethoden sind in der Capture-App return-only.
+Diese ZIP enthält die sieben relevanten Originalantworten mit SHA-256-geprüftem HTTP-Body und Anfrageherkunft sowie die Hardwareaufnahme. Sie enthält keine Firmwaredateien.

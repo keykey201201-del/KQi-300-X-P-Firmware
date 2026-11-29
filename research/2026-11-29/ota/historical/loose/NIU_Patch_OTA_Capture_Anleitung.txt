@@ -1,0 +1,141 @@
+NIU OTA Capture – Basis NIU 5.12.2
+
+Datei: NIU_Patch_OTA_Capture.apk
+Paket: com.niu.lxckb9p
+Android 8 oder neuer; ARM64.
+
+Diese Capture-Variante aktualisiert die bisherige lokale „NIU Patch“ mit
+derselben Paketkennung und Signatur. Die bisherige NIU Patch vorher nicht
+deinstallieren: Android behält bei der Aktualisierung ihre Appdaten.
+Eine Anmeldung kann dennoch erforderlich sein. Die originale NIU-App
+mit der Paketkennung com.niu.manager bleibt separat bestehen.
+
+Die Capture-Variante ist zum Erfassen gedacht. Sie bietet keine manuelle
+Firmwarequelle an. Für die Rückkehr zum bisherigen manuellen Patch kann
+die vorhandene NIU_Patch.apk wieder mit derselben Signatur installiert werden.
+
+Serverprüfung ohne Bluetooth (Ergänzung vom 26.11.2026)
+Im Capture-Menü „Serverabfrage ohne Bluetooth starten“ wählen.
+Die Abfrage verwendet ausschließlich das in der originalen NIU-App ausgewählte,
+im angemeldeten Konto gespeicherte Fahrzeug. Seriennummer und Anmeldung werden
+von der App übernommen; im APK-Quellcode ist keine private Seriennummer hinterlegt.
+Als installierter Stand werden manuell die Werte aus dem Nutzerscreenshot gemeldet:
+ECU_BT KBQ44V01, DB KBC38V05, FOC KBE38D03, BMS K3D35V13.
+KBE38D05 ist die im Screenshot angebotene Zielversion, nicht der gemeldete Iststand.
+Hardwareversionen sind unbekannt und werden nicht erfunden.
+Die Funktion ruft nur die originale Methode für v5/ota/checkupdate auf.
+Sie startet weder Bluetooth noch einen Firmwaredownload oder ein Firmwareupdate.
+Der Export enthält zusätzlich request-context.json mit der Herkunft der Versionsdaten.
+Die echte Antwort kann vom damaligen Screenshot abweichen: Der NIU-Server entscheidet
+zum Zeitpunkt der Abfrage über angebotene Dateien. Keine automatische Wiederholung.
+
+Vorgehen
+1. NIU_Patch_OTA_Capture.apk auf dem Android-Handy als Aktualisierung installieren.
+2. „NIU OTA Capture“ öffnen und mit dem gewünschten eigenen Roller verbinden.
+3. Die normale Firmwareaktualisierung des Rollers öffnen und nach Updates suchen.
+   Schon die Updateprüfung genügt. Keine Installation einer Firmware ist nötig.
+4. Über Ich/Profil -> Einstellungen -> Über das Capture-Menü öffnen.
+5. „Status aktualisieren“, die letzte Antwort/Links ansehen oder
+   „Aufnahmen als ZIP speichern“ wählen. Den Speicherort bestimmt Android.
+
+Die Aufnahme läuft immer. Die normale Anfrage und Anmeldung gehen an NIU.
+Die originale Antwort wird gespeichert. Erst danach wird der Updateoberfläche
+ein leeres Updateangebot übergeben. Deshalb ist „kein Update“ in dieser App
+kein Beleg dafür, dass der Server kein Update angeboten hat: Maßgeblich ist
+die exportierte Originalantwort.
+
+Die drei gefundenen Download-, Custom-BLE- und Telink-OTA-Startmethoden der
+KQi-Scooter-Updateansicht sind in dieser Variante deaktiviert. Der Capture-Code
+lädt keine Firmwaredateien von den aufgezeichneten Links herunter.
+
+ZIP-Inhalt pro Aufnahme
+- metadata.json: Zeitpunkt, Endpoint ohne Query, HTTP-Status, Größe, SHA-256.
+- http-response-body.bin: Body von OkHttp vor der originalen NIU-Dekodierung.
+  HTTP-Dekomprimierung kann zu diesem Zeitpunkt bereits erfolgt sein.
+- decoded-response.json: Unveränderter Antworttext nach NIU-Dekodierung,
+  soweit die App die Antwort bis zu diesem Punkt verarbeitet hat.
+- summary.json: Ausgelesene Komponenten, Zielversionen und Downloadlinks.
+- download-links.txt: Extrahierte HTTP/HTTPS-Links, einschließlich URL-Parameter.
+
+Auch Antworten ohne Update werden gespeichert. Bei HTTP-Fehlern oder Fehlern
+der originalen NIU-Dekodierung kann nur die HTTP-Aufnahme vorhanden sein.
+Ein Speichernfehler gibt die Updateangebote nicht frei.
+
+Die Dateien liegen zunächst im privaten App-Verzeichnis. Der Capture-Code
+exportiert keine Anfrageheader, Passwörter oder Anmeldetoken. Die unveränderten
+Serverantworten und signierten URLs können trotzdem Fahrzeugkennungen oder
+andere vertrauliche Werte enthalten. Exportiert wird ausschließlich auf
+Knopfdruck an den vom Nutzer gewählten Speicherort.
+
+Prüfstand
+- Funktionstests: exakter Antworttext und Body, signierte URLs, Antworten ohne
+  Update, Fehlerantworten, Speichernfehler, asynchrone Verarbeitung, ZIP-Export.
+- Prüfung der tatsächlichen APK-Hooks und der drei deaktivierten OTA-Methoden.
+- DEX-Referenzen, Paketintegrität, Signatur und ZIP-Ausrichtung geprüft.
+- Am 26.11.2026 auf dem Samsung SM-N981B als Aktualisierung installiert.
+- App-Start mit vorhandener Anmeldung und Capture-Menü live geprüft.
+- Die normale Firmwareprüfung verlangt eine Bluetooth-Verbindung zum Roller.
+- Roller laut Nutzer nicht verfügbar; gesonderte Offline-Serverabfragen siehe unten.
+- Kein Firmwareupdate gestartet.
+
+Der bereitgestellte Screenshot stammt laut Nutzer von einem KQi 300X und zeigt
+KBE38D03 -> KBE38D05. Er belegt keine eigene KQi-300P-Firmware. Die Erfassung ist
+nicht auf diese Versionen beschränkt und verwendet die normalen Fahrzeugdaten
+der NIU-App.
+
+Ergebnis Offline-Livetest am 26.11.2026
+Eine authentifizierte originale Serverabfrage mit gespeicherter Fahrzeugidentität
+und den Screenshotversionen wurde ohne Bluetooth-Verbindung gesendet.
+Originale Antwort: HTTP 200, NIU-Status 0 (Erfolg), vier Komponenten jeweils
+hasnew=false und leere URL. Kein Firmwaredownload oder Firmwareupdate gestartet.
+Die vollständige Antwort und Anfrageherkunft wurden als ZIP exportiert.
+Der Screenshotstand ist kein Nachweis des aktuell auf dem Roller installierten Stands.
+
+Altversionen-Test (26.11.2026)
+Im Capture-Menü ist jetzt „Ältere DE/EU/US-Version abfragen“ verfügbar.
+Die Auswahl startet genau eine Abfrage mit dem ausgewählten Versionsstring;
+es erfolgt kein automatischer Durchlauf. Mindestabstand: 15 Sekunden.
+Sechs Profile mit D02/D01 wurden am gespeicherten Fahrzeug getestet.
+Alle sechs: HTTP 200, Status 0, keine angebotenen Updates oder Downloadlinks.
+Die synthetischen Profile sind ausdrücklich gekennzeichnet. Firmwareübertragung
+bleibt deaktiviert. Vollständige Antworten: NIU_OTA_Altversionen_2026-11-26.zip.
+
+Hardwareprüfung am 26.11.2026
+Im zugänglichen privaten Cache der Capture-App wurden keine eindeutig zum ausgewählten KQi 300X gehörenden Hardwareversionen gefunden.
+Geprüft: ursprüngliche Fahrzeuginfo-/Status-Caches, LocalDeviceInfo.carDetailsJson, fahrzeugbezogene Stores und elf vorhandene MMKV-Speicher. Keine Lesefehler in der Diagnose.
+Die allgemeinen Versionsfelder des gespeicherten Fahrzeugobjekts sind ebenfalls leer.
+Die Auswahl DE KBE38D02, EU KBE01D02 und US KBE13D02 wurde auf dem Handy geprüft. Alle drei brechen vor dem HTTP-Aufruf wegen fehlender MCU-Hardwareversion ab.
+Es wurden deshalb keine neuen regionalen Serverabfragen mit Hardwarewerten gesendet. D01-Profile wurden nicht erneut ausgeführt; dieselbe Voraussetzung gilt für sie.
+Alle acht bisherigen Serveraufnahmen sind bytegleich erhalten. Keine neue OTA-Aufnahme. Die vorherigen sechs DE/EU/US-Tests mit leeren Hardwarefeldern ergaben keine Downloadlinks.
+Keine Bluetooth-Verbindung zum Roller verwendet. Keine Firmware heruntergeladen oder installiert.
+Der private Speicher der separaten Original-App com.niu.manager wurde nicht ausgelesen; über dort möglicherweise vorhandene Werte wird keine Aussage getroffen.
+Die installierte Capture-App bietet jetzt „Gespeicherte Hardware prüfen“ und „DE/EU/US mit gespeicherter Hardware“. Letzteres erfordert einen eindeutigen gespeicherten FOC-Hardwarewert desselben Fahrzeugs.
+
+Bluetooth-Auslesung und erneute NIU-Servertests am 26.11.2026
+Fahrzeug: derselbe gespeicherte KQi 300X.
+Live ausgelesene Software: Bluetooth KBQ44V01, Dashboard KBC38V05, Motor KBE13D03, Akku K3D35V13.
+Hardware in der originalen authentifizierten OTA-Anfrage: Dashboard KBC38V16, Motor KBE13M02, Akku K3D35V10. Bluetooth-Hardwarefeld leer.
+Diese Hardwarewerte stammen aus der originalen Anfrage nach der Bluetooth-Auslesung. Sie waren in den zuvor untersuchten Fahrzeugcaches nicht gespeichert.
+Erneut getestete MCU-Softwarestrings: DE KBE38D02/KBE38D01, EU KBE01D02/KBE01D01, US KBE13D02/KBE13D01.
+Alle sechs HTTP 200, NIU-Status 0; alle Komponenten hasnew=false; alle Download-URLs leer.
+Anfragekontexte bestätigen echte, unveränderte Hardwarewerte. Es wurde nur der gemeldete Softwareversionsstring geändert; keine Fahrzeugkennung oder Scooter-Einstellung geändert.
+Die regionalen Testprofile sind keine Simulation eigenständiger regionaler Fahrzeuge. EU KBE01D02 stammt aus einem Nutzerbericht; die übrigen niedrigeren Versionsstrings sind synthetische Testwerte.
+Die Bluetooth-Verbindung wurde zum Auslesen verwendet. Die anschließenden manuellen HTTP-Prüfmethoden rufen Bluetooth nicht auf; der Bluetooth-Funk am Handy wurde nicht ausgeschaltet.
+Keine Firmware heruntergeladen, übertragen oder installiert. Auf keinen Update-Startknopf gedrückt. Die drei Firmwaredownload-/OTA-Einstiegsmethoden sind in der Capture-App return-only.
+Diese ZIP enthält die sieben relevanten Originalantworten mit SHA-256-geprüftem HTTP-Body und Anfrageherkunft sowie die Hardwareaufnahme. Sie enthält keine Firmwaredateien.
+
+Die zuletzt installierte Capture-Fassung bewahrt die originale Hardwareaufnahme auch bei erneuter Cache-Diagnose. Nach APK-Aktualisierung und App-Neustart live bestätigt: KBE13M02, KBC38V16, K3D35V10 bleiben erhalten; Aufnahmen weiterhin 16. Installierte APK stimmt im SHA-256 mit der gelieferten Datei überein. 71 Host-Assertions bestanden. Kein Scooter-Firmwareupdate und keine Scooter-Einstellungsänderung.
+
+Ergebnis der erweiterten Firmwarebeschaffung am 26.11.2026
+
+ERFOLG: Originale KQi-300X-DE-Firmware KBE38D05 direkt vom NIU-FOTA-Server erhalten, auf dem PC gespeichert und gegen Größe und MD5 aus der Originalantwort geprüft. SHA-256 und Dateivergleich bestätigen die bytegenaue Identität mit der vorhandenen öffentlichen DE-Datei.
+Der reproduzierbare Abruf verwendet KBE38D03 als gemeldete Software und KBE38M02 als gemeldete Hardware. Die wirkliche Fahrzeugseriennummer blieb bei allen Abfragen unverändert. Nur HTTP-Metadaten wurden variiert; keine Versionswerte am Scooter verändert.
+16 erweiterte Abfragen: genau Profil 2 lieferte einen Downloadlink. Die übrigen Abfragen, einschließlich leerer Softwarestände, alternativer Übertragungskodierung, has_upgrade, Legacy-Check, Updateverlauf und Limitstatus, lieferten keine weiteren Links.
+13 HTTP-Antworten sind mit HTTP 200 erfasst. Bei drei GET-Abfragen wurde nur die originale dekodierte Antwort erfasst; ihr HTTP-Status ist nicht aufgezeichnet (Metadatenwert 0). Alle 16 NIU-Anwendungsstatuswerte sind 0.
+Alle 16 älteren Aufnahmen sind unverändert erhalten; nun insgesamt 32 Aufnahmen. Diese ZIP enthält die 16 neuen Originalantworten samt Anfragekontexten und Integritätsnachweisen.
+Zusätzlich sind die drei bekannten 300X-Communitydateien DE KBE38D05, EU KBE01D03 und US KBE13D03 erneut heruntergeladen und geprüft. Sie enthalten keine neue 300P-Firmware. Das Hauptarchiv, acht Forks, 14 Issues und 44 Kommentare lieferten keinen belegten eigenständigen 300P-Download.
+Wayback-CDX lieferte für die untersuchte NIU-BIN-URLmaske keine Treffer. Die Common-Crawl-Abfrage scheiterte mit HTTP 504; daraus wird kein Abwesenheitsnachweis abgeleitet. EU-/US-Dateinamen unter dem bekannten DE-Uploadordner lieferten jeweils HTTP 404.
+Für die 300P-Suche ist der Originalabrufweg jetzt dokumentiert. Eine belegte 300P-FOC-Hardware-/Softwarekombination fehlt weiterhin; dem Nutzer steht nur der 300X zur Verfügung. Es wird keine 300X-Datei als 300P-Firmware ausgegeben.
+Am Scooter wurde keine Firmware installiert, gepatcht oder übertragen und keine Einstellung verändert. Die installierte US-Firmware blieb unangetastet. Die Firmwaredatei wurde ausschließlich auf den PC geladen. Die tatsächlichen Download-/OTA-Übertragungsmethoden der Capture-App sind weiterhin deaktiviert.
+
+Reproduzierbarer Originalabruf: dist/NIU_Firmwaresuche_2026-11-26/Abrufweg.txt.

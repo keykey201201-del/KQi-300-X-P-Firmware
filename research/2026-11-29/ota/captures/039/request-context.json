@@ -1,0 +1,34 @@
+{
+  "source": "p300_original_version_lookup",
+  "test_index": 7,
+  "test_label": "300P US · Prüfbericht exakt · nur FOC",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE13D05",
+      "hard_version": "KBE13P01"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "FOC",
+  "manually_declared_versions": true,
+  "version_evidence": "Exact pair from 300P report, with FOC-only query to avoid dependence on other modules. https://device.report/m/89780c9ab7e26190dba04762335495ef789da22882cd612a4cbe7894e07cd48b.pdf",
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE13D05",
+        "hard_version": "KBE13P01"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  }
+}

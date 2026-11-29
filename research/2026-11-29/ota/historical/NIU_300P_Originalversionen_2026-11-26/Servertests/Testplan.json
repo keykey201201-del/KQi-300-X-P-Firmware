@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "label": "300P US · Prüfbericht exakt · P01 / D05",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D05",
+    "mcu_hard_override": "KBE13P01",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 1,
+    "label": "300P US · belegte Hardware / ältere D03 vermutet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D03",
+    "mcu_hard_override": "KBE13P01",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 2,
+    "label": "300P DE · Nutzer-D03 / P01 regional abgeleitet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38P01",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 3,
+    "label": "300P EU · D03 / P01 regional abgeleitet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D03",
+    "mcu_hard_override": "KBE01P01",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 4,
+    "label": "300P DE · Nutzer-D03 / P02 Revision vermutet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38P02",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 5,
+    "label": "300P US · D03 / P02 Revision vermutet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D03",
+    "mcu_hard_override": "KBE13P02",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 6,
+    "label": "300P EU · D03 / P02 Revision vermutet",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D03",
+    "mcu_hard_override": "KBE01P02",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 7,
+    "label": "300P US · Prüfbericht exakt · nur FOC",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D05",
+    "mcu_hard_override": "KBE13P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 8,
+    "label": "300P DE · regionale P01 / Nutzer-D03 · nur FOC",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 9,
+    "label": "300P EU · regionale P01 / D03 · nur FOC",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D03",
+    "mcu_hard_override": "KBE01P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 10,
+    "label": "300P US · belegtes Paar · ohne Fahrzeugkennung",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D05",
+    "mcu_hard_override": "KBE13P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 11,
+    "label": "300P US · ältere D03 · ohne Fahrzeugkennung",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D03",
+    "mcu_hard_override": "KBE13P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 12,
+    "label": "300P DE · Nutzer-D03 · ohne Fahrzeugkennung",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 13,
+    "label": "300P EU · D03 · ohne Fahrzeugkennung",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D03",
+    "mcu_hard_override": "KBE01P01",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  }
+]

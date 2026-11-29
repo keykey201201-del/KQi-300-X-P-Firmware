@@ -1,0 +1,36 @@
+NIU Parallel – erstellt am 24.11.2026
+
+Datei: lxckb9_parallel.apk
+Basis: lxckb9.apk, Version 4.8.12
+Anzeigename: NIU Parallel
+Eigene Paketkennung: com.niu.lxckb9p
+Offizielle NIU-Paketkennung: com.niu.manager
+
+Die Parallel-App besitzt eine eigene Android-Paketkennung, eigene Provider und
+eigene app-spezifische Berechtigungsnamen. Android behandelt sie als separate
+App. Updates der offiziellen NIU-App ersetzen die Parallel-App deshalb nicht.
+Lokale App-Daten und Anmeldungen sind zwischen beiden Apps getrennt.
+
+Auf dem angeschlossenen Samsung SM-N981B mit Android 13 installiert und getestet:
+- NIU 5.12.2 aus NIU_5.12.2_APKPure.xapk, inklusive aller zehn Teil-APKs.
+- NIU Parallel 4.8.12 aus lxckb9.apk.
+- Beide Apps gleichzeitig vorhanden, mit unterschiedlichen Android-Benutzer-IDs.
+- Beide Apps erfolgreich gestartet, keine fatalen Startfehler im Prozessprotokoll.
+- Anmeldung, Karten, Push-Nachrichten und Fahrzeugfunktionen nicht getestet.
+
+Die vorherige Installation von lxckb9.apk unter com.niu.manager wurde nach
+ausdrücklicher Zustimmung entfernt und durch die offizielle NIU 5.12.2 ersetzt.
+Dabei wurden deren bisherige lokale Daten gelöscht. Daten wurden nicht in die
+Parallel-App übernommen.
+
+Die APK wurde mit apksigner (v1/v2/v3) und zipalign geprüft. Alle Originalinhalte
+außer AndroidManifest.xml, einem Paketnamen-Text in classes2.dex und dem
+Ressourcen-Paketnamen in resources.arsc sind unverändert. Die Originaldateien
+im Downloads-Ordner wurden nicht verändert.
+
+Installierbare Kopie außerdem unter:
+<USER_HOME>\Downloads\lxckb9_parallel.apk
+
+Für spätere Updates derselben Parallel-App die Signaturdateien im Ordner
+signing aufbewahren. Die APK enthält keinen privaten Signaturschlüssel.
+Technischer Prüfbericht: verification.json im selben Ordner wie diese Hinweise.

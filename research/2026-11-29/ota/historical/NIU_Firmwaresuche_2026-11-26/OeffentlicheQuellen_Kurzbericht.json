@@ -1,0 +1,55 @@
+{
+  "downloaded_firmware": [
+    {
+      "region": "DE",
+      "software_version_from_descriptor": "KBE38D05",
+      "file": "300X\\DE\\KBE38M02.bin",
+      "size": 29696,
+      "md5": "f356c2e4fb9a128c1ddf17f7166e57cb",
+      "sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+      "source_url": "https://raw.githubusercontent.com/hjcday/KQi-300-X-P-Firmware/main/300X/DE/KBE38M02.bin",
+      "same_as_existing_repository": true
+    },
+    {
+      "region": "EU",
+      "software_version_from_descriptor": "KBE01D03",
+      "file": "300X\\EU\\KBE01M02.bin",
+      "size": 29696,
+      "md5": "86288174560d2190d75251707ee3996c",
+      "sha256": "9e91ea7dab2050556fcdb967e5573e8b932d9ef2be30d9b55b3aa9cb0de2ad1e",
+      "source_url": "https://raw.githubusercontent.com/hjcday/KQi-300-X-P-Firmware/main/300X/EU/KBE01M02.bin",
+      "same_as_existing_repository": true
+    },
+    {
+      "region": "US",
+      "software_version_from_descriptor": "KBE13D03",
+      "file": "300X\\US\\KBE13M02.bin",
+      "size": 29696,
+      "md5": "125b01730f8b095d88adca2e800c1426",
+      "sha256": "fbc1390c7f0befbd4e66958a36454cec045d4a0e0517e8dca006b6cf9f169f3e",
+      "source_url": "https://raw.githubusercontent.com/hjcday/KQi-300-X-P-Firmware/main/300X/US/KBE13M02.bin",
+      "same_as_existing_repository": true
+    }
+  ],
+  "upstream": "https://github.com/hjcday/KQi-300-X-P-Firmware",
+  "forks_checked": [
+    "mojomedia1812/KQi-300-X-P-Firmware",
+    "liamrabetian/KQi-300-X-P-Firmware",
+    "gamalnibras-source/KQi-300-X-P-Firmware",
+    "MaximeGSI/KQi-300-X-P-Firmware",
+    "Liam300X/NIU-KQi-300-X-Firmware",
+    "hoshpac/KQi-300-X-P-Firmware",
+    "Kris300P/KQi-300-X-P-Firmware",
+    "ciarkazz/KQi-300-X-P-Firmware"
+  ],
+  "issues_checked": 14,
+  "comments_checked": 44,
+  "300p_firmware_found": false,
+  "300p_primary_sources": [
+    "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/14",
+    "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/12",
+    "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/11"
+  ],
+  "additional_tool_checked": "https://github.com/Laufbursche42/niu-unlock",
+  "additional_tool_contains_ota_firmware": false
+}

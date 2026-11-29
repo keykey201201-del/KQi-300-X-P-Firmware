@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "repositories": 18,
+  "default_tree_file_entries": 437,
+  "branches_listed": 19,
+  "release_assets_found": 0,
+  "known_300x_ota_matches": 26,
+  "historical_commits_examined": 59,
+  "public_issue_and_comment_entries_examined": 175,
+  "discussion_errors": [
+    {
+      "repo": "Laufbursche42/niu-unlock",
+      "errors": [
+        {
+          "request_error": "gh: Not Found (HTTP 404)",
+          "endpoint": "repos/Laufbursche42/niu-unlock/issues/comments?per_page=100&page=1"
+        }
+      ]
+    }
+  ],
+  "foreign_ota_candidate_comparison": {
+    "reference": "scooterhacking/niu_scooters KQi3 Pro US OTA",
+    "original_bytes": 27608,
+    "candidate_bytes": 27608,
+    "original_sha256": "c602be7f092a2f30bb5391da769bea7cba64ef8ca2a63272bd94fc6aa45ca3b3",
+    "candidate_sha256": "883b82f63853d793365c28f1cfb2f831fd50acdcb3c728c5fa61e1bffe0bfa95",
+    "differing_positions": 2,
+    "classification": "same-length KQi3 Pro OTA derivative; no extra bootloader area added; no 300X provenance"
+  },
+  "attachments": [
+    {
+      "url": "https://github.com/user-attachments/assets/2234eb11-f7b1-468f-a5bc-d485bfd83a2a",
+      "error": "HTTP Error 403: Forbidden",
+      "classification": "access failure is not evidence of absence"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/537fce78-106e-4994-93b8-21a769a84fad",
+      "error": "HTTP Error 403: Forbidden",
+      "classification": "access failure is not evidence of absence"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/5ead8956-1f46-4c4b-b4a4-aab81ee4cc39",
+      "error": "HTTP Error 403: Forbidden",
+      "classification": "access failure is not evidence of absence"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/bd0e4598-423e-42d1-9f13-8e3aa429a0bc",
+      "error": "HTTP Error 403: Forbidden",
+      "classification": "access failure is not evidence of absence"
+    },
+    {
+      "url": "https://github.com/user-attachments/files/22272518/Usa.new.60kmh.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "content_length": "453",
+      "body_sha256": "d68484bece54ab113980ed5080416c09068c19d349dad52d7e8f705f2ee33158",
+      "body_excerpt": "{\n    \"data\": {\n        \"items\": [\n            {\n                \"devicetype\": \"FOC\",\n                \"hasnew\": true,\n                \"version\": \"K2E13J23\",\n                \"date\": \"1659087892383\",\n                \"size\": \"27956\",\n                \"url\": \"https://github.com/scooterhacking/niu_scooters/raw/main/KQI2/Pro/US/OTA_NIU_K2E13J23_60KPH_Pro_220718.bin\",\n                \"md5\": \"397b101477d0b5bf32ce82c46f623d46\"\n            }\n        ]\n    }\n}\n"
+    }
+  ],
+  "validated_300x_bootloader_or_fullflash_dumps_found": 0,
+  "scooter_commands_sent": 0,
+  "update_started": false
+}

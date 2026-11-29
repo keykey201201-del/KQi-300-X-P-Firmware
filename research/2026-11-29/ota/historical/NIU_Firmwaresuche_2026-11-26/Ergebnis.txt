@@ -1,0 +1,11 @@
+Ergebnis der erweiterten Firmwarebeschaffung am 26.11.2026
+
+ERFOLG: Originale KQi-300X-DE-Firmware KBE38D05 direkt vom NIU-FOTA-Server erhalten, auf dem PC gespeichert und gegen Größe und MD5 aus der Originalantwort geprüft. SHA-256 und Dateivergleich bestätigen die bytegenaue Identität mit der vorhandenen öffentlichen DE-Datei.
+Der reproduzierbare Abruf verwendet KBE38D03 als gemeldete Software und KBE38M02 als gemeldete Hardware. Die wirkliche Fahrzeugseriennummer blieb bei allen Abfragen unverändert. Nur HTTP-Metadaten wurden variiert; keine Versionswerte am Scooter verändert.
+16 erweiterte Abfragen: genau Profil 2 lieferte einen Downloadlink. Die übrigen Abfragen, einschließlich leerer Softwarestände, alternativer Übertragungskodierung, has_upgrade, Legacy-Check, Updateverlauf und Limitstatus, lieferten keine weiteren Links.
+13 HTTP-Antworten sind mit HTTP 200 erfasst. Bei drei GET-Abfragen wurde nur die originale dekodierte Antwort erfasst; ihr HTTP-Status ist nicht aufgezeichnet (Metadatenwert 0). Alle 16 NIU-Anwendungsstatuswerte sind 0.
+Alle 16 älteren Aufnahmen sind unverändert erhalten; nun insgesamt 32 Aufnahmen. Diese ZIP enthält die 16 neuen Originalantworten samt Anfragekontexten und Integritätsnachweisen.
+Zusätzlich sind die drei bekannten 300X-Communitydateien DE KBE38D05, EU KBE01D03 und US KBE13D03 erneut heruntergeladen und geprüft. Sie enthalten keine neue 300P-Firmware. Das Hauptarchiv, acht Forks, 14 Issues und 44 Kommentare lieferten keinen belegten eigenständigen 300P-Download.
+Wayback-CDX lieferte für die untersuchte NIU-BIN-URLmaske keine Treffer. Die Common-Crawl-Abfrage scheiterte mit HTTP 504; daraus wird kein Abwesenheitsnachweis abgeleitet. EU-/US-Dateinamen unter dem bekannten DE-Uploadordner lieferten jeweils HTTP 404.
+Für die 300P-Suche ist der Originalabrufweg jetzt dokumentiert. Eine belegte 300P-FOC-Hardware-/Softwarekombination fehlt weiterhin; dem Nutzer steht nur der 300X zur Verfügung. Es wird keine 300X-Datei als 300P-Firmware ausgegeben.
+Am Scooter wurde keine Firmware installiert, gepatcht oder übertragen und keine Einstellung verändert. Die installierte US-Firmware blieb unangetastet. Die Firmwaredatei wurde ausschließlich auf den PC geladen. Die tatsächlichen Download-/OTA-Übertragungsmethoden der Capture-App sind weiterhin deaktiviert.

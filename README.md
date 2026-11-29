@@ -27,6 +27,12 @@ Die neue App heißt weiterhin **NIU Patch** und basiert auf **NIU 5.12.2**. Sie 
 
 Wer die separate Test-App **NIU Patch 5** (`com.niu.patchv5`) verwendet: zuerst diese neue **NIU Patch** installieren und prüfen, danach die zusätzliche Test-App entfernen. Ihre Anmeldung wird nicht automatisch zwischen den Paketen übertragen. Die neue Veröffentlichung ist keine weitere separate Patch-App.
 
+## Gesamte Forschungssammlung
+
+[Alle bisherigen Ergebnisse und Dateien](research/2026-11-29/README.md): Originalabruf bei NIU, anonymisierte Serverantworten, 300P-Suche, Codec, Bootloader-/Readback-Prüfung, öffentliche Dumpsuche und Capture-APK mit Hilfsquellen. [Gesamt-Release herunterladen](https://github.com/mojomedia1812/KQi-300-X-P-Firmware/releases/tag/niu-research-2026-11-29-r1).
+
+**Aktueller Nachweisstand:** Keine eigenständige 300P-Firmware, kein passender vollständiger 300X-Bootloaderdump und keine bestätigte Fahrzeugannahme geänderter Firmware. Die Forschung enthält keine Firmwareübertragung oder Änderung am Scooter.
+
 ## Firmware Analyse im Überblick
 
 **Vollständiges experimentelles Analysepaket:** [ZIP mit DE/EU/US-Originalen, dekodierten Nutzdaten und Rückkodierungswerkzeug](300X/decoded/NIU_300X_Analysepaket_2026-11-29.zip), [Prüfsumme](300X/decoded/SHA256SUMS.txt) und [verständliche Anleitung](docs/firmware-codec.md). Gleich lange geänderte Nutzdaten können einschließlich der beobachteten Vorspann-Wortsumme neu kodiert werden. **Ihre Annahme durch das Fahrzeug ist nicht nachgewiesen; es wurde kein Scooter aktualisiert.**

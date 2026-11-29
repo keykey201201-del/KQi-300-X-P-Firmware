@@ -1,0 +1,33 @@
+{
+  "source": "bounded_expanded_read_only_ota_search",
+  "test_index": 7,
+  "test_label": "EU · leere Software · passende Hardware",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "FOC",
+      "soft_version": "",
+      "hard_version": "KBE01M02"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "FOC",
+  "versions_synthetic": true,
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "FOC",
+        "soft_version": "",
+        "hard_version": "KBE01M02"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  }
+}

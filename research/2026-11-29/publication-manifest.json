@@ -1,0 +1,2653 @@
+{
+  "date": "2026-11-29",
+  "capture_records_published": 45,
+  "identity_field_or_text_redactions": 97,
+  "files": [
+    {
+      "path": "bootloader/dump-hunt/Historienpruefung.json",
+      "bytes": 3575,
+      "sha256": "45ef1c0e1767cf1868614c67735ccd8ea7e0c7e79824914fb7a3ba6ea72e60f3",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Historienpruefung.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/dump-hunt/Kandidatenpruefung.json",
+      "bytes": 70229,
+      "sha256": "2f70d9df255e08f78ca4032fa69d824f8d6107f30f07b77ec6d81e27c933916d",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Kandidatenpruefung.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/dump-hunt/Repositoryinventar.json",
+      "bytes": 20343,
+      "sha256": "9f8796c39e42b147773d0450d90c6a93323e8bb3c79bbe97da76a74d5c54a71d",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Repositoryinventar.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/dump-hunt/Suchbegriffe.md",
+      "bytes": 2329,
+      "sha256": "76d3f504506fddca9426aeb28afca5f9eb0264892ad74bdc4eae349af6c2a17a",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Suchbegriffe.md",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/dump-hunt/Suchbericht.md",
+      "bytes": 11162,
+      "sha256": "e3ba9092ccbe664df5244daceb72cd483edbbd2c09cb409fe689a0774e3dd407",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Suchbericht.md",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/dump-hunt/Suchergebnis.json",
+      "bytes": 2855,
+      "sha256": "958302821a4d11475236247a4244f5847237f42b3727039ebc2b58a451ee97ff",
+      "source": "dist\\NIU_300X_Bootloader_Dumpsuche_2026-11-29\\Suchergebnis.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/offline/App-Belege.txt",
+      "bytes": 56049,
+      "sha256": "58dfca40ff876aec32e9881a004ce3cdfec161463d8278bdb05fa3f72be47c3e",
+      "source": "dist\\NIU_300X_Bootloaderpruefung_2026-11-29\\App-Belege.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/offline/CRC-Originalmethoden.smali.txt",
+      "bytes": 2342,
+      "sha256": "fc47eb93e05390a97080f4e066d5e59f10a9b841e55858e95be193d3c46a78f8",
+      "source": "dist\\NIU_300X_Bootloaderpruefung_2026-11-29\\CRC-Originalmethoden.smali.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/offline/Ergebnis.md",
+      "bytes": 8858,
+      "sha256": "d9f5bcc4d1820a59f0ba91b1441a0ddb970fcfef55ab59b29b8bed0c9417178a",
+      "source": "dist\\NIU_300X_Bootloaderpruefung_2026-11-29\\Ergebnis.md",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/offline/Offline-Ergebnisse.json",
+      "bytes": 9591,
+      "sha256": "8d5e66d1932b1c8a0ae29f5cc42812c3ac8d94de6bd51a1f5d0703754275e235",
+      "source": "dist\\NIU_300X_Bootloaderpruefung_2026-11-29\\Offline-Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/readback/Auslesen-ohne-Update.md",
+      "bytes": 6034,
+      "sha256": "7ff45c98b1af23f4950aad159b1890eb93de65d49f7bb77f425a54e378aca2c4",
+      "source": "dist\\NIU_300X_Readbackpruefung_2026-11-29\\Auslesen-ohne-Update.md",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/readback/DEX-Lesepfad-Strings.json",
+      "bytes": 33139,
+      "sha256": "49a83182f9f1efd6153de66f9759e848f2bb4b75fff79eeeebb21877e673022f",
+      "source": "dist\\NIU_300X_Readbackpruefung_2026-11-29\\DEX-Lesepfad-Strings.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "bootloader/readback/Readback-Ergebnisse.json",
+      "bytes": 16173,
+      "sha256": "5b8e81857fb5761039f009584bae31c67e90a2a25c4818f48e396f135e239cad",
+      "source": "dist\\NIU_300X_Readbackpruefung_2026-11-29\\Readback-Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "capture/offline-checks.txt",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 1666,
+      "sha256": "c60710104bf66a12aad2a0e4890a9ae95f8360f72b38e285247f929ab3f98fea"
+    },
+    {
+      "path": "capture/publication-verification.json",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 1280,
+      "sha256": "6e3530f799b7e2ea99599989fb5bcb5f626cde6583b37def635709c7f89d5929"
+    },
+    {
+      "path": "capture/README.md",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 3399,
+      "sha256": "cfb265447e3279ce427bcdac3d7d8bf78e0598de0f7cf7b7c9d6da8afe55e9a6"
+    },
+    {
+      "path": "ota/captures/000/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/000/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/000/metadata.json",
+      "bytes": 520,
+      "sha256": "468b99dc82e3a9692a876b6d32259f5e986150937ac8eb192260b6607411f23b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/000/summary.json",
+      "bytes": 794,
+      "sha256": "896fefb99fed0807882d34d3fe5f3e3d1010d1d9f03913d393d9d38dea690581",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/001/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/001/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/001/metadata.json",
+      "bytes": 520,
+      "sha256": "b91d490b19eb6b96373214fe9493e87cf0640cc403f9010f927f6f440820f599",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/001/request-context.json",
+      "bytes": 791,
+      "sha256": "f638c3b72b6842621efcda0eb309f5c345ce66550854bd78e03935a5ec3d1dc6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/001/summary.json",
+      "bytes": 794,
+      "sha256": "579e596ffe7dfabbd05298938f72a23c0fbf9603318084ebc3168caafcf0939d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/002/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "0b34aff4589676815b5da55ca704bb121c75e765bc61a2a0448f79ebd66cc946",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/002/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/002/metadata.json",
+      "bytes": 520,
+      "sha256": "c18a0884afb213bf358c08420e46c13af4fffb265793742e38f32e3b919dd391",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/002/request-context.json",
+      "bytes": 924,
+      "sha256": "441783dc70ea8d2f7505e08875d637ef54a1473f1ed29856dac2cee87be72833",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/002/summary.json",
+      "bytes": 794,
+      "sha256": "f72e12914819d221db1908020f8d607eed3042864cd6b5d30546b5fa4d586ad0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/003/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "89646bd2d51c87f6416d535b8feba40fa6b6fae7c3ac351de09523ede1598b19",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/003/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/003/metadata.json",
+      "bytes": 520,
+      "sha256": "ee1e831783d200f1b3d2279de61bcb042d9deab781cb40a137fc1faf661261be",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/003/request-context.json",
+      "bytes": 953,
+      "sha256": "4f8ec0e1d6b64ad88ad55eca225749e08db66f1a435fb2a913a684b0efdc3401",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/003/summary.json",
+      "bytes": 794,
+      "sha256": "26b3fbcce9e3391f30bd48bdc56f1287f90c210b9fecdbc405b8878912c2fce6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/004/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "49509977d2a176c312a79d52d908057ea960ba9d10b3a76ec4f8953b6e1d4c53",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/004/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/004/metadata.json",
+      "bytes": 520,
+      "sha256": "7de5384ee9cbf82b14ffb9bbf412883a18dc78c5b38e9d898af279ddbfb771b8",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/004/request-context.json",
+      "bytes": 924,
+      "sha256": "aa9f8264dedfa9b802986857b4ad9ba0f02530a528c40628494f6d5dff0801f3",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/004/summary.json",
+      "bytes": 794,
+      "sha256": "51d6fa77d231616e20007e3f9339699bcd18f4060a2886b261d454bb8bb881e6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/005/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "ca5c84e3a9fb1dc10d5c093cb32f4d142af0ab1f0b86d80c45dbf40458bd5bbe",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/005/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/005/metadata.json",
+      "bytes": 520,
+      "sha256": "792b40629b81a7a13f63a3987ba54bd6f327d86b1cbbcbbbac38f0bb70b2e8c0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/005/request-context.json",
+      "bytes": 924,
+      "sha256": "a28676f107cbe5765892ecd05f2a9ffabc321a8d712f2d339621c62699d0e7f4",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/005/summary.json",
+      "bytes": 794,
+      "sha256": "85380fbfabf05c8968ca6de68493d28afe60215fad5dcd71a04d536b4d27c165",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/006/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "663076c68dba1b58ae85de13d61834d0f79b53ab3a5ba487214c7c62b297567d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/006/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/006/metadata.json",
+      "bytes": 520,
+      "sha256": "f9035bb2f7b1f30d1574e77160c7a0e96a58e7fa6395417121011bf93ebc7d6e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/006/request-context.json",
+      "bytes": 924,
+      "sha256": "c3f382756f16b293cbc5cd8782f67b57c7ebeb04f71dc8b8ad5850b6c17cf92d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/006/summary.json",
+      "bytes": 794,
+      "sha256": "674773f78fe024f265b765bf21c1f6b4a1bb11aa172159ac8d1e155f7522dcd5",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/007/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "bf960e3c9e3df7032068feb9196de3e7b93d26f49f0ebb0e39994aa4be73da5e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/007/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/007/metadata.json",
+      "bytes": 520,
+      "sha256": "3788fb091de6fced8c85ee3655b54a742d56ca70354c743752e07845af991b09",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/007/request-context.json",
+      "bytes": 924,
+      "sha256": "fd6855b29b0cfe8a44211a6362f58cc7ba1c41bc3595c6b8c053f910a824a697",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/007/summary.json",
+      "bytes": 794,
+      "sha256": "32a81de012c3cb22926b834faeb7adac8d4014f57e631aaf2a0b0c839f7f622c",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/008/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/008/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/008/metadata.json",
+      "bytes": 520,
+      "sha256": "fe659a513fb549b1b4825070f02e28a8471f62448562314d5a0df6c7eb39be63",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/008/summary.json",
+      "bytes": 794,
+      "sha256": "896fefb99fed0807882d34d3fe5f3e3d1010d1d9f03913d393d9d38dea690581",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/009/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/009/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/009/metadata.json",
+      "bytes": 520,
+      "sha256": "ffb9848475e4ff3d72fc39999f04fa81b0da955e8eda33e3c9c80dbb3994603a",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/009/request-context.json",
+      "bytes": 1935,
+      "sha256": "99fef7c292d441e37ff83823bc7bf76e58ec2b2f8c53531c30b63f8708e9d757",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/009/summary.json",
+      "bytes": 794,
+      "sha256": "896fefb99fed0807882d34d3fe5f3e3d1010d1d9f03913d393d9d38dea690581",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/010/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "0b34aff4589676815b5da55ca704bb121c75e765bc61a2a0448f79ebd66cc946",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/010/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/010/metadata.json",
+      "bytes": 520,
+      "sha256": "475abf4d97db2f89946a95869ba28cb6b42a64a2b13a53101d08b7ca709a7250",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/010/request-context.json",
+      "bytes": 1301,
+      "sha256": "6004f4b4e5370a1200386d4f2571de59601480acca7913c6b57f1e8f1bda048f",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/010/summary.json",
+      "bytes": 794,
+      "sha256": "f72e12914819d221db1908020f8d607eed3042864cd6b5d30546b5fa4d586ad0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/011/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "89646bd2d51c87f6416d535b8feba40fa6b6fae7c3ac351de09523ede1598b19",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/011/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/011/metadata.json",
+      "bytes": 520,
+      "sha256": "3041c2d973c7fa9e90c5650b62787d0984616660080abd5e7a7568fbc54227d1",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/011/request-context.json",
+      "bytes": 1330,
+      "sha256": "dea47f68034e1ccf6373cba42bf70881dba4aa388af9ca58a3be46b70065464a",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/011/summary.json",
+      "bytes": 794,
+      "sha256": "26b3fbcce9e3391f30bd48bdc56f1287f90c210b9fecdbc405b8878912c2fce6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/012/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "49509977d2a176c312a79d52d908057ea960ba9d10b3a76ec4f8953b6e1d4c53",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/012/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/012/metadata.json",
+      "bytes": 520,
+      "sha256": "60384b8d6eaf14c4af1e6a1605a8707b7e071e0088e551461c2491602349b7cc",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/012/request-context.json",
+      "bytes": 1301,
+      "sha256": "6ad2e94cc9d224d34205810bc3a7bd49a96a428f6c4337d029a180c69d1673f2",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/012/summary.json",
+      "bytes": 794,
+      "sha256": "51d6fa77d231616e20007e3f9339699bcd18f4060a2886b261d454bb8bb881e6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/013/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "ca5c84e3a9fb1dc10d5c093cb32f4d142af0ab1f0b86d80c45dbf40458bd5bbe",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/013/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/013/metadata.json",
+      "bytes": 520,
+      "sha256": "a3b2d58ff184a15bad5027bde9c1b2a785bc5e453939446c8536c2cad62edd10",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/013/request-context.json",
+      "bytes": 1301,
+      "sha256": "fd548c84147ff6cff5108aeb9c471acacd9aec1cc00f5a36e24cdc534ae0769e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/013/summary.json",
+      "bytes": 794,
+      "sha256": "85380fbfabf05c8968ca6de68493d28afe60215fad5dcd71a04d536b4d27c165",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/014/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "663076c68dba1b58ae85de13d61834d0f79b53ab3a5ba487214c7c62b297567d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/014/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/014/metadata.json",
+      "bytes": 520,
+      "sha256": "0aed37eecb8609555988005bd201c665ecfec8801695bef9389716cf292ebd2b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/014/request-context.json",
+      "bytes": 1301,
+      "sha256": "32299787cf8dd45a9da437d96e6f1afb69a153c37c6ff2da3ffb2787cdeba137",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/014/summary.json",
+      "bytes": 794,
+      "sha256": "674773f78fe024f265b765bf21c1f6b4a1bb11aa172159ac8d1e155f7522dcd5",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/015/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "bf960e3c9e3df7032068feb9196de3e7b93d26f49f0ebb0e39994aa4be73da5e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/015/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/015/metadata.json",
+      "bytes": 520,
+      "sha256": "1d5b187631f5a7c72dc5a9dd05a43bd156126fc3ecdc4e2f76b316611d05dffe",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/015/request-context.json",
+      "bytes": 1301,
+      "sha256": "6a58997d7c24bcbda18b904cbc85d1c9dc6997df654d3256b5745d75469e8511",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/015/summary.json",
+      "bytes": 794,
+      "sha256": "32a81de012c3cb22926b834faeb7adac8d4014f57e631aaf2a0b0c839f7f622c",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/016/decoded-response.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/016/download-links.txt",
+      "bytes": 72,
+      "sha256": "215b8c6d8d850ad2258961c8c818284775fef3feaa216c3553045279f861108b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/016/metadata.json",
+      "bytes": 521,
+      "sha256": "775c31649457a8681164c31d80089b6ae6d56ff004c18c0d630f099f4c1aabd1",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/016/request-context.json",
+      "bytes": 1521,
+      "sha256": "705a5bfc61bb938b62613c37b63ca89e0286d31a4454fbd1f023330013ee0194",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/016/summary.json",
+      "bytes": 1010,
+      "sha256": "2af84a186eac400702aa2f47b8a7f4f740187dedaaa88d1a1eecfe55eb60ff5e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/017/decoded-response.json",
+      "bytes": 1071,
+      "sha256": "f5c14eb5271f96837347373d4fb85ecb8f8b188c6edf2a6ebdbe3e5b82d454e0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/017/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/017/metadata.json",
+      "bytes": 520,
+      "sha256": "15a919146bdb148cfb3df237681e8962d9aa21593c5f0c6185b3ed88ee1c35c8",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/017/request-context.json",
+      "bytes": 1521,
+      "sha256": "4426890b75fa97883dec1e43ba11e2627a21369c9dfe4e97d8a4a91afe237c7c",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/017/summary.json",
+      "bytes": 794,
+      "sha256": "26b3fbcce9e3391f30bd48bdc56f1287f90c210b9fecdbc405b8878912c2fce6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/018/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "7d74f8c7e378c98046907fc83b511af066bce0be8f0fc6918ed3291d61f07131",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/018/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/018/metadata.json",
+      "bytes": 520,
+      "sha256": "e5f23c8d88341ddc735f48d20784da55bbbe2bd7fb21ea74f8667a55aa57b27f",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/018/request-context.json",
+      "bytes": 1503,
+      "sha256": "9c4611e91b4921d2f4ff144373345dff1b2057af90d807f6d0245febd6aaca49",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/018/summary.json",
+      "bytes": 794,
+      "sha256": "c37e3d0508b8c28e254078b0f910a32f1145544b679ae5f514165ab725a8dc77",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/019/decoded-response.json",
+      "bytes": 73,
+      "sha256": "fbf8a6d9f7a4ba3492b6ec51915c9dce0365847e95d041a94ebfa11d723026f6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/019/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/019/metadata.json",
+      "bytes": 512,
+      "sha256": "55320bd1e75e0ef0e290156eb7610134e3341981a2939eab3806e73f56c5cb30",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/019/request-context.json",
+      "bytes": 541,
+      "sha256": "727d955a1b2f2567fe868ba806d6e30300a4c8433542a10788d5f169305b9cc1",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/019/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/020/decoded-response.json",
+      "bytes": 229,
+      "sha256": "9fd7bf86fa21936460c46a6eaa73c6a32311321579404bc32b7ac7adb2dc1f48",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/020/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/020/metadata.json",
+      "bytes": 513,
+      "sha256": "a54fa0303db25ebaad078f94a57cd82745948ac2e2aebf0a1f946a6a3b6ba301",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/020/request-context.json",
+      "bytes": 492,
+      "sha256": "ca68b6b19814b89215c3d4e2af56240afd90dcec4c792da74f28606a3f836cab",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/020/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/021/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/021/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/021/metadata.json",
+      "bytes": 520,
+      "sha256": "0d9e8ea57756d4e2df6c8d1abb3217024e61194a3c28218f3e9f274dc65cc30c",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/021/request-context.json",
+      "bytes": 810,
+      "sha256": "5662a49b3cb19047fa8c527b56e7dd0701168a723cf5907470fa1fe6a01ab2f6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/021/summary.json",
+      "bytes": 794,
+      "sha256": "b627f0c9ae343ca8730f0ebec84abe1f6712701f7561bc6954c3dc2cde136097",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/022/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/022/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/022/metadata.json",
+      "bytes": 520,
+      "sha256": "efe92d5f0ae090ec79daa99e62f6b7f45749ee246fe989dcf001ebf485bc0490",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/022/request-context.json",
+      "bytes": 812,
+      "sha256": "6ea6e190764c6ed0618c20e2722e61298e9f3007c381284a08171a316fc167ec",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/022/summary.json",
+      "bytes": 794,
+      "sha256": "b627f0c9ae343ca8730f0ebec84abe1f6712701f7561bc6954c3dc2cde136097",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/023/decoded-response.json",
+      "bytes": 199,
+      "sha256": "91b246b4eb3ec32a3da63f07d10e70914eaf45dda472551ccc574203a41bfedd",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/023/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/023/metadata.json",
+      "bytes": 513,
+      "sha256": "ee256b4bbb1695d17da0f242f14686107438f7bcfbb49ba10a155e19e9866d8c",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/023/request-context.json",
+      "bytes": 562,
+      "sha256": "d5816c805be0e9640b4cfff9ae1bd40d67b022e8d2f7bb3e46d5bee6db14935d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/023/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/024/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/024/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/024/metadata.json",
+      "bytes": 520,
+      "sha256": "1c5cb881724ec8784366c9396baa2c2c8caa11afed4789634fe2d21951284b9e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/024/request-context.json",
+      "bytes": 812,
+      "sha256": "273d26801fe10c91269c55a2da4f7d87985a0bc44125303620694027e5e45cbd",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/024/summary.json",
+      "bytes": 794,
+      "sha256": "b627f0c9ae343ca8730f0ebec84abe1f6712701f7561bc6954c3dc2cde136097",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/025/decoded-response.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/025/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/025/metadata.json",
+      "bytes": 519,
+      "sha256": "f1096b7406e09bd6de5c844d55b7f6ef790f6329cb406602790c339040734cd0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/025/request-context.json",
+      "bytes": 784,
+      "sha256": "0491df22c89441ca8ad666e224857117d30b847b5d54c721926f25aac63b5ace",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/025/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/026/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "0880121d0e882d80906a2873aede0f08fe0bbe28662c5de18d9eee478f500c1f",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/026/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/026/metadata.json",
+      "bytes": 520,
+      "sha256": "a4b9129b84ae76781b90683d1896cbd1e3794eee521507ebec028ec5a0587fef",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/026/request-context.json",
+      "bytes": 824,
+      "sha256": "0afce219f83f65950d1ce136a59c98199ce4f3e0db28f27dde4c8fb583401417",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/026/summary.json",
+      "bytes": 794,
+      "sha256": "89172be4ef4ac460084fa5da290913a3f1bb7e71d0e39d668d7330eb8f19b2d0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/027/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "3213a7b39d3fb24f4856d6154dc5e9ae5f3e64f317c3f26fa1e1b84ee5f8b1ad",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/027/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/027/metadata.json",
+      "bytes": 520,
+      "sha256": "2a6516fc919e7adf943fda73c5d11f322e5234e80cd7e01cb8d8f994f7bc3493",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/027/request-context.json",
+      "bytes": 823,
+      "sha256": "1a13b96f4b092cb4ded2d5cb6a4a955a1da71fbf0701b5b357c9ca3d70e26e72",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/027/summary.json",
+      "bytes": 794,
+      "sha256": "d5fa7586a6b3ae02a26bb92b3f7340bd42b52a93900ed83ee1c31e26528ab477",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/028/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "0096b512d72e10d08414af91dfc5bcdcb96f82d082b3ffcde79cdee56963ef4b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/028/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/028/metadata.json",
+      "bytes": 520,
+      "sha256": "0d9aabd435902e05db794d67185e9a9fa20a8af868775d45325e398d00cebd6e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/028/request-context.json",
+      "bytes": 823,
+      "sha256": "5022030fbadf15e3b5fd912dfebe985911db873f35db61ae3294cab4a0f112a6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/028/summary.json",
+      "bytes": 794,
+      "sha256": "8c4f67b04449357c8aa54f587bd7decb6a111ec63deeda79442e93ac2051b0a6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/029/decoded-response.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/029/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/029/metadata.json",
+      "bytes": 519,
+      "sha256": "0a6bda6ef4302f4f44cf1b2248f38179105a5ef7789ae1a222d136b3c6e40ca9",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/029/request-context.json",
+      "bytes": 784,
+      "sha256": "d1ce53b78961ed71c9588987ac26d0ddcd0f855242fc6e368b9082f569d97fd0",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/029/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/030/decoded-response.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/030/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/030/metadata.json",
+      "bytes": 519,
+      "sha256": "d986fe59d0286b7424782804cdec4292353dd04d0775dc3bb96640bb72eca802",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/030/request-context.json",
+      "bytes": 784,
+      "sha256": "968ec37b4e080156995b945e89ed1514ddf42453b09e6c3ba25c3c9f2ee8454b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/030/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/031/decoded-response.json",
+      "bytes": 199,
+      "sha256": "91b246b4eb3ec32a3da63f07d10e70914eaf45dda472551ccc574203a41bfedd",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/031/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/031/metadata.json",
+      "bytes": 513,
+      "sha256": "f05098b914fff206a51a5bd2e850071f4a8fe9879f1207a62b45fd7ff99981f5",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/031/request-context.json",
+      "bytes": 561,
+      "sha256": "605eba98c2f34099aec2f056c0ba0f7d5d688b8c5e6e07cac7acbb13eae1b0a7",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/031/summary.json",
+      "bytes": 86,
+      "sha256": "3caf1c5c1f7c974f55e1302c5d37e6e2d9c9a103ffa5935511475dccb5f6da31",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/032/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "1022001db1df0768298673135ce2604787b9693e22cbffbd9a4fe9db5467f98d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/032/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/032/metadata.json",
+      "bytes": 520,
+      "sha256": "dfe6a6b28d694772f56de8b5b7351d1f31fe7bf285223b6b720c0eb6f5fa61b7",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/032/request-context.json",
+      "bytes": 1804,
+      "sha256": "d665628e1eedec1b64f98e8c65ea3a951228aadb6bdcd7a2a8a6cafd9f224c22",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/032/summary.json",
+      "bytes": 794,
+      "sha256": "5032447e05115ee262c9dc741b51c7dd268ced3ad7b5c49feabc745ebbfbde7b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/033/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/033/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/033/metadata.json",
+      "bytes": 520,
+      "sha256": "3e251315fb3b180b114321d3735aeb796a226492879b7d60c2d1c6bd4beb42fa",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/033/request-context.json",
+      "bytes": 1763,
+      "sha256": "89b00c008885337bf2590b6b6e69f16994058d8fce3d24f64b17a3661d09fdab",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/033/summary.json",
+      "bytes": 794,
+      "sha256": "896fefb99fed0807882d34d3fe5f3e3d1010d1d9f03913d393d9d38dea690581",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/034/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/034/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/034/metadata.json",
+      "bytes": 520,
+      "sha256": "eaaf789303a58d2e8882fa54bab6e3e44ea57de8e915a623a444089a91037725",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/034/request-context.json",
+      "bytes": 1771,
+      "sha256": "8b831eaec940be78cf5136f25b26408031018c41312e56ce4823ff6cbe609b55",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/034/summary.json",
+      "bytes": 794,
+      "sha256": "579e596ffe7dfabbd05298938f72a23c0fbf9603318084ebc3168caafcf0939d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/035/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "384ed32a78fb30e86459d1752415544861449460c76d90c218d148acc4aa0779",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/035/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/035/metadata.json",
+      "bytes": 520,
+      "sha256": "0d32412298b3523843d63f6a8da44a3ebccf624d1f3fc16d16d4dd3bc92dbf77",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/035/request-context.json",
+      "bytes": 1771,
+      "sha256": "ba6caf2481bab15df269ab580a549044e3ceedb4024836bd0bba62913e00cb68",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/035/summary.json",
+      "bytes": 794,
+      "sha256": "4861de4e401e13d47584afd77192ccfb2fd4d2750022d336610fcc737de802ea",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/036/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/036/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/036/metadata.json",
+      "bytes": 520,
+      "sha256": "0250fc41bd4640968829522580353ea14a9c6ddd3cac42f0e970e641b903bcbd",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/036/request-context.json",
+      "bytes": 1641,
+      "sha256": "9af8ea089897816a6b38a43858a582b01739ecf920c67379ab3ff6498c128df6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/036/summary.json",
+      "bytes": 794,
+      "sha256": "579e596ffe7dfabbd05298938f72a23c0fbf9603318084ebc3168caafcf0939d",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/037/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/037/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/037/metadata.json",
+      "bytes": 520,
+      "sha256": "411e9e33c1c0fbd7fcfce46269dbf81bf23116ce854d350d9f2bc607ff17ffb6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/037/request-context.json",
+      "bytes": 1644,
+      "sha256": "ccc0b1d9ef2f224bb363f712da96e799983c3cd1da25266cf09e77ef62f2c41a",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/037/summary.json",
+      "bytes": 794,
+      "sha256": "896fefb99fed0807882d34d3fe5f3e3d1010d1d9f03913d393d9d38dea690581",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/038/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "384ed32a78fb30e86459d1752415544861449460c76d90c218d148acc4aa0779",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/038/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/038/metadata.json",
+      "bytes": 520,
+      "sha256": "f7801bd95f7aaf7bffb470cb8d13718866ec621bce49446856daa954fbf3eeab",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/038/request-context.json",
+      "bytes": 1627,
+      "sha256": "d5e57e19922196d46cfa2e33f68644f822b517a1ef194b4f4c218e0e7e8d3eda",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/038/summary.json",
+      "bytes": 794,
+      "sha256": "4861de4e401e13d47584afd77192ccfb2fd4d2750022d336610fcc737de802ea",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/039/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "5d846e4ece0c17eff466b7601efb4e7135f722c225239b5088072b94dc2e40ea",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/039/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/039/metadata.json",
+      "bytes": 520,
+      "sha256": "b37634f08aae7b0fcd8dab38a2f97dbc313a4745945efbe28e531a736e53596f",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/039/request-context.json",
+      "bytes": 1031,
+      "sha256": "3dbbaba9a96ce99997fdf4fb7d3348f4fcf37bbc00f14417322fa59556c5b786",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/039/summary.json",
+      "bytes": 794,
+      "sha256": "df5c45e472f6e5545d1d900f6b44642bfadecf8c42bce3b25ba48a1882e6a7ed",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/040/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "da465477ca818aab9cd85f023018cfe400e1c145ba108ffdbb03661be5ef09b8",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/040/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/040/metadata.json",
+      "bytes": 520,
+      "sha256": "bd0dff028ff74da363e1caa308fef062148ecb79f5366226e67f8ed5f48c9960",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/040/request-context.json",
+      "bytes": 960,
+      "sha256": "c64132e39650a41ddffd1727f8e97f2f5d3cfa97edff54a0c662359957543eb6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/040/summary.json",
+      "bytes": 794,
+      "sha256": "c0db114b90e5092bd1148125d073b330fff5be1a3ecbc57cd2630014af15f58f",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/041/decoded-response.json",
+      "bytes": 1061,
+      "sha256": "528a5dcf75d840186dcf6b752c68280b0a056c49f0022584d0d0e57c127f2dbe",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/041/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/041/metadata.json",
+      "bytes": 520,
+      "sha256": "65a4d13d1e79da350d464b182ad2abfc5ddb42ce16afb63947b9b6e98ee6ebb1",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/041/request-context.json",
+      "bytes": 937,
+      "sha256": "ecff7f24eb359d39d250b893eadef501c27cee6e12837cb1fcdb2719914c1ef9",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/041/summary.json",
+      "bytes": 794,
+      "sha256": "695511f77baf6c12033f179344942cb379eac59cdf1c95c5737c48603cf42088",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/042/decoded-response.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/042/download-links.txt",
+      "bytes": 72,
+      "sha256": "215b8c6d8d850ad2258961c8c818284775fef3feaa216c3553045279f861108b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/042/metadata.json",
+      "bytes": 521,
+      "sha256": "b6fcff5ba689865ca01e7d1c6cda1df74cec645ad2c853e6e607b5283724bd53",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/042/request-context.json",
+      "bytes": 1637,
+      "sha256": "e48ee34a81da7856e09290f1b8325583b480337199da677471407f1ba118a447",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/042/summary.json",
+      "bytes": 1010,
+      "sha256": "2af84a186eac400702aa2f47b8a7f4f740187dedaaa88d1a1eecfe55eb60ff5e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/043/decoded-response.json",
+      "bytes": 122,
+      "sha256": "2ad8fffe97e97fce16b761a948a50c6d0aaf16ea1f024a1226cfc0e296fb4f77",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/043/download-links.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/043/metadata.json",
+      "bytes": 520,
+      "sha256": "e6c70619f52fe61347bd8412858255e903b4214e9921b3b941e191e4228ff100",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/043/request-context.json",
+      "bytes": 1239,
+      "sha256": "e1ac930d9319db3ecf6125218c5af2eb79aaf01d9cfb1c31c528f74ee4b48ab3",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/043/summary.json",
+      "bytes": 89,
+      "sha256": "c4544cfb188efec388b05de797cd690d72756c81d19098ad1fa577f5b65b8636",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/044/decoded-response.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/044/download-links.txt",
+      "bytes": 72,
+      "sha256": "215b8c6d8d850ad2258961c8c818284775fef3feaa216c3553045279f861108b",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/044/metadata.json",
+      "bytes": 521,
+      "sha256": "f3aad28fb79824f37e99db37fbf95ee9821623b65c978aae826c3d844e5cdcf6",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/044/request-context.json",
+      "bytes": 1722,
+      "sha256": "6acfa208d073c0f5ca5284aa78668c079aa084939911920459081219d46f35ab",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/044/summary.json",
+      "bytes": 1010,
+      "sha256": "2af84a186eac400702aa2f47b8a7f4f740187dedaaa88d1a1eecfe55eb60ff5e",
+      "source": "final cumulative phone export (private original retained locally)",
+      "transformation": "anonymized derivative; opaque transport body deliberately omitted"
+    },
+    {
+      "path": "ota/captures/hardware-cache-audit.json",
+      "bytes": 5182,
+      "sha256": "417ccd76f2cc12dd90e0a0ada4841fd5b0750f07cac9eea45b3a71f26d2b3dc6",
+      "source": "final cumulative phone export",
+      "transformation": "anonymized hardware-cache audit"
+    },
+    {
+      "path": "ota/historical/loose/Hinweise.txt",
+      "bytes": 1807,
+      "sha256": "1cbd52908b15ee985212d7d820aed31cc5f8e3789fb56bb59e16041cfc217f65",
+      "source": "dist\\Hinweise.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Hardware_Originalanfrage_2026-11-26.json",
+      "bytes": 1935,
+      "sha256": "99fef7c292d441e37ff83823bc7bf76e58ec2b2f8c53531c30b63f8708e9d757",
+      "source": "dist\\NIU_Hardware_Originalanfrage_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Hardwarecache_2026-11-26.json",
+      "bytes": 1634,
+      "sha256": "1644c9d3346d9398d4b5a60e8677bb12b47d29e0cbd318387b088c90de6cbbc6",
+      "source": "dist\\NIU_Hardwarecache_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Hardwarecache_Bluetooth_2026-11-26.json",
+      "bytes": 1634,
+      "sha256": "9411df65944d1ed029d57ad00a579564246dbd37014e28e985f21922cc469da4",
+      "source": "dist\\NIU_Hardwarecache_Bluetooth_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Hardwarepruefung_2026-11-26.json",
+      "bytes": 1664,
+      "sha256": "e3f9bb985b2a132d1e16a032d04ebbd4cc7b97cf3d5b73b4e6edd17ff6cf1f6d",
+      "source": "dist\\NIU_Hardwarepruefung_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_OTA_Abfragekontext_2026-11-26.json",
+      "bytes": 791,
+      "sha256": "f638c3b72b6842621efcda0eb309f5c345ce66550854bd78e03935a5ec3d1dc6",
+      "source": "dist\\NIU_OTA_Abfragekontext_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_OTA_Serverantwort_2026-11-26.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "dist\\NIU_OTA_Serverantwort_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_OTA_Testplan_Altversionen_2026-11-26.json",
+      "bytes": 1337,
+      "sha256": "a9c12b9ced628dc1155736ad6235a59d7b746b9d1f87b03969e142c02885f71e",
+      "source": "dist\\NIU_OTA_Testplan_Altversionen_2026-11-26.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_5.12.2_test_Anleitung.txt",
+      "bytes": 2497,
+      "sha256": "3e88e67cc113d0126f8d483aaf18a8027cae2070ca1b692abbfe0ad532a991fe",
+      "source": "dist\\NIU_Patch_5.12.2_test_Anleitung.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_5.12.2_test_SHA256.txt",
+      "bytes": 92,
+      "sha256": "73b11221a65aad90cfe93673138389b4177eee5ab217256933c24a27d84f9f2f",
+      "source": "dist\\NIU_Patch_5.12.2_test_SHA256.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_5.12.2_test_verification.json",
+      "bytes": 1713,
+      "sha256": "4e5f44be4b41eb905bf9ac43c15739f51d2a85f8080aab114a8ce186d9df93d7",
+      "source": "dist\\NIU_Patch_5.12.2_test_verification.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_Anleitung.txt",
+      "bytes": 1457,
+      "sha256": "4016d42d58468266295cd08e57777e0916559775e94f746ea6a8d82b2ee6b981",
+      "source": "dist\\NIU_Patch_Anleitung.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_Hinweise.txt",
+      "bytes": 856,
+      "sha256": "65a628e3885394f4b40fa7574c1c1c83e6851d5e0ecccfde73921521ba118bf3",
+      "source": "dist\\NIU_Patch_Hinweise.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_OTA_Capture_Anleitung.txt",
+      "bytes": 11927,
+      "sha256": "67acfd133300655e0ab9064028a8a64484d0cd0c0a6c11f5fd0887a04cce1543",
+      "source": "dist\\NIU_Patch_OTA_Capture_Anleitung.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_OTA_Capture_SHA256.txt",
+      "bytes": 92,
+      "sha256": "e8b268b725cb8ba7e7c507336b9ac09fd616c58a2c1ea26668fb679e61a69c41",
+      "source": "dist\\NIU_Patch_OTA_Capture_SHA256.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_OTA_Capture_verification.json",
+      "bytes": 1674,
+      "sha256": "9eb4208c590bbf6068bd9588464595908bf0b76c9ac53285020e3a56ba98bbac",
+      "source": "dist\\NIU_Patch_OTA_Capture_verification.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_SHA256.txt",
+      "bytes": 80,
+      "sha256": "9f34db0e70c43cc659028cf989c457f10a0f8c795240432abb0f57147263e5a5",
+      "source": "dist\\NIU_Patch_SHA256.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/NIU_Patch_verification.json",
+      "bytes": 2085,
+      "sha256": "54d3d37bd7865fbd19fb692ebcd47cefd30b4203aa83279fec48076c5b6a44fe",
+      "source": "dist\\NIU_Patch_verification.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/loose/verification.json",
+      "bytes": 1586,
+      "sha256": "1f814e5642dfe5f5d7e5409cbf9bf58f916cd411ba5561b5e0f5416c4cb0a94f",
+      "source": "dist\\verification.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Anfragekontext_ohne_SN.json",
+      "bytes": 1239,
+      "sha256": "e1ac930d9319db3ecf6125218c5af2eb79aaf01d9cfb1c31c528f74ee4b48ab3",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Anfragekontext_ohne_SN.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Ergebnis.txt",
+      "bytes": 1369,
+      "sha256": "e01f71f0e025eda3087f508ae118330a25c904c551509ce6f1d9c86741a1af40",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Ergebnis.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Kontrolle/02_checkupdate.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Kontrolle\\02_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Kontrolle/Ergebnisse.json",
+      "bytes": 452,
+      "sha256": "e5435fb798eec03d44571881551f5e39b3386052f5457d041497a1a1d8bd6be5",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Kontrolle\\Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Originalantwort_ohne_SN.json",
+      "bytes": 122,
+      "sha256": "2ad8fffe97e97fce16b761a948a50c6d0aaf16ea1f024a1226cfc0e296fb4f77",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Originalantwort_ohne_SN.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Abfrage_2026-11-29/Pruefergebnis.json",
+      "bytes": 1267,
+      "sha256": "1755515caf7771b2575e9c7a60613fba5e361deb9bdbc524f097b79fb52f98b7",
+      "source": "dist\\NIU_300P_Abfrage_2026-11-29\\Pruefergebnis.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/CDN_Dateinamensuche.json",
+      "bytes": 696,
+      "sha256": "4c841ecfafdcf9f9791aa8b71b24451d8c0265e851a5c2645107d73862fe5abc",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\CDN_Dateinamensuche.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Kontrolle/02_checkupdate.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Kontrolle\\02_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Kontrolle/Ergebnisse.json",
+      "bytes": 452,
+      "sha256": "659fccfde7c05c911e52079af29cbc1ae353e6cfb6505d19f87fe56bec3ff6e2",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Kontrolle\\Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Kontrolle/Testplan.json",
+      "bytes": 3781,
+      "sha256": "2ab6ee6e0cec65474d758c6ff85f6ba99f0d23593f380b68996d81ce42789a3c",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Kontrolle\\Testplan.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Quellen_und_Nachweisstatus.json",
+      "bytes": 2206,
+      "sha256": "a451b7942b0233f84190d256d4fbe32bc1c22b00dcb165ce18019ac460a67aa0",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Quellen_und_Nachweisstatus.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/00_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "1022001db1df0768298673135ce2604787b9693e22cbffbd9a4fe9db5467f98d",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\00_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/01_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\01_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/02_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\02_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/03_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "384ed32a78fb30e86459d1752415544861449460c76d90c218d148acc4aa0779",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\03_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/04_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "cefcb1a3faa2166d376cfb6966ad99571d230f1b7c970112cefad7fcd103df46",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\04_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/05_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "e7f6eaf5f69e5568ec665ee51f7c2e6459915c9ed25dbdc4a61624c0d93f1904",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\05_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/06_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "384ed32a78fb30e86459d1752415544861449460c76d90c218d148acc4aa0779",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\06_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/07_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "5d846e4ece0c17eff466b7601efb4e7135f722c225239b5088072b94dc2e40ea",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\07_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/08_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "da465477ca818aab9cd85f023018cfe400e1c145ba108ffdbb03661be5ef09b8",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\08_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/09_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "528a5dcf75d840186dcf6b752c68280b0a056c49f0022584d0d0e57c127f2dbe",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\09_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/10_checkupdate.json",
+      "bytes": 122,
+      "sha256": "2ad8fffe97e97fce16b761a948a50c6d0aaf16ea1f024a1226cfc0e296fb4f77",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\10_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/Ergebnisse.json",
+      "bytes": 6747,
+      "sha256": "35feb7a5f09dbf393f59f838649400820fce1f27b5f01dc7bddbde7d849b202e",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Servertests/Testplan.json",
+      "bytes": 3637,
+      "sha256": "09611955fb404afdbde895794b48236cb198093d93d94ac26e884fe7d6fc10c0",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Servertests\\Testplan.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_300P_Originalversionen_2026-11-26/Testplan_mit_Nachweisstatus.json",
+      "bytes": 3851,
+      "sha256": "2bf0c7c853190dcd57d270e235c9339d30cd25b662d1d670dd9faa4ef49fa252",
+      "source": "dist\\NIU_300P_Originalversionen_2026-11-26\\Testplan_mit_Nachweisstatus.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/DE/KBE38M02.bin",
+      "bytes": 29696,
+      "sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\DE\\KBE38M02.bin",
+      "transformation": "copy"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/DE/upstream-update.json",
+      "bytes": 338,
+      "sha256": "a8853c69898bd5a65e7f121dff45484940b405b946d9e0cefc1d5aad92112237",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\DE\\upstream-update.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/EU/KBE01M02.bin",
+      "bytes": 29696,
+      "sha256": "9e91ea7dab2050556fcdb967e5573e8b932d9ef2be30d9b55b3aa9cb0de2ad1e",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\EU\\KBE01M02.bin",
+      "transformation": "copy"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/EU/upstream-update.json",
+      "bytes": 341,
+      "sha256": "a6fd12cfcd3f80c03f698835b8829d7c566afc3d8a10708c384f2202f39c1fe4",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\EU\\upstream-update.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/US/KBE13M02.bin",
+      "bytes": 29696,
+      "sha256": "fbc1390c7f0befbd4e66958a36454cec045d4a0e0517e8dca006b6cf9f169f3e",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\US\\KBE13M02.bin",
+      "transformation": "copy"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/300X/US/upstream-update.json",
+      "bytes": 341,
+      "sha256": "5ed0ac85561480a2828ddb63584b68fe784421688f123077bcbb65c7f1e0cac8",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\300X\\US\\upstream-update.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Abrufweg.txt",
+      "bytes": 2821,
+      "sha256": "095df88bebbe301b53278a2c35725fb2b8602f7c9d81f2476eb74ce1fb23e2ff",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Abrufweg.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Erfolgreiche_Klartextanfrage_DE.json",
+      "bytes": 533,
+      "sha256": "5a5f92a223745bb90325598a7e3db246cc58fb5011a5c4afcaa23aaf3e1aac4a",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Erfolgreiche_Klartextanfrage_DE.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Ergebnis.txt",
+      "bytes": 2350,
+      "sha256": "f51874218acecbb01bf76eaa06aee58de14d4b83d63a22baf835bc69a1faddcb",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Ergebnis.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/ForkFiles.json",
+      "bytes": 8953,
+      "sha256": "fb4ac68aa97008f42af78c662d6deabe166435db1dd26d29301184ed1393f4b4",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\ForkFiles.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/GleicherUploadordner_Regionen.json",
+      "bytes": 241,
+      "sha256": "2fc510d4b9d86e0ae9e144bea9bb3c0f827a1f90554cdf8b5abf846276098588",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\GleicherUploadordner_Regionen.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/HistorischeURLs.json",
+      "bytes": 863,
+      "sha256": "abfd4829491e18e974dbc93c04b20e779e1515d40a156f8a5c71b2bedc81fa2f",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\HistorischeURLs.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/NIU-Originaldownloads/DE/Downloadnachweis.json",
+      "bytes": 456,
+      "sha256": "6a4d81ae310b892f1e74e070433914264e546066619d2f17fc9326a072084e2f",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\NIU-Originaldownloads\\DE\\Downloadnachweis.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/NIU-Originaldownloads/DE/KBE38M02.bin",
+      "bytes": 29696,
+      "sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\NIU-Originaldownloads\\DE\\KBE38M02.bin",
+      "transformation": "copy"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/OeffentlicheQuellen_Kurzbericht.json",
+      "bytes": 2180,
+      "sha256": "c3f198b081d7dabeb6e0e379fbdbb260589e559e180924f8974fdd24b49b6016",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\OeffentlicheQuellen_Kurzbericht.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/OeffentlicheWebarchive.json",
+      "bytes": 369,
+      "sha256": "69eacb73986ee2529e85e6f7a9f1ade66fc13aa6218fb83dfbf7d1783780c1b4",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\OeffentlicheWebarchive.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Pruefergebnis.json",
+      "bytes": 2237,
+      "sha256": "cd47637a0d90d69ebe5dd0c4ef55c8cbbc02bd9e912f2f092e27ebb13c2f98bc",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Pruefergebnis.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/00_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "7d74f8c7e378c98046907fc83b511af066bce0be8f0fc6918ed3291d61f07131",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\00_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/01_checkupdate.json",
+      "bytes": 1071,
+      "sha256": "f5c14eb5271f96837347373d4fb85ecb8f8b188c6edf2a6ebdbe3e5b82d454e0",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\01_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/02_checkupdate.json",
+      "bytes": 1769,
+      "sha256": "943ad3a06d8a517bd40cd0a1b9066825396277a1cefef0b6bb08a354778278ef",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\02_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/03_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "0880121d0e882d80906a2873aede0f08fe0bbe28662c5de18d9eee478f500c1f",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\03_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/04_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "3213a7b39d3fb24f4856d6154dc5e9ae5f3e64f317c3f26fa1e1b84ee5f8b1ad",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\04_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/05_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "0096b512d72e10d08414af91dfc5bcdcb96f82d082b3ffcde79cdee56963ef4b",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\05_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/06_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\06_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/07_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\07_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/08_checkupdate.json",
+      "bytes": 1061,
+      "sha256": "af2658b0101c1551d35974ba23418578ea494dbcd538babbd3ba0248a37d241b",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\08_checkupdate.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/09_has_upgrade.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\09_has_upgrade.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/10_has_upgrade.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\10_has_upgrade.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/11_has_upgrade.json",
+      "bytes": 96,
+      "sha256": "76399116da7426b8358271427a8cae31d506dad1382066a0fcb042bbb3595645",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\11_has_upgrade.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/12_logs.json",
+      "bytes": 73,
+      "sha256": "fbf8a6d9f7a4ba3492b6ec51915c9dce0365847e95d041a94ebfa11d723026f6",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\12_logs.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/13_limit.json",
+      "bytes": 229,
+      "sha256": "9fd7bf86fa21936460c46a6eaa73c6a32311321579404bc32b7ac7adb2dc1f48",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\13_limit.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/14_check.json",
+      "bytes": 199,
+      "sha256": "91b246b4eb3ec32a3da63f07d10e70914eaf45dda472551ccc574203a41bfedd",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\14_check.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/15_check.json",
+      "bytes": 199,
+      "sha256": "91b246b4eb3ec32a3da63f07d10e70914eaf45dda472551ccc574203a41bfedd",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\15_check.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/Anfragekontexte.json",
+      "bytes": 15182,
+      "sha256": "f8cd2c58a53b7fae1a5170b7bb81174cb25955d6d741934dd35dea67f11c1e2e",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\Anfragekontexte.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/Ergebnisse.json",
+      "bytes": 5680,
+      "sha256": "498cb69643cb9e5dd68863943fc96e37394ecc6ae95ac1758b931b35ad8759c7",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\Ergebnisse.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/Servertests/Testplan.json",
+      "bytes": 3781,
+      "sha256": "2ab6ee6e0cec65474d758c6ff85f6ba99f0d23593f380b68996d81ce42789a3c",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\Servertests\\Testplan.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_Firmwaresuche_2026-11-26/SHA256SUMS.original.txt",
+      "bytes": 365,
+      "sha256": "938ff996a8d32a43a974761c638df3d68e3f067b3fcc19d2a1ffc8356f959442",
+      "source": "dist\\NIU_Firmwaresuche_2026-11-26\\SHA256SUMS.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/DE_KBE38D01.json",
+      "bytes": 1061,
+      "sha256": "ca5c84e3a9fb1dc10d5c093cb32f4d142af0ab1f0b86d80c45dbf40458bd5bbe",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\DE_KBE38D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/DE_KBE38D02.json",
+      "bytes": 1061,
+      "sha256": "0b34aff4589676815b5da55ca704bb121c75e765bc61a2a0448f79ebd66cc946",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\DE_KBE38D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/Ergebnis.txt",
+      "bytes": 1599,
+      "sha256": "e553862418a0932a1cca1df55f703c8f9eb34201c33e6a94f21089efe20d71ea",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\Ergebnis.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/EU_KBE01D01.json",
+      "bytes": 1061,
+      "sha256": "663076c68dba1b58ae85de13d61834d0f79b53ab3a5ba487214c7c62b297567d",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\EU_KBE01D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/EU_KBE01D02.json",
+      "bytes": 1061,
+      "sha256": "89646bd2d51c87f6416d535b8feba40fa6b6fae7c3ac351de09523ede1598b19",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\EU_KBE01D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/results.json",
+      "bytes": 3668,
+      "sha256": "6179c762fde6d14f1ebaa2da04a6fbc215a0c2a7f043a643225b620eb5062f62",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\results.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/US_KBE13D01.json",
+      "bytes": 1061,
+      "sha256": "bf960e3c9e3df7032068feb9196de3e7b93d26f49f0ebb0e39994aa4be73da5e",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\US_KBE13D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Altversionen_2026-11-26/US_KBE13D02.json",
+      "bytes": 1061,
+      "sha256": "49509977d2a176c312a79d52d908057ea960ba9d10b3a76ec4f8953b6e1d4c53",
+      "source": "dist\\NIU_OTA_Altversionen_2026-11-26\\US_KBE13D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/Anfragekontexte.json",
+      "bytes": 8396,
+      "sha256": "6b94c5b19ddd780cd1d898b73caedc493f59fbded7f05d133a2f06d52d39dd66",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\Anfragekontexte.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/DE_KBE38D01.json",
+      "bytes": 1061,
+      "sha256": "ca5c84e3a9fb1dc10d5c093cb32f4d142af0ab1f0b86d80c45dbf40458bd5bbe",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\DE_KBE38D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/DE_KBE38D02.json",
+      "bytes": 1061,
+      "sha256": "0b34aff4589676815b5da55ca704bb121c75e765bc61a2a0448f79ebd66cc946",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\DE_KBE38D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/Ergebnis.txt",
+      "bytes": 1624,
+      "sha256": "851aab82662dd1e3134d1f1fd22b82f09906ed1df01d229f41d107a7fc721a7d",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\Ergebnis.txt",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/EU_KBE01D01.json",
+      "bytes": 1061,
+      "sha256": "663076c68dba1b58ae85de13d61834d0f79b53ab3a5ba487214c7c62b297567d",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\EU_KBE01D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/EU_KBE01D02.json",
+      "bytes": 1061,
+      "sha256": "89646bd2d51c87f6416d535b8feba40fa6b6fae7c3ac351de09523ede1598b19",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\EU_KBE01D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/Hardware_nach_Appneustart.json",
+      "bytes": 5182,
+      "sha256": "417ccd76f2cc12dd90e0a0ada4841fd5b0750f07cac9eea45b3a71f26d2b3dc6",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\Hardware_nach_Appneustart.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/Pruefergebnis.json",
+      "bytes": 4755,
+      "sha256": "0c839307d298442b28232644ca3c4a89623f4f293f338034c86d0e24319dcf7e",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\Pruefergebnis.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/results.json",
+      "bytes": 2930,
+      "sha256": "a76e385d776ae79d07c0bc353e6b84d47658ee6dcad5a737e1fb620d5b865dc3",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\results.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/US_KBE13D01.json",
+      "bytes": 1061,
+      "sha256": "bf960e3c9e3df7032068feb9196de3e7b93d26f49f0ebb0e39994aa4be73da5e",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\US_KBE13D01.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "ota/historical/NIU_OTA_Hardware_2026-11-26/US_KBE13D02.json",
+      "bytes": 1061,
+      "sha256": "49509977d2a176c312a79d52d908057ea960ba9d10b3a76ec4f8953b6e1d4c53",
+      "source": "dist\\NIU_OTA_Hardware_2026-11-26\\US_KBE13D02.json",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "PRIVACY.md",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 1854,
+      "sha256": "99520369e50222cdde1f788155fdc49613391ee05a9c59a6e3e35098ff10a28b"
+    },
+    {
+      "path": "README.md",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 6558,
+      "sha256": "ca01d687de9ed4b34f755cfe6d338f8e6fd5d2dc8753e17b19004f8c21555901"
+    },
+    {
+      "path": "rejected-candidates/KQi3_Pro_FOREIGN_NOT_300X_firmware_45kph.bin",
+      "bytes": 27608,
+      "sha256": "883b82f63853d793365c28f1cfb2f831fd50acdcb3c728c5fa61e1bffe0bfa95",
+      "source": "public Meapsa/niu-kqi3-pro-hacking; documented SHA-256 in dump-hunt report",
+      "transformation": "copy"
+    },
+    {
+      "path": "rejected-candidates/README.md",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 793,
+      "sha256": "ebbe4a1fb9400f964567ae7358c7b224322baa4f5542f0aabb5338f04d504813"
+    },
+    {
+      "path": "release.json",
+      "source": "authored or reverified for this publication",
+      "transformation": "public documentation or offline verification",
+      "bytes": 917,
+      "sha256": "c202a27a0f5b5e517355a2e714840bea6aa96d26e54e6fb059c9286e25956c53"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/check_public_history.py",
+      "bytes": 1546,
+      "sha256": "8af725234bd12077d1469f46201aff304c19b0c0dd4f6eba8a09b167120a8061",
+      "source": "work\\bootloader-research\\check_public_history.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/dex_readback_scan.py",
+      "bytes": 1377,
+      "sha256": "af9c503f5f9e8d29d1acaf476b21461d07bc4d625c9d9ce0f8937472641cb95f",
+      "source": "work\\bootloader-research\\dex_readback_scan.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/finish_dump_triage.py",
+      "bytes": 3477,
+      "sha256": "c12c3e8d594668d9983fa67e72ad3ab9022ffffc2d0383528d435fcfd7460b70",
+      "source": "work\\bootloader-research\\finish_dump_triage.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/hunt_public_dumps.py",
+      "bytes": 4427,
+      "sha256": "f3e4e1b33080fd0f8804316c5ed9f4d394c83798b02411667ab96d7801e4b1ed",
+      "source": "work\\bootloader-research\\hunt_public_dumps.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/offline_probe.py",
+      "bytes": 10983,
+      "sha256": "7e45cd8d921c00b50fe44963c91c37ad77a3881fabd3eace192a28a125e57287",
+      "source": "work\\bootloader-research\\offline_probe.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/read_ranges.py",
+      "bytes": 466,
+      "sha256": "61726669045d0b9d64e2897df60ce4c3b9ce604adb84f39ca7a5cdf68a14a89b",
+      "source": "work\\bootloader-research\\read_ranges.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/readback_audit.py",
+      "bytes": 2810,
+      "sha256": "77fd17dfd85362d12a295205b62fbd5fd5e4a83d181ad828c068333e2411d838",
+      "source": "work\\bootloader-research\\readback_audit.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/bootloader-research/triage_dump_candidates.py",
+      "bytes": 4356,
+      "sha256": "b781a95da028ee8d6d3bbc44e1066e6e69a260a3748379a8926c931977a738e7",
+      "source": "work\\bootloader-research\\triage_dump_candidates.py",
+      "transformation": "public derivative; identity fields redacted; text normalized"
+    },
+    {
+      "path": "reproduction/work/modern-patch/DexLinkCheck.java",
+      "bytes": 3963,
+      "sha256": "30de5762eb22c9da986f3349f30751cf49ca7955d200484ef41a4d35cce4bd35",
+      "source": "work\\modern-patch\\DexLinkCheck.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/modern-patch/MemorySigner.java",
+      "bytes": 1759,
+      "sha256": "628df75c470b0e4a602015656a446141ca98d3d995c8466b5e573fd56501f446",
+      "source": "work\\modern-patch\\MemorySigner.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/build.py",
+      "bytes": 4433,
+      "sha256": "60733dcd69c119b9e11b90727431cce468e197d162908c5d875aa7dbecf0170e",
+      "source": "work\\ota-capture\\build.py",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/CaptureManifest.java",
+      "bytes": 1394,
+      "sha256": "1a57d2f3374e7b640297b356bc7475cd32130fcb97f4bd8703d09b72b9f19062",
+      "source": "work\\ota-capture\\CaptureManifest.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/CaptureTransplant.java",
+      "bytes": 4542,
+      "sha256": "92870d25b5229b2d2f3330d32877d4916d4edcc1295699fad0a4c59245031c49",
+      "source": "work\\ota-capture\\CaptureTransplant.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/CaptureArchive.java",
+      "bytes": 9610,
+      "sha256": "5beafc19a73d8287d75c12c5dd1f8ae79092b4e15c84d79d2979465c67a065bd",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\CaptureArchive.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/CaptureCall.java",
+      "bytes": 3103,
+      "sha256": "46d37c50a9c7971ecdc69e61deea6b660bf35ca17d8191709d64832c9f22b724",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\CaptureCall.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/ExpandedProbe.java",
+      "bytes": 6719,
+      "sha256": "b33ec580a156d500c81b6ccc92bb582ecae20dad9b65f64f6a26e3a0b208fb7b",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\ExpandedProbe.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/HardwareCache.java",
+      "bytes": 7072,
+      "sha256": "25c12fa761fba2c627b5240332c1ceb900deae4e203a721c322a0d144ac3406a",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\HardwareCache.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/HardwareFields.java",
+      "bytes": 6315,
+      "sha256": "e4dd2ac1912491757522d6c66d7ffb3b27e4e61f31f474574d04f0e61f052731",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\HardwareFields.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/InitProvider.java",
+      "bytes": 684,
+      "sha256": "de4121f0e5c258004e49134be2ab96e347e03e51c6dd2abf513a0b1cd1f4c952",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\InitProvider.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/ManualUpdateActivity.java",
+      "bytes": 12334,
+      "sha256": "c7ec1390506b021f6fb49ef92a31f80ffea8f28baca85dbe9041d19bd2c76b82",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\ManualUpdateActivity.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/P300Probe.java",
+      "bytes": 4318,
+      "sha256": "c8de6c3e889101ac8145788951425fd78f476d2cf88f0ea653c9b767f32302b2",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\P300Probe.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/PatchHooks.java",
+      "bytes": 5466,
+      "sha256": "79d27be777ba7d1968312bd26ac10cf5f4940b24faac509406ccd0a2af292fba",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\PatchHooks.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/PatchState.java",
+      "bytes": 461,
+      "sha256": "2fa08a5b15b59aecde305a12fce803225a0a8cdd89be29211d52a14470e34f78",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\PatchState.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/src/niu/patch/v5/ScreenshotProbe.java",
+      "bytes": 6237,
+      "sha256": "c114cfd90c9b480907142e9c6eb8181c55e8c08c16da77e1676fe58188e049e1",
+      "source": "work\\ota-capture\\src\\niu\\patch\\v5\\ScreenshotProbe.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/test/niu/patch/v5/CaptureTests.java",
+      "bytes": 8247,
+      "sha256": "f7c4c54e088dac5b56c08c4be2aaf0702aaf48f2b64e2251dcab410c53fc9b67",
+      "source": "work\\ota-capture\\test\\niu\\patch\\v5\\CaptureTests.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/test/niu/patch/v5/HardwareTests.java",
+      "bytes": 4741,
+      "sha256": "5da9598e8a563199ec05aaac28b71488e2c2c2b84445851991a54c74bfd218f5",
+      "source": "work\\ota-capture\\test\\niu\\patch\\v5\\HardwareTests.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/test/niu/patch/v5/PatchState.java",
+      "bytes": 203,
+      "sha256": "18d8217773d5633be173ddfc741796cde1cce4a6ccd9f82dd46389da65a3b4c0",
+      "source": "work\\ota-capture\\test\\niu\\patch\\v5\\PatchState.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/test/niu/patch/v5/ReadTests.java",
+      "bytes": 3078,
+      "sha256": "a6ee7a8e34757468633f53ba1b4645f1249f94460e34feacf57861cf8a0e5b2d",
+      "source": "work\\ota-capture\\test\\niu\\patch\\v5\\ReadTests.java",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/test_host.py",
+      "bytes": 561,
+      "sha256": "8b04e9f0b5caeb8318b7cd41e21d19278368416b4c5d4b3edef0f1bd8142e3dc",
+      "source": "work\\ota-capture\\test_host.py",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/verify.py",
+      "bytes": 2853,
+      "sha256": "75e59a73e2a246615f61d0bedb32f63eb6bf1295050bd6c1714795353ed298be",
+      "source": "work\\ota-capture\\verify.py",
+      "transformation": "copy"
+    },
+    {
+      "path": "reproduction/work/ota-capture/VerifyCapture.java",
+      "bytes": 2983,
+      "sha256": "b9296c4f7dac42689654a73e4fffe2be12b040a1e4f2dd29a6ae272e0895a0fd",
+      "source": "work\\ota-capture\\VerifyCapture.java",
+      "transformation": "copy"
+    }
+  ],
+  "exclusions": [
+    "Private keys, signing passwords and signing stores",
+    "Authentication tokens, cookies, BLE secrets, full vehicle identifiers and device identifiers",
+    "Private phone screenshots, UI dumps, MMKV/account caches and raw phone exports",
+    "Opaque HTTP transport bodies; readable responses are published as anonymized derivatives",
+    "Bulk public comment export with notification-unsubscribe links",
+    "Official base APK and full decompiled dependency tree; use a lawfully obtained local original",
+    "Redundant intermediate APK builds; existing public releases remain linked"
+  ],
+  "originals_retained_locally": true,
+  "scooter_commands_sent_during_publication": 0,
+  "modified_firmware_acceptance_verified": false,
+  "300p_firmware_obtained": false,
+  "matching_300x_bootloader_obtained": false
+}

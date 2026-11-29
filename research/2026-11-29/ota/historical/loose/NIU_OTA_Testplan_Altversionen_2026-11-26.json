@@ -1,0 +1,49 @@
+{
+  "maximum_requests": 6,
+  "minimum_interval_seconds": 15,
+  "first_round_profiles": [
+    {
+      "region": "DE",
+      "declared_foc": "KBE38D02",
+      "evidence": "synthetic; release existence not verified"
+    },
+    {
+      "region": "EU",
+      "declared_foc": "KBE01D02",
+      "evidence": "public owner report 2026-08-03: https://www.jupoma.de/niu-kqi-300x-tuning-us-mode/"
+    },
+    {
+      "region": "US",
+      "declared_foc": "KBE13D02",
+      "evidence": "synthetic; release existence not verified"
+    }
+  ],
+  "fallback_profiles_only_if_region_has_no_links": [
+    {
+      "region": "DE",
+      "declared_foc": "KBE38D01",
+      "evidence": "synthetic; release existence not verified"
+    },
+    {
+      "region": "EU",
+      "declared_foc": "KBE01D01",
+      "evidence": "synthetic; release existence not verified"
+    },
+    {
+      "region": "US",
+      "declared_foc": "KBE13D01",
+      "evidence": "synthetic; release existence not verified"
+    }
+  ],
+  "stop_on_http_or_server_error": true,
+  "vehicle_identity": "selected bound user vehicle; unchanged",
+  "other_declared_versions": {
+    "ECU_BT": "KBQ44V01",
+    "DB": "KBC38V05",
+    "BMS": "K3D35V13"
+  },
+  "hardware_versions_known": false,
+  "bluetooth_connection_used": false,
+  "firmware_download_allowed": false,
+  "firmware_install_allowed": false
+}

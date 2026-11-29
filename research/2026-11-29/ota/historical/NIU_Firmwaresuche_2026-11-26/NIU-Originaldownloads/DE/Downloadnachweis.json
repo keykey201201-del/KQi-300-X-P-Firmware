@@ -1,0 +1,10 @@
+{
+  "source_response": "Servertests/02_checkupdate.json",
+  "original_url": "http://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin",
+  "download_url": "https://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin",
+  "software_version": "KBE38D05",
+  "size": 29696,
+  "md5": "f356c2e4fb9a128c1ddf17f7166e57cb",
+  "sha256": "48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c",
+  "matches_public_archive": true
+}

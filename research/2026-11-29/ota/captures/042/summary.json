@@ -1,0 +1,46 @@
+{
+  "valid_json": true,
+  "server_status": 0,
+  "items": [
+    {
+      "devicetype": "ECU_BT",
+      "hasnew": false,
+      "soft_version": "KBQ44V01",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    },
+    {
+      "devicetype": "DB",
+      "hasnew": false,
+      "soft_version": "KBC38V05",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    },
+    {
+      "devicetype": "FOC",
+      "hasnew": true,
+      "version": "KBE38D05",
+      "soft_version": "KBE38D03",
+      "url": "http://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin",
+      "size": 29696,
+      "trans_encryption": 2,
+      "md5": "f356c2e4fb9a128c1ddf17f7166e57cb"
+    },
+    {
+      "devicetype": "BMS",
+      "hasnew": false,
+      "soft_version": "K3D35V13",
+      "url": "",
+      "size": 0,
+      "trans_encryption": 1,
+      "md5": ""
+    }
+  ],
+  "download_links": [
+    "http://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin"
+  ]
+}

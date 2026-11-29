@@ -1,0 +1,64 @@
+{
+  "source": "p300_original_version_lookup",
+  "test_index": 1,
+  "test_label": "300P US · belegte Hardware / ältere D03 vermutet",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "ECU_BT",
+      "soft_version": "KBQ44V01",
+      "hard_version": ""
+    },
+    {
+      "devicetype": "DB",
+      "soft_version": "KBC38V05",
+      "hard_version": "KBC38V16"
+    },
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE13D03",
+      "hard_version": "KBE13P01"
+    },
+    {
+      "devicetype": "BMS",
+      "soft_version": "K3D35V13",
+      "hard_version": "K3D35V10"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "ECU_BT,DB,FOC,BMS",
+  "manually_declared_versions": true,
+  "version_evidence": "KBE13P01 directly documented in report; KBE13D03 is a hypothetical older software input, not verified as a 300P release. https://device.report/m/89780c9ab7e26190dba04762335495ef789da22882cd612a4cbe7894e07cd48b.pdf",
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "ECU_BT",
+        "soft_version": "KBQ44V01",
+        "hard_version": ""
+      },
+      {
+        "devicetype": "DB",
+        "soft_version": "KBC38V05",
+        "hard_version": "KBC38V16"
+      },
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE13D03",
+        "hard_version": "KBE13P01"
+      },
+      {
+        "devicetype": "BMS",
+        "soft_version": "K3D35V13",
+        "hard_version": "K3D35V10"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  }
+}

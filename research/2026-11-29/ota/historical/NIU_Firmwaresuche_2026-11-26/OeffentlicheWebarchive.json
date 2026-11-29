@@ -1,0 +1,11 @@
+[
+  {
+    "service": "wayback-fota",
+    "query_url": "https://web.archive.org/cdx/search/cdx?url=fota.niu.com%2Fdownload%2Fstatic%2Fupload%2F%2A.bin&output=json&filter=statuscode%3A200&collapse=urlkey&fl=timestamp%2Coriginal%2Cmimetype%2Cdigest&limit=200",
+    "results": []
+  },
+  {
+    "service": "commoncrawl",
+    "error": "HTTP Error 504: Gateway Time-out"
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-26",
+  "vehicle": "KQi 300X",
+  "hardware": {
+    "ECU_BT": {
+      "soft_version": "KBQ44V01"
+    },
+    "DB": {
+      "soft_version": "KBC38V05",
+      "hard_version": "KBC38V16"
+    },
+    "FOC": {
+      "soft_version": "KBE13D03",
+      "hard_version": "KBE13M02"
+    },
+    "BMS": {
+      "soft_version": "K3D35V13",
+      "hard_version": "K3D35V10"
+    }
+  },
+  "hardware_source": "original authenticated OTA request after connected Bluetooth version read",
+  "regional_tests": [
+    {
+      "region_code_in_declared_version": "DE",
+      "version": "KBE38D02",
+      "evidence": "synthetic lower-version string; release existence not verified",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:23:54.624419+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    },
+    {
+      "region_code_in_declared_version": "EU",
+      "version": "KBE01D02",
+      "evidence": "public owner report",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:24:22.063333+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    },
+    {
+      "region_code_in_declared_version": "US",
+      "version": "KBE13D02",
+      "evidence": "synthetic lower-version string; release existence not verified",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:24:43.958445+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    },
+    {
+      "region_code_in_declared_version": "DE",
+      "version": "KBE38D01",
+      "evidence": "synthetic lower-version string; release existence not verified",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:25:34.739929+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    },
+    {
+      "region_code_in_declared_version": "EU",
+      "version": "KBE01D01",
+      "evidence": "synthetic lower-version string; release existence not verified",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:25:59.245205+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    },
+    {
+      "region_code_in_declared_version": "US",
+      "version": "KBE13D01",
+      "evidence": "synthetic lower-version string; release existence not verified",
+      "server_status": 0,
+      "server_desc": "Erfolg",
+      "has_new": [],
+      "links": [],
+      "recorded_at_utc": "2026-11-26T17:26:25.031252+00:00",
+      "firmware_download_started": false,
+      "firmware_install_started": false,
+      "hardware_source": "observed_original_authenticated_ota_request",
+      "foc_hard_version": "KBE13M02"
+    }
+  ],
+  "regional_tests_http_status": 200,
+  "regional_tests_niu_status": 0,
+  "regional_test_hardware_verified_in_archived_request_context": true,
+  "new_firmware_links": [],
+  "scope": "Same stored vehicle identity and real unchanged hardware for every query. DE/EU/US software strings only; not three different regional vehicle identities. Most lower-version strings are synthetic.",
+  "bluetooth_connection_used_for_initial_version_read": true,
+  "manual_regional_query_calls_bluetooth": false,
+  "bluetooth_radio_was_not_disabled": true,
+  "firmware_download_started": false,
+  "firmware_install_started": false,
+  "scooter_settings_changed": false,
+  "server_tests_apk_sha256": "1ea8f1a30be554ef595607a4f1d63efbd5344dc5f2482fa5fbdc16b3b129c91f",
+  "delivered_apk_sha256": "afc7e7aed63f0489c6534c618becd2b288b0dfb658b7c52105f6e72f1dc268ee",
+  "capture_count": 16,
+  "selected_original_responses": 7,
+  "final_capture_apk_installed_and_sha256_matched": true,
+  "hardware_persisted_across_apk_update_and_app_restart": true,
+  "hardware_cache_rescan_preserved_original_observation": true,
+  "final_capture_count": 16,
+  "host_contract_assertions": 71
+}

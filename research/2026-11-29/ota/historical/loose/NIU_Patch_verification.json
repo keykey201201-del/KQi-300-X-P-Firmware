@@ -1,0 +1,68 @@
+{
+  "source_version": "5.12.2",
+  "source_version_code": 51051202,
+  "package": "com.niu.lxckb9p",
+  "label": "NIU Patch",
+  "modified_entries": [
+    "AndroidManifest.xml",
+    "classes2.dex",
+    "classes5.dex",
+    "resources.arsc"
+  ],
+  "package_literals": {
+    "classes.dex": 0,
+    "classes2.dex": 0,
+    "classes3.dex": 0,
+    "classes4.dex": 0,
+    "classes5.dex": 1,
+    "classes6.dex": 0,
+    "classes7.dex": 0
+  },
+  "removed_entries": [
+    "META-INF/NIU-PATC.SF",
+    "META-INF/NIU-PATC.RSA",
+    "META-INF/MANIFEST.MF"
+  ],
+  "unsigned_size": 96021540,
+  "apk_size": 96503576,
+  "apk_sha256": "fee47a901ec2dbbee9817afbc964266bf218412caf0a2658c99c51bb1e114a2d",
+  "source_xapk_sha256": "005ca8099e7b90557bcf8127389f1a4ab418079bf6a1c2c502928dd9af53def7",
+  "signer_certificate_sha256": "93b7b25c99cbbdd71d97bb4f73edaa70572d5a7c88a111c0ea9199345b6f2cd3",
+  "apk_signature_schemes_verified": [
+    "v2",
+    "v3"
+  ],
+  "zipalign_4_byte_check_passed": true,
+  "zip_integrity_passed": true,
+  "verified_dex_checksums": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex"
+  ],
+  "unchanged_official_native_libraries": 31,
+  "provided_symbol_references_checked": 302,
+  "host_contract_assertions_passed": 51,
+  "device_model": "Samsung SM-N981B",
+  "device_android": 13,
+  "installed_apk_matches_delivered_file": true,
+  "installation_method": "adb install -r; in-place upgrade from 4.8.12 to 5.12.2",
+  "retained_android_uid": 10557,
+  "retained_first_install_time": "2026-11-24 22:45:03",
+  "app_data_cleared": false,
+  "app_started_without_login_prompt": true,
+  "manual_menu_opened": true,
+  "public_json_and_binary_md5_checked_on_device": "US / KBE13D03",
+  "original_niu_json_parser_accepted_foc_response": true,
+  "manual_source_disabled_after_test": true,
+  "temporary_package_com_niu_patchv5_removed": true,
+  "parallel_packages_confirmed": [
+    "com.niu.manager",
+    "com.niu.lxckb9p"
+  ],
+  "firmware_transfer_performed": false,
+  "bluetooth_vehicle_test_performed": false
+}

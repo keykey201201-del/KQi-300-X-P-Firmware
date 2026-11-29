@@ -1,0 +1,36 @@
+{
+  "source": "p300_original_version_lookup",
+  "test_index": 10,
+  "test_label": "300P US · belegtes Paar · ohne Fahrzeugkennung",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE13D05",
+      "hard_version": "KBE13P01"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "FOC",
+  "manually_declared_versions": true,
+  "version_evidence": "Exact US pair from manufacturer report. Vehicle SN deliberately omitted only from HTTP payload to test whether model metadata can be queried without a bound 300P. No account or vehicle cache change. https://device.report/m/89780c9ab7e26190dba04762335495ef789da22882cd612a4cbe7894e07cd48b.pdf",
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "vehicle_sn_included_in_http_query": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE13D05",
+        "hard_version": "KBE13P01"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  "plaintext_request_sn_present": false
+}

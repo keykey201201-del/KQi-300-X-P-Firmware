@@ -1,0 +1,8 @@
+300P-Abfrage ohne Fahrzeugkennung – 29.11.2026
+Die originale authentifizierte NIU-Abfrage mit Hardware KBE13P01 und Software KBE13D05 wurde ohne SN-Feld gesendet. Der Capture vor der ursprünglichen NIU-Anfragekodierung bestätigt plaintext_request_sn_present=false.
+Antwort: HTTP 200; NIU-Status 1306; Diese SN ist nicht angebunden. Keine Firmware-URL.
+Eine unmittelbar anschließende Gegenprobe mit der eigenen gebundenen Fahrzeugkennung liefert erfolgreich die bekannte originale 300X-DE-Firmware KBE38D05. Anmeldung und Abrufweg funktionieren.
+Die zuvor ausgeführten zehn 300P-Profile mit der eigenen 300X-Kennung hatten ebenfalls keine Downloadlinks geliefert. Weitere fehlende-SN-Varianten wurden nach der expliziten Bindungsablehnung nicht wiederholt.
+Es wurde keine originale 300P-Firmware erhalten. Die vorhandene 300X-Datei wird nicht als 300P-Firmware ausgegeben. Für die nächste aussagekräftige Prüfung wäre eine legitime 300P-Bindung bzw. eine originale Anfrage eines unmodifizierten 300P nötig. Ein positiver Herstellerfreigabe-/Firmwarebestand ist dadurch noch nicht garantiert.
+Keine Entbindung oder Änderung am Konto, keine fremden Fahrzeugkennungen, keine Änderungen am Scooter, kein Firmwareupdate und keine Firmwareübertragung.
+Der Befund gilt für die getesteten Anfragen und beweist nicht, dass weltweit keine 300P-Firmware existiert.

@@ -1,0 +1,29 @@
+NIU Patch 5.12.2 – ersetzt die bisherige NIU Patch
+
+Installationsdatei: NIU_Patch.apk
+App-Name: NIU Patch
+Paketkennung: com.niu.lxckb9p
+Version: 5.12.2 (51051202), Android 8 oder neuer, ARM64.
+
+Diese APK aktualisiert die bisherige NIU Patch mit derselben Paketkennung
+und Signatur. Die alte NIU Patch vorher nicht deinstallieren: So bleiben
+ihre Android-Appdaten erhalten. Eine erneute Anmeldung kann bei Bedarf
+dennoch erforderlich sein. Die originale NIU-App bleibt parallel installiert.
+
+Auf dem angeschlossenen Samsung wurde die alte NIU Patch erfolgreich als
+Update ersetzt. Die zusätzliche Test-App NIU Patch 5 wurde danach entfernt.
+Die Anmeldung der separat installierten Test-App wird nicht in ein anderes
+Android-Paket übertragen. Die aktualisierte NIU Patch verwendet ihre bisherigen
+eigenen Appdaten.
+
+Menü: NIU Patch öffnen, Profil/Ich, Einstellungen, Über.
+Dort erscheint das Menü NIU Patch für die manuelle Firmwarequelle.
+Das Prüfen und Aktivieren einer Quelle startet noch kein Roller-Update.
+Die Quelle ist nach dem Funktionstest wieder deaktiviert.
+
+Geprüft: App-Start, Menü, US-Descriptor und BIN-Prüfsumme sowie interne
+Update-Antwort mit dem tatsächlichen NIU-Parser. Kein Roller verfügbar:
+Bluetooth-Verbindung und Firmwareübertragung wurden nicht getestet.
+
+Der ältere Dateiname NIU_Patch_5.12.2_test.apk im Download-Ordner des Handys
+enthält jetzt ebenfalls diese Ersatzversion, nicht mehr das separate Testpaket.

@@ -1,0 +1,56 @@
+{
+  "source_version": "5.12.2",
+  "source_version_code": 51051202,
+  "package": "com.niu.patchv5",
+  "label": "NIU Patch 5",
+  "modified_entries": [
+    "AndroidManifest.xml",
+    "classes2.dex",
+    "classes5.dex",
+    "resources.arsc"
+  ],
+  "package_literals": {
+    "classes.dex": 0,
+    "classes2.dex": 0,
+    "classes3.dex": 0,
+    "classes4.dex": 0,
+    "classes5.dex": 1,
+    "classes6.dex": 0,
+    "classes7.dex": 0
+  },
+  "removed_entries": [
+    "META-INF/NIU-PATC.SF",
+    "META-INF/NIU-PATC.RSA",
+    "META-INF/MANIFEST.MF"
+  ],
+  "unsigned_size": 96021438,
+  "apk_size": 96503578,
+  "apk_sha256": "e152ea762005c4d271b1ffef20a9d3b1d9a4baf295fab120218ad69ebd3606ed",
+  "source_xapk_sha256": "005ca8099e7b90557bcf8127389f1a4ab418079bf6a1c2c502928dd9af53def7",
+  "signer_sha256": "93b7b25c99cbbdd71d97bb4f73edaa70572d5a7c88a111c0ea9199345b6f2cd3",
+  "android_minimum": 26,
+  "architecture": "arm64-v8a",
+  "host_contract_assertions_passed": 51,
+  "provided_symbol_references_checked": 302,
+  "device_model": "Samsung SM-N981B",
+  "device_android": 13,
+  "device_installed": true,
+  "manual_menu_opened": true,
+  "public_json_and_binary_md5_checked_on_device": "US / KBE13D03",
+  "original_niu_json_parser_accepted_foc_response": true,
+  "manual_source_disabled_after_test": true,
+  "firmware_transfer_performed": false,
+  "bluetooth_vehicle_test_performed": false,
+  "account_login_and_settings_route": "confirmed by user on Samsung SM-N981B",
+  "apk_signature_schemes_verified": [
+    "v2",
+    "v3"
+  ],
+  "zipalign_4_byte_check_passed": true,
+  "installed_apk_matches_delivered_file": true,
+  "parallel_packages_confirmed": [
+    "com.niu.manager",
+    "com.niu.lxckb9p",
+    "com.niu.patchv5"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "data": {
+    "items": [
+      {
+        "devicetype": "ECU_BT",
+        "hasnew": false,
+        "devicetype_name": "Bluetooth",
+        "soft_version": "KBQ44V01",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      },
+      {
+        "devicetype": "DB",
+        "hasnew": false,
+        "devicetype_name": "Dashboard",
+        "soft_version": "KBC38V05",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      },
+      {
+        "devicetype": "FOC",
+        "hasnew": true,
+        "version": "KBE38D05",
+        "devicetype_name": "Motor Control Unit",
+        "soft_version": "KBE38D03",
+        "trans_encryption": 2,
+        "desc": "1. Resolve the issue preventing the acceleration mode from being saved. 2. Introduce a feature allowing adjustment between five acceleration modes, available only after updating the app. 3. Reduce the acceleration in E-Save mode; Sport mode remains unchanged.",
+        "desc_en": "1. Resolve the issue preventing the acceleration mode from being saved. 2. Introduce a feature allowing adjustment between five acceleration modes, available only after updating the app. 3. Reduce the acceleration in E-Save mode; Sport mode remains unchanged.",
+        "size": 29696,
+        "url": "http://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin",
+        "md5": "f356c2e4fb9a128c1ddf17f7166e57cb"
+      },
+      {
+        "devicetype": "BMS",
+        "hasnew": false,
+        "devicetype_name": "Battery",
+        "soft_version": "K3D35V13",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      }
+    ],
+    "updateid": "<REDACTED>"
+  },
+  "desc": "Erfolg",
+  "status": 0,
+  "trace": "Erfolg"
+}

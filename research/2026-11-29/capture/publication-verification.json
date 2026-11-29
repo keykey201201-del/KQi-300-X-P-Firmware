@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "apk_filename": "NIU_Patch_OTA_Capture.apk",
+  "apk_sha256": "abe6d6918e188bb36dc9a89e543250e15761765bf5f5e689369848a41335ff83",
+  "bytes": 96519960,
+  "package": "com.niu.lxckb9p",
+  "base_version": "5.12.2",
+  "mode": "capture-only",
+  "host_total_assertions": 93,
+  "offline_apk_checks_passed": true,
+  "zip_integrity_verified": true,
+  "dex_checksums_verified": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex"
+  ],
+  "signature_verified": true,
+  "zip_alignment_verified": true,
+  "unchanged_native_libraries": 31,
+  "only_changed_entries": [
+    "AndroidManifest.xml",
+    "classes2.dex",
+    "classes5.dex"
+  ],
+  "disabled_firmware_transfer_methods": [
+    "SkateOtaActivity.w2",
+    "SkateOtaActivity.x2",
+    "SkateOtaActivity.y2"
+  ],
+  "personal_identity_markers_absent_from_unpacked_apk": true,
+  "private_signing_material_included": false,
+  "phone_or_scooter_access_during_verification": false,
+  "scope": "Static guards on the audited skate OTA paths; ordinary NIU vehicle controls are not globally removed.",
+  "historical_verification_flags": "Historical test reports are retained separately; this report records fresh offline checks only."
+}

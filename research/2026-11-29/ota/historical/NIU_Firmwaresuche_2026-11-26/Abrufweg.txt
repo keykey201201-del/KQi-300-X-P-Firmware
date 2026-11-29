@@ -1,0 +1,29 @@
+Reproduzierbarer Originalabruf bei NIU – 26.11.2026
+
+Erfolgreicher Pfad:
+POST https://app-api-fk.niu.com/v5/ota/checkupdate
+Klartextparameter: Erfolgreiche_Klartextanfrage_DE.json.
+Die echte Seriennummer wird ausschließlich aus dem angemeldeten eigenen Fahrzeug übernommen. Sie wurde bei keinem Test geändert. Die Anmeldung, Anfragekodierung und sonstigen Transportparameter stellt der originale HTTP-Client der NIU-App bereit. Die JSON-Datei ist deshalb eine Klartextvorlage, kein ohne Anmeldung vollständig ausführbarer HTTP-Aufruf.
+
+Entscheidende getestete Kombination:
+devicetype=FOC; soft_version=KBE38D03; hard_version=KBE38M02.
+Die Hardwarekennung wird für diese Abfrage im HTTP-Payload geändert. Es gibt keinen Schreibzugriff auf den Scooter. Auf dem Scooter bleibt KBE13D03 (US) installiert.
+Die Herkunft der älteren DE-Software ist der Nutzer-Screenshot und die ausdrückliche Bestätigung des ursprünglichen Händlerstands. Die passende DE-Kennung KBE38M02 ist durch die archivierte DE-Datei und die erfolgreiche Originalantwort belegt.
+
+NIU-Antwort:
+HTTP 200; NIU status=0; FOC hasnew=true; angebotene Version KBE38D05; Größe 29696 Byte.
+Original-URL: http://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin
+Erfolgreich heruntergeladen über HTTPS: https://fota.niu.com/download/static/upload/20240603/a06a04/KBE38M02.bin
+MD5: f356c2e4fb9a128c1ddf17f7166e57cb
+SHA-256: 48533095b473f9ba6ce4e64d9be3ae994ec9f7bc2861b98427f272ade94a525c
+Die Datei stimmt bytegenau mit der bereits öffentlich archivierten DE-Datei überein.
+
+Wiederholung in der installierten Capture-App:
+Profil/Ich > Einstellungen > Über > Erweiterte lesende OTA-Suche > 2 · DE · D03 · passende DE-Hardware im HTTP-Test.
+Anschließend Status aktualisieren, originale Antwort ansehen oder Aufnahmen als ZIP speichern. Dieser Menüpfad sendet nur die Metadatenabfrage und enthält keine Firmwareübertragung. Mindestens 15 Sekunden zwischen Abfragen.
+Die drei tatsächlichen Firmwaredownload-/Übertragungsmethoden der Capture-App bleiben return-only. Keine Steuer-, Start-, Bestätigungs- oder Installationsendpunkte wurden aufgerufen.
+Die BIN-Datei wurde ausschließlich auf den PC heruntergeladen.
+
+Bedeutung für die 300P-Suche:
+Der Originalabruf ist nachgewiesen. Daraus folgt noch kein Nachweis, dass für beliebige 300P-Kennungen ein freigegebenes Update existiert. Für eine gezielte 300P-Abfrage fehlt noch eine belegte ursprüngliche FOC-Software-/Hardwarekombination. Ersatzteilnummer H0202041 ist eine Teilenummer und keine bestätigte OTA-Hardwarekennung. Die recherchierten Händlerbilder zeigten keine lesbare passende Versionskennung.
+Ein 300P ist laut Nutzer nicht verfügbar. Eine 300X-Datei wird deshalb nicht als 300P-Firmware bezeichnet. Es wurde keine fremde Fahrzeugseriennummer verwendet.

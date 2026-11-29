@@ -1,0 +1,341 @@
+[
+  {
+    "repo": "mojomedia1812/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "030eae5207abf5504b3f006a84b88f7009816e89",
+        "size": 439
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "5ecca2b6d0e1c78e868aa66fee2dc5da61b216ad",
+        "size": 442
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "32f9b38a46fa1e75d1684cab2ed5114768f9cca5",
+        "size": 442
+      },
+      {
+        "path": "analysis/manifest.json",
+        "sha": "28eded8313d884251b314ceffc5d03328e26db13",
+        "size": 2237
+      },
+      {
+        "path": "analysis/results/comparison.json",
+        "sha": "b097821405ff13cdea70b4c2bbfb9d22559b2615",
+        "size": 416893
+      },
+      {
+        "path": "analysis/results/emulated-speed-limits.json",
+        "sha": "4ac6c970325c9a54d1cf5c48c4d3e6ffd9dfadc2",
+        "size": 9177
+      },
+      {
+        "path": "analysis/results/normalized-comparison.json",
+        "sha": "64ffdda84973e7140402fab6762bb7314472775a",
+        "size": 237492
+      },
+      {
+        "path": "analysis/results/regional-speed-comparison.json",
+        "sha": "970383b28d51e2387f49f0060a90b8d419957466",
+        "size": 1855
+      },
+      {
+        "path": "apps/niu-patch/release.json",
+        "sha": "f095439b2fd4f95eac41602befdfc4e00cf87192",
+        "size": 1204
+      },
+      {
+        "path": "apps/niu-patch/verification-5.12.2-r1.json",
+        "sha": "39f82a1376bb91f89ac8f48239eac882d7b5d71d",
+        "size": 2363
+      },
+      {
+        "path": "docs/assets/niu-patch-5.12.2/manifest.json",
+        "sha": "8654be113534772cf13df0dc3efd628cf27570e8",
+        "size": 11288
+      },
+      {
+        "path": "docs/assets/niu-patch-5.12.2/redaction-prompts.json",
+        "sha": "9188b488d53c4673de31ee070e864c0876823645",
+        "size": 1185
+      },
+      {
+        "path": "docs/assets/niu-patch/manifest.json",
+        "sha": "c292a1bbc27f6cab9c14f15650544ed613bed5fb",
+        "size": 4357
+      },
+      {
+        "path": "docs/assets/niu-patch/redaction-prompts.json",
+        "sha": "ffb9148d65bb532d7209dd99b7c2bd2168c673a4",
+        "size": 1940
+      }
+    ]
+  },
+  {
+    "repo": "liamrabetian/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "d04cd1d58ffbbe1b1042a84f7732b2dcee544b36",
+        "size": 420
+      }
+    ]
+  },
+  {
+    "repo": "gamalnibras-source/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "d04cd1d58ffbbe1b1042a84f7732b2dcee544b36",
+        "size": 420
+      }
+    ]
+  },
+  {
+    "repo": "MaximeGSI/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "369e0c0bde6a2639ef067d699c13f9b41e230ee0",
+        "size": 421
+      }
+    ]
+  },
+  {
+    "repo": "Liam300X/NIU-KQi-300-X-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "f83f801b094b683b7375a42c81eb65a344fd8c72",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "3c70cc2cbdc1e67228d15ec42b6958523ae669aa",
+        "size": 421
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "571871d0e9cc6ffa842df4781c5a07db0e05dc90",
+        "size": 421
+      }
+    ]
+  },
+  {
+    "repo": "hoshpac/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "d04cd1d58ffbbe1b1042a84f7732b2dcee544b36",
+        "size": 420
+      }
+    ]
+  },
+  {
+    "repo": "Kris300P/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "d04cd1d58ffbbe1b1042a84f7732b2dcee544b36",
+        "size": 420
+      }
+    ]
+  },
+  {
+    "repo": "ciarkazz/KQi-300-X-P-Firmware",
+    "files": [
+      {
+        "path": "300X/DE/KBE38M02.bin",
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "size": 29696
+      },
+      {
+        "path": "300X/DE/update.json",
+        "sha": "366c0f3b82f2ce31ba8c76932e91b114b091f376",
+        "size": 418
+      },
+      {
+        "path": "300X/EU/KBE01M02.bin",
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "size": 29696
+      },
+      {
+        "path": "300X/EU/update.json",
+        "sha": "580db5bade92ec6b4a49d81b5e023f3656c973fa",
+        "size": 420
+      },
+      {
+        "path": "300X/US/KBE13M02.bin",
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "size": 29696
+      },
+      {
+        "path": "300X/US/update.json",
+        "sha": "d04cd1d58ffbbe1b1042a84f7732b2dcee544b36",
+        "size": 420
+      }
+    ]
+  },
+  {
+    "repo": "Laufbursche42/niu-unlock",
+    "files": []
+  }
+]

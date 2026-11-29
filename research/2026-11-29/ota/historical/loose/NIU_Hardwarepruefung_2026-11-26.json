@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-26",
+  "package": "com.niu.lxckb9p",
+  "vehicle": "stored KQi 300X",
+  "hardware_versions_found": false,
+  "live_ui_precondition_checks": [
+    {
+      "region": "DE",
+      "version": "KBE38D02",
+      "server_request_sent": false,
+      "message": "Abfrage nicht gestartet: IllegalStateException: Keine eindeutige gespeicherte MCU-Hardwareversion gefunden. Es wird keine identische Leerwert-Abfrage gesendet."
+    },
+    {
+      "region": "EU",
+      "version": "KBE01D02",
+      "server_request_sent": false,
+      "message": "Abfrage nicht gestartet: IllegalStateException: Keine eindeutige gespeicherte MCU-Hardwareversion gefunden. Es wird keine identische Leerwert-Abfrage gesendet."
+    },
+    {
+      "region": "US",
+      "version": "KBE13D02",
+      "server_request_sent": false,
+      "message": "Abfrage nicht gestartet: IllegalStateException: Keine eindeutige gespeicherte MCU-Hardwareversion gefunden. Es wird keine identische Leerwert-Abfrage gesendet."
+    }
+  ],
+  "new_ota_server_requests": 0,
+  "server_response_count_before": 8,
+  "server_response_count_after": 8,
+  "prior_responses_byte_identical": true,
+  "bluetooth_connection_used": false,
+  "firmware_download_started": false,
+  "firmware_install_started": false,
+  "scope": "Capture app private caches only. Separate official package com.niu.manager private storage was not accessible or inspected.",
+  "conclusion": "No changed DE/EU/US server requests possible using verified cached hardware. Earlier six empty-hardware responses remain the only regional server test results.",
+  "apk_sha256": "0495b0250c991eb86b5bebac66943d8462af0d5aa527acb06dd8296b4fda205b"
+}

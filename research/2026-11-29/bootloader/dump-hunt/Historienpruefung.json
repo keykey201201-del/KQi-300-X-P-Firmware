@@ -1,0 +1,123 @@
+[
+  {
+    "repo": "hjcday/KQi-300-X-P-Firmware",
+    "commits": 18,
+    "candidate_historical_blobs": [
+      {
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "path": "300X/DE/KBE38M02.bin",
+        "bytes": 29696
+      },
+      {
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "path": "300X/EU/KBE01M02.bin",
+        "bytes": 29696
+      },
+      {
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "path": "300X/US/KBE13M02.bin",
+        "bytes": 29696
+      }
+    ],
+    "boot_dump_named_paths": []
+  },
+  {
+    "repo": "jerridev/300X-US",
+    "commits": 16,
+    "candidate_historical_blobs": [
+      {
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "path": "KBE01M02.bin",
+        "bytes": 29696
+      },
+      {
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "path": "KBE13M02.bin",
+        "bytes": 29696
+      }
+    ],
+    "boot_dump_named_paths": []
+  },
+  {
+    "repo": "scooterhacking/niu_scooters",
+    "commits": 25,
+    "candidate_historical_blobs": [
+      {
+        "sha": "42eab561aeaabb1fa213823a7b82fb7074910e07",
+        "path": "KQI2/Pro/DE/OTA_NIU_K2E38J23_20KPH_Pro_220718.bin",
+        "bytes": 27544
+      },
+      {
+        "sha": "a0d115f01a327e3495767b1c2a147617e76b8bba",
+        "path": "KQI2/Pro/EU/OTA_NIU_K2E01J23_25KPH_Pro_220718.bin",
+        "bytes": 27956
+      },
+      {
+        "sha": "00d943a61fbbefc7610268285caa47f26e21d91c",
+        "path": "KQI2/Pro/US/OTA_NIU_K2E13J23_28KPH_Pro_220718.bin",
+        "bytes": 27956
+      },
+      {
+        "sha": "7bd98712c7d96ffda4b05edc278828e50df333b2",
+        "path": "KQI3/Max/DE/OTA_NIU_K3E38J23_21KPH_MAX_220718.bin",
+        "bytes": 27412
+      },
+      {
+        "sha": "83a4d14761f37f357411384613802b3151a4f924",
+        "path": "KQI3/Max/EU/OTA_NIU_K3E01J23_25KPH_MAX_220718.bin",
+        "bytes": 27820
+      },
+      {
+        "sha": "3945b749ef4b6b58641630e279e6b4b97297ce7b",
+        "path": "KQI3/Max/US/OTA_NIU_K3E13J23_32KPH_MAX_220718.bin",
+        "bytes": 27792
+      },
+      {
+        "sha": "a21296a77154851c622eff0a5ec4b3f1b7ba7634",
+        "path": "KQI3/Pro/DE/OTA_NIU_K3E38J23_20KPH_Pro_220718.bin",
+        "bytes": 27196
+      },
+      {
+        "sha": "3505f8b0fc6371c3826b8bcf355c654ab79eb0b4",
+        "path": "KQI3/Pro/EU/OTA_NIU_K3E01J23_25KPH_Pro_220718.bin",
+        "bytes": 27576
+      },
+      {
+        "sha": "05f5d533e8f332a10394f0494494d83405ac52c0",
+        "path": "KQI3/Pro/US/OTA_NIU_K3E13J23_32KPH_Pro_220718(1).bin",
+        "bytes": 27608
+      },
+      {
+        "sha": "caf7b11fdfa5df008bf23aeb013968cde5a91727",
+        "path": "KQI3/Sport/DE/OTA_NIU_K3E38J23_20KPH_Sport_220718.bin",
+        "bytes": 27456
+      },
+      {
+        "sha": "e04531c2b0d9c81e7273f453e32b1bc072736c6b",
+        "path": "KQI3/Sport/EU/OTA_NIU_K3E01J23_25KPH_Sport_220718.bin",
+        "bytes": 27836
+      },
+      {
+        "sha": "fcdfc51e8e2c4a0532feecaa827188eaba0487cf",
+        "path": "KQI3/Sport/US/OTA_NIU_K3E13J23_28KPH_Sport_220718.bin",
+        "bytes": 27828
+      },
+      {
+        "sha": "888683d14b46b021acd088686879d3d542909693",
+        "path": "KQI300/300X/DE/KBE38M02.bin",
+        "bytes": 29696
+      },
+      {
+        "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+        "path": "KQI300/300X/EU/KBE01M02.bin",
+        "bytes": 29696
+      },
+      {
+        "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+        "path": "KQI300/300X/US/KBE13M02.bin",
+        "bytes": 29696
+      }
+    ],
+    "boot_dump_named_paths": []
+  }
+]

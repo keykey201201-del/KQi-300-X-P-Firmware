@@ -1,0 +1,48 @@
+NIU Patch 5 - Testversion auf Basis NIU 5.12.2
+
+Datei: NIU_Patch_5.12.2_test.apk
+Paket: com.niu.patchv5
+Geeignet fuer Android 8.0 oder neuer, ARM64.
+Die App ist als eigene Installation neben NIU und NIU Patch 4.8.12 nutzbar.
+
+Bedienung:
+1. NIU Patch 5 oeffnen und mit dem bestehenden NIU-Konto anmelden.
+2. Ich -> Einstellungen -> Ueber oeffnen.
+3. Fuer den KQi 300X DE, EU oder US auswaehlen.
+4. Quelle pruefen und aktivieren antippen. Die App prueft JSON,
+   Firmwaregroesse und die bekannte BIN-Pruefsumme aus diesem Projekt.
+   Dadurch wird noch nichts auf den Roller uebertragen.
+5. Optional: Interner Test - ohne Roller. Die NIU-App muss die
+   vorbereitete FOC-Antwort akzeptieren. Dieser Test verwendet Testdaten.
+6. Zurueck zur NIU-App, mit dem Roller verbinden und unter
+   Ich -> Mein Geraet -> KQi 300X -> Firmwareaktualisierung
+   das angebotene Motorcontroller-Update kontrollieren.
+7. Erst dort beginnt mit Jetzt aktualisieren und einer eventuellen
+   Bestaetigung der eigentliche Fahrzeug-Update-Ablauf.
+8. Nach Abschluss im Zusatzmenue Manuelle Quelle deaktivieren.
+
+Nur fuer KQi 300X, nicht fuer 300P/300S oder andere Modelle verwenden.
+Die geprueften Ziele sind DE KBE38D05, EU KBE01D03 und US KBE13D03.
+Die Injektion greift nur bei der NIU-FOC-Updatepruefung und einer
+bekannten KBE-Kennung. Andere Anfragen gehen durch den Originalablauf.
+Die manuelle JSON-Antwort wird lokal aus zuvor geprueften Daten geliefert;
+NIU-Anmeldedaten und der NIU-Anfrageinhalt werden dabei nicht an GitHub
+weitergegeben. Fuer Quelle und Firmwareabruf wird eine eigene Verbindung
+verwendet. Die eigentliche Firmwareuebertragung bleibt Aufgabe der NIU-App.
+
+Pruefstand 25.11.2026:
+- 51 Host-Vertragspruefungen bestanden.
+- APK-Signatur, ZIP-Ausrichtung, DEX-Pruefsummen und Bibliotheken geprueft.
+- Installation neben den beiden bisherigen Apps auf Android 13 bestaetigt.
+- US-JSON und BIN-Pruefsumme auf dem Handy erfolgreich geprueft.
+- Die echte NIU-JSON-Verarbeitung akzeptiert die vorbereitete FOC-Antwort.
+- Anmeldung und Einstellungen -> Ueber vom Nutzer erfolgreich geprueft.
+- Kein verbundener Roller vorhanden: Bluetooth-Angebot und Firmwareflash
+  wurden NICHT getestet. Daher bleibt diese Datei eine Testversion.
+
+Die Testquelle wurde nach dem Geraetetest deaktiviert.
+Die Anleitung fuer NIU Patch 4.8.12 zeigt die aeltere Oberflaeche; in
+NIU Patch 5 heisst der Aktivierungsknopf Quelle pruefen und aktivieren.
+
+SHA-256:
+e152ea762005c4d271b1ffef20a9d3b1d9a4baf295fab120218ad69ebd3606ed

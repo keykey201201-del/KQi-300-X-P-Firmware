@@ -1,0 +1,54 @@
+{
+  "apk": "dist\\lxckb9_parallel.apk",
+  "sha256": "7e08d798d5eb8099482ee7242b1bb623ee32524f48868759c4aa47cf923df41b",
+  "package": "com.niu.lxckb9p",
+  "official_package": "com.niu.manager",
+  "clone_providers": [
+    "com.niu.lxckb9p.fileProvider",
+    "com.niu.lxckb9p.androidx.startup",
+    "com.niu.lxckb9p.DataProvider",
+    "com.niu.lxckb9p.DownloadProvider"
+  ],
+  "official_providers": [
+    "com.niu.manager.fileProvider",
+    "com.niu.manager.androidx-startup",
+    "com.niu.manager.DataProvider",
+    "com.niu.manager.jiguang.InitProvider"
+  ],
+  "provider_conflicts": [],
+  "modified_original_entries": [
+    "AndroidManifest.xml",
+    "classes2.dex",
+    "resources.arsc"
+  ],
+  "verified_dex_checksums": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex"
+  ],
+  "other_original_contents": "byte-identical, including all native libraries",
+  "zip_integrity": "passed",
+  "signature_verification": "apksigner: v1, v2, v3 passed",
+  "alignment_verification": "zipalign -c -P 16 4 passed",
+  "device_test": {
+    "device": "Samsung SM-N981B",
+    "android": "13 (API 33)",
+    "date": "2026-11-24",
+    "official": {
+      "package": "com.niu.manager",
+      "version": "5.12.2",
+      "uid": 10558,
+      "launch": "success; privacy dialog"
+    },
+    "parallel": {
+      "package": "com.niu.lxckb9p",
+      "version": "4.8.12",
+      "uid": 10557,
+      "launch": "success; MainActivityNew"
+    },
+    "both_installed": true,
+    "both_processes_running": true,
+    "fatal_startup_exceptions": false,
+    "account_login_and_vehicle_functions": "not tested"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "bounded_expanded_read_only_ota_search",
+  "test_index": 9,
+  "test_label": "US · D00 · has_upgrade",
+  "endpoint": "v5/ota/has_upgrade",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE13D00",
+      "hard_version": "KBE13M02"
+    }
+  ],
+  "hardware_override_in_http_only": false,
+  "trans_encryption": "2",
+  "device_assign": "FOC",
+  "versions_synthetic": true,
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE13D00",
+        "hard_version": "KBE13M02"
+      }
+    ],
+    "trans_encryption": "2"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "package": "com.niu.lxckb9p",
+  "base_version": "5.12.2",
+  "mode": "capture-only",
+  "source_apk_sha256": "fee47a901ec2dbbee9817afbc964266bf218412caf0a2658c99c51bb1e114a2d",
+  "apk_sha256": "abe6d6918e188bb36dc9a89e543250e15761765bf5f5e689369848a41335ff83",
+  "bytes": 96519960,
+  "parser_hooks": 1,
+  "disabled_scooter_update_methods": [
+    "w2",
+    "x2",
+    "y2"
+  ],
+  "installed_on_user_device": true,
+  "real_scooter_test": false,
+  "zip_integrity_verified": true,
+  "dex_checksums_verified": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex"
+  ],
+  "only_changed_entries": [
+    "AndroidManifest.xml",
+    "classes2.dex",
+    "classes5.dex"
+  ],
+  "unchanged_native_libraries": 31,
+  "capture_and_ota_guards_verified_in_apk": true,
+  "helper_references_verified": true,
+  "apk_signature_verified": true,
+  "zip_alignment_verified": true,
+  "host_contract_assertions": 51,
+  "live_android_ui_test": false,
+  "offline_server_check_supported": true,
+  "offline_versions_source": "user screenshot 2026-11-24; manually declared, not read from Bluetooth",
+  "hardware_cache_contract_assertions": 20,
+  "hardware_cache_audit_supported": true,
+  "cached_hardware_probe_requires_unambiguous_foc_hardware": true,
+  "original_request_hardware_capture_supported": true,
+  "installed_apk_matches_delivered_file": true,
+  "read_only_metadata_contract_assertions": 22,
+  "host_total_assertions": 93,
+  "live_300p_lookup_without_sn": true,
+  "plaintext_sn_absence_verified": true,
+  "no_sn_niu_status": 1306,
+  "positive_control_2026_11_29": true,
+  "scooter_firmware_updated": false
+}

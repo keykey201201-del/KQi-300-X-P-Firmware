@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "tested_300p_report_pair": {
+    "hardware": "KBE13P01",
+    "software": "KBE13D05"
+  },
+  "prior_300p_queries_with_owned_300x_sn": 10,
+  "prior_300p_download_urls": 0,
+  "query_without_sn_http_status": 200,
+  "query_without_sn_niu_status": 1306,
+  "query_without_sn_description": "Diese SN ist nicht angebunden",
+  "actual_plaintext_request_sn_present": false,
+  "positive_control_same_account_own_sn_http_status": 200,
+  "positive_control_niu_status": 0,
+  "positive_control_offered_software": "KBE38D05",
+  "positive_control_model": "300X DE",
+  "new_300p_firmware_obtained": false,
+  "further_identical_missing_sn_profiles_not_run": [
+    11,
+    12,
+    13
+  ],
+  "reason": "First missing-SN query was rejected by NIU binding check; redundant missing-SN variants stopped.",
+  "scooter_update_started": false,
+  "scooter_patched": false,
+  "scooter_settings_changed": false,
+  "firmware_transferred_to_scooter": false,
+  "capture_apk_sha256": "abe6d6918e188bb36dc9a89e543250e15761765bf5f5e689369848a41335ff83",
+  "host_contract_assertions": 93,
+  "scope": "Own authenticated account and own bound 300X only. No unbinding, no fabricated or third-party vehicle serial numbers. Result does not prove global absence of a 300P firmware."
+}

@@ -1,0 +1,20 @@
+{
+  "source": "bounded_expanded_read_only_ota_search",
+  "test_index": 15,
+  "test_label": "Legacy-Check · DE-Hardware",
+  "endpoint": "v5/ota/check",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "",
+  "device_assign": "",
+  "versions_synthetic": true,
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "hardversion": "KBE38M02",
+    "softversion": "KBE38D03"
+  }
+}

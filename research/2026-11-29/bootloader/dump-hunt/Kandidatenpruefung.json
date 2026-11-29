@@ -1,0 +1,1675 @@
+{
+  "date": "2026-11-29",
+  "known_ota_blob_matches": [
+    {
+      "repo": "Kris300P/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "Kris300P/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "Kris300P/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "Liam300X/NIU-KQi-300-X-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "Liam300X/NIU-KQi-300-X-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "Liam300X/NIU-KQi-300-X-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "MaximeGSI/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "MaximeGSI/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "MaximeGSI/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "ciarkazz/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "ciarkazz/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "ciarkazz/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "gamalnibras-source/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "gamalnibras-source/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "gamalnibras-source/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hjcday/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hjcday/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hjcday/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hoshpac/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hoshpac/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "hoshpac/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "jerridev/300X-US",
+      "path": "KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "jerridev/300X-US",
+      "path": "KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "liamrabetian/KQi-300-X-P-Firmware",
+      "path": "300X/DE/KBE38M02.bin",
+      "region": "DE",
+      "git_blob_sha1": "888683d14b46b021acd088686879d3d542909693",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "liamrabetian/KQi-300-X-P-Firmware",
+      "path": "300X/EU/KBE01M02.bin",
+      "region": "EU",
+      "git_blob_sha1": "a254185da95a59247f20cb7d482ef92040cbf85f",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    },
+    {
+      "repo": "liamrabetian/KQi-300-X-P-Firmware",
+      "path": "300X/US/KBE13M02.bin",
+      "region": "US",
+      "git_blob_sha1": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+      "classification": "byte-identical known OTA package; no additional bootloader"
+    }
+  ],
+  "other_binary_candidate": {
+    "url": "https://raw.githubusercontent.com/Meapsa/niu-kqi3-pro-hacking/main/firmware_45kph.bin",
+    "bytes": 27608,
+    "sha256": "883b82f63853d793365c28f1cfb2f831fd50acdcb3c728c5fa61e1bffe0bfa95",
+    "git_blob_sha1": "2c1cd1d8b102aaef9c78b00c889f5c7b7dd045f3",
+    "prefix": "e1528088551bd6e391606ddcd4b64d3f",
+    "printable_versions": [],
+    "classification": "repository explicitly targets KQi3 Pro; not a proven 300X dump; downloaded as data only"
+  },
+  "public_discussions": [
+    {
+      "repo": "hjcday/KQi-300-X-P-Firmware",
+      "entries": [
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/14",
+          "title": "Please make a JSON for the kqi300p",
+          "body_sha256": "4d8964d96893b9f02ce1c5d79eeb97435c2e0e737f2b05131658677ab31108a8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/13",
+          "title": "More speed for 300x please",
+          "body_sha256": "10d1716d62161b0720f54b8ec839f2028e544ccd7e3d49de2731c85197a41041",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/12",
+          "title": "300p's firmware Irretrievable?",
+          "body_sha256": "8787e237c7e362c335f43195cb240ee34559bf8f1db782a42984a2490f9e5f1f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/11",
+          "title": "Request: 300P firmware",
+          "body_sha256": "c9f1d723106471fc2f654f09dd1127e496a83340faf5f272fa6aeaf901926873",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/10",
+          "title": "Is This Still Working? Outdated App Version Warning & Error 39",
+          "body_sha256": "1353a9d21f6fc832a8558da3669da9cb96a79fe0240de65c279909fde0b62bbd",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/9",
+          "title": "https://github.com/hjcday/KQi-300-P-Firmware/issues/8",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/8",
+          "title": "\"App version is too outdated, please update.\"",
+          "body_sha256": "469d0ec1bb3b3996aa6ece5de292d7de487119de1fbf22ee954f064001ec54ec",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/5ead8956-1f46-4c4b-b4a4-aab81ee4cc39"
+          ]
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/7",
+          "title": "kqi air (x) firmware",
+          "body_sha256": "a8ffa36d5503d677131c87a124611c68995dd00282eb515084ec457463344d2d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/6",
+          "title": "EU->US->EU",
+          "body_sha256": "b08dfe374c9738feed3324ac01471004ce0f7481814b35e2d405b43e8e842358",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/5",
+          "title": "EU -> US and flashing manually",
+          "body_sha256": "5edde7e3c5455cb217207f693556390c0beb0e5f7b995d7d2b3b4aacdfc9d9ca",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4",
+          "title": "KQI300P Fix",
+          "body_sha256": "1e2f0af332c012ce5afa853015e4162b541199e03273ed6d13b63f4599e5f387",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/3",
+          "title": "Kqi Air",
+          "body_sha256": "b21109bf4b46c8423eb70f838a496c14fd956ce788d1fd254dd2aeaf2e8d8c9f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2",
+          "title": "Can't update with custom APK and FW KBQ44V01 / KBC38V04 / KBE38D05",
+          "body_sha256": "c9d73c86f01129696322d4f467ca803d895b01f48ad49b2921a6ff7e937a0f1c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/1",
+          "title": "Failed to upgrade",
+          "body_sha256": "73d0650fa73f06e0224b28f6f1f80d49b1a31aaeef02ebdb87521bd2deb17521",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/1#issuecomment-2731277082",
+          "title": null,
+          "body_sha256": "dbcfade87cf9b5d53d836d375ca8c7ef7a49ae1e807578773b3fff4231b9a3f4",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/1#issuecomment-2732300272",
+          "title": null,
+          "body_sha256": "04a1e4c361455aba7b3160b3144d3bbda567d1a2405bc920957d7d517cba5426",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/1#issuecomment-2732308181",
+          "title": null,
+          "body_sha256": "2653ff8efe4c8e6e333535be887ba622d0d5afde332ea0eaff6dbec866d68a91",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2#issuecomment-2732436908",
+          "title": null,
+          "body_sha256": "90cf9a2847d5b81da4bb152d15a02a5e8265f9ef25acf52281567b2fc0a28fb9",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2#issuecomment-2732489671",
+          "title": null,
+          "body_sha256": "9b45f80017699b1bc91545bbc2d81de994b0bbdf39f10e3c66411be3ed8ca30d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2#issuecomment-2732527291",
+          "title": null,
+          "body_sha256": "5f67ae58b6560345bde127debe2df72f5c514fecb45b48be9cdf5c7d5c64e8b1",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2#issuecomment-2732558527",
+          "title": null,
+          "body_sha256": "49cebb01657bd4711dce6a75931b241fefd345e278de3fc67cd6a6a6bb3ca6de",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/2#issuecomment-2732573630",
+          "title": null,
+          "body_sha256": "bd6d4cd80cf2e0b6e4b8b1a9d507320f1ce9538fe18135a6fdedbc43044fb507",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/3#issuecomment-2774965824",
+          "title": null,
+          "body_sha256": "50bd25eb89d8a9223094ac11a4a1f3d72ec9bfca7dbf7a82a9b6045eb676c6e2",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/3#issuecomment-2776069825",
+          "title": null,
+          "body_sha256": "a57f2b2386c6c7beb7a04d1d63edd480e79724a2eb116c5060065ba20315c718",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849093254",
+          "title": null,
+          "body_sha256": "cb1cd0c7ef86e0e8ac569191b9be53045b9244ec91dfa1aa45a524850a741449",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849094040",
+          "title": null,
+          "body_sha256": "1bbe1154a98d110c8d32ecb495330b81a0c6a7cd4699f95c8a470e46fd8e4f12",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849094311",
+          "title": null,
+          "body_sha256": "f52dc0f54fbcd2e2b4ad1dd08379b6f1a579cd6bfbdc68954921e7c0694ef92d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849109332",
+          "title": null,
+          "body_sha256": "db3c2850f2bff5b885723d81c0847ee5c1c1be3f4e67ed90745c715e29943673",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849200653",
+          "title": null,
+          "body_sha256": "f0f18b29bc59ecbbbd13b0054776b940f096886176552d6671ea8214702fa3d8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2849206319",
+          "title": null,
+          "body_sha256": "981141abe5ec50478aab892a6d624152f8fef74e2040a41cf232e0063bf450a6",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858785686",
+          "title": null,
+          "body_sha256": "46fd7e840e825ca9afa7068fa051e817c3cc281858251decbbb0b20b78d74984",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858796396",
+          "title": null,
+          "body_sha256": "6c074bd3da04aad9a90e8b8454668eb00fffee87ea1996815e9c4d479bbb61ab",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858813960",
+          "title": null,
+          "body_sha256": "05af244818f65c71424fcfeee376077681cdf27e0f59a3864a2b85b7440e818c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858819169",
+          "title": null,
+          "body_sha256": "3fe4812208983bdc1bef0bdd5f2a517c2acb802643a83da3d3713131f2e592a9",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858819408",
+          "title": null,
+          "body_sha256": "3a26134e9b6624cb0a7ac882ff74bc94438c37ae6537fab4e1defcf69fdd8f63",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858824453",
+          "title": null,
+          "body_sha256": "8b57372b417e6cf2a29e4e224f5fd31b51447dd560a12234aee7a68da30909a7",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858849455",
+          "title": null,
+          "body_sha256": "84b77983b771b7a01ea2b3a5d0a1de2eb92b56e14b2db64c780f223ac42cbee1",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/537fce78-106e-4994-93b8-21a769a84fad"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858854825",
+          "title": null,
+          "body_sha256": "3f17cc3b2f3fa0c0f46a1bae635279be1a03e672888d4252d5a1532abd7cf985",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/bd0e4598-423e-42d1-9f13-8e3aa429a0bc"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858867082",
+          "title": null,
+          "body_sha256": "cc33e9721cfb118676aba3ae4ce6689720a5528e4a32747d1b5d51c4e9f087e3",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/2234eb11-f7b1-468f-a5bc-d485bfd83a2a"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858923445",
+          "title": null,
+          "body_sha256": "c480b2750f45dff13b18e123e8b17268cf4abb7740148eb046349d78b9d9e7ce",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/537fce78-106e-4994-93b8-21a769a84fad"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858930770",
+          "title": null,
+          "body_sha256": "f0095f386139e818044275aa6bdc943aff797dc9f5fa442f6bda93e379d19003",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/537fce78-106e-4994-93b8-21a769a84fad"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2858943016",
+          "title": null,
+          "body_sha256": "8b75f30de2437fd90ca10a12a11508b5b4991cf33d9e072c98b6a6d23fcfed83",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2866465909",
+          "title": null,
+          "body_sha256": "212aebab34e10c42013529d9b26b87c8de64a71219267cf10f51dfad9cbb5a02",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2866679683",
+          "title": null,
+          "body_sha256": "0a1019dc685e027ce4fd4f08859b7a3e64594a18267c770b82db84e825cb1f68",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2866980649",
+          "title": null,
+          "body_sha256": "bd232bb534c64a6a76a595c0d1f1d69aef2d50e8824626f78eee78757bd1920b",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2866985389",
+          "title": null,
+          "body_sha256": "611d92c555dae2ae6ef9b1380ad6e92e94cb6880df28264c9c59b322e89769de",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2868197807",
+          "title": null,
+          "body_sha256": "60d5d106ab2e22bd5cf43bf3b6aac1e62e2d123d20023b501201043a9890138f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2870466698",
+          "title": null,
+          "body_sha256": "2414f72d11b7729dbab247449a1a1ae383c12bd5c7908a790f6b0645d5b16e41",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/4#issuecomment-2888479822",
+          "title": null,
+          "body_sha256": "6684fce21f7d0ca3879cc7109f165e951175dea0a3112bb6be0b777046741b4a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/10#issuecomment-5462089149",
+          "title": null,
+          "body_sha256": "34fbe8b42899f740efd5d9e4a0fb47baaec06d373c3955816346090b43b37f79",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/13#issuecomment-6281832612",
+          "title": null,
+          "body_sha256": "6c43a67657fd3b60bc47ba6b966fc3c6eb82081f08dab5093e18ca4702edd45b",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/13#issuecomment-6355841877",
+          "title": null,
+          "body_sha256": "db120dd305d9eb1937b39b98f0d43c88bf5931bf3b90ef8ac51521d1527b4eee",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/12#issuecomment-6355853149",
+          "title": null,
+          "body_sha256": "95b2bd5f3f41de3f8e8f3954234ea14bfd6c4faad53ff89bcb4fec0e4bb1065c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/11#issuecomment-6355862278",
+          "title": null,
+          "body_sha256": "2fc006805e3e44a7428e79727f07599538503e0d994cf75a1c321cfdbcba0de6",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/7#issuecomment-6355884943",
+          "title": null,
+          "body_sha256": "5a8f4875b1e55a3b3e54b0fd5daf0d2baafc41cf2d53b1b8299a4c1b830bf94f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/5#issuecomment-6355905008",
+          "title": null,
+          "body_sha256": "70ac170d1c3853da2996a52d44cd6fe2ab0bbfc1f889629f862f5e5569a724da",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/11#issuecomment-6884041190",
+          "title": null,
+          "body_sha256": "001a79c12208143688625c116527269cc499f9fc30b502e17d7f156f2c973ad5",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/hjcday/KQi-300-X-P-Firmware/issues/8#issuecomment-7117520495",
+          "title": null,
+          "body_sha256": "094646515b32ad59afbce917fa958e46f2e15ca6a56d5d5fb33315604af7a35f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repo": "scooterhacking/niu_scooters",
+      "entries": [
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/51",
+          "title": "https://github.com/scooterhacking/niu_scooters/issues/32",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/50",
+          "title": "https://github.com/scooterhacking/niu_scooters/issues/32",
+          "body_sha256": "9afe26cca64cf1eb9be2cbaba38f724214240e8730d8ecd9f3eaa06e34ff7ec8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/49",
+          "title": "NQi2PRO",
+          "body_sha256": "6ff44b878e5f6ca644311d160fbfe24979f4f7755986b3d9c7d6036d84d0e53f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/48",
+          "title": "NIU KQi1 support",
+          "body_sha256": "81042f5131f1b21f9687ce7ba56ca813a72637c617133f0d952f3730b2d8cc2d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/47",
+          "title": "Niu kqi3 max how to make it faster",
+          "body_sha256": "f600fec6805132a690ca6151f8c0c8d94076c85c22dcd3dbea3c03fd37668fcf",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/46",
+          "title": "Panic button",
+          "body_sha256": "14cd9a9d81993c7a0942d5d12415406c0800db6e7aa67c9131148dc12883349c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/45",
+          "title": "Firmware for NIU KQI200F",
+          "body_sha256": "8b1ab972a613394fc456e413cb7797f9892310815b8a993e3a7479424226e984",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/44",
+          "title": "Bamaga roos2",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/43",
+          "title": "Error 39",
+          "body_sha256": "52a51631d7a1775941c8019413e954ffa7a9c0601d06a27b69e6f9785ff04af8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/42",
+          "title": "https://raw.githubusercontent.com/mertn7347-oss/niu_60kph_patch/main/update.json",
+          "body_sha256": "a5ad0351e9f666297bb7eac141e5535f575ea4305ba014412d9df833e229a4af",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/files/22272518/Usa.new.60kmh.txt"
+          ]
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/41",
+          "title": "Update.json",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/40",
+          "title": "Update update.json",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/39",
+          "title": "Update update.json",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/38",
+          "title": "Niu 300x",
+          "body_sha256": "ddde1e94a4e00e8d4f45958c201fa257af77520c9f259a76ac4b97651c19cf01",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/37",
+          "title": "29",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/36",
+          "title": "29",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/35",
+          "title": "29",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/34",
+          "title": "28",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/33",
+          "title": "https://github.com/scooterhacking/niu_scooters/issues/27",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/32",
+          "title": "https://github.com/scooterhacking/niu_scooters/issues/27",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/31",
+          "title": "سرعت خیلی کم هستاز کجا میتوانم سرعت اسکتر را بیشتر کنم ",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/30",
+          "title": "30",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/29",
+          "title": "آیا راهی برای باز کردن سرعت بیشتری داشته باشم هست",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/28",
+          "title": "سرعت28",
+          "body_sha256": "8044d5d3bdb39388515383336c0bc0f2096777bb3d1bc462141a03d92461e0be",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/27",
+          "title": "NIU KQI Air unlock speed",
+          "body_sha256": "145dac14b0622e55280bab62d94a2a8703da3a6279c064af6d6e1c62509054ca",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/26",
+          "title": "Speed limiter",
+          "body_sha256": "2635f687769e91f58fded11d983f4ca7ecb0fcea6ed46687fc1018249a91b73a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/25",
+          "title": "https://raw.githubusercontent.com/scooterhacking/niu_scooters/main/KQI2/Pro/US/update.json",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/24",
+          "title": "Create 60kmh",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/23",
+          "title": "Create Usa new 60kmh",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/22",
+          "title": "Add firmware for KQI 300x",
+          "body_sha256": "5a63fe27c3158e02baa73689475399b8e869d906d719053621805710a145d8e7",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/21",
+          "title": "Niu",
+          "body_sha256": "1bf0a223a6fcbecca3f73d51842ca5afb8ce633b0713fc82619ed7b8c1e0def6",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/20",
+          "title": "How to trigger a firmware update?",
+          "body_sha256": "417c110fcfc0bc8d290db96a4a4d4e583ebe3a0288805ac1307d3dfbc9e48f19",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/19",
+          "title": "App version is too outdated",
+          "body_sha256": "fdb4463c756ff55b81e2182b669598b7d34fe83c2da330c6f64e663b167d272d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/18",
+          "title": "Language of bin file?",
+          "body_sha256": "3fe58baa6e7f44329c5a3741fed818221a2e62e377ee5372206502335c51fb50",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/17",
+          "title": "Side indicator lights not working anymore",
+          "body_sha256": "231a9a79aa53a56220c2c2138a1a76eda88e7a4179c188230994ebf32e755fa2",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/16",
+          "title": "How to download it from niu",
+          "body_sha256": "910460b5c2e3156ca12547b738302fd8d46bd298c8be238258ccfcaa62d60181",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15",
+          "title": "Niu KQi3 pro",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/14",
+          "title": "Create DE 21 KPH",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/13",
+          "title": "Mirror Links",
+          "body_sha256": "3afcfc30a048ff5d2111dd6f8999e21d60f4f6cb494f7ebbb10775545a6dfda8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/12",
+          "title": "Se potete mettere un aggiornamento che faccia funzionare tutto..",
+          "body_sha256": "3042ce7f529c7b72a673bb339b2498a8e50f790b805ffed0646e3aa982be7126",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/11",
+          "title": "Frecce direzionali disattivate",
+          "body_sha256": "2abf64ff13af343c0dde3582e7219fe185d1768f87f6f876b2d84e06c30e76d6",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10",
+          "title": "KQI 300X/P",
+          "body_sha256": "f26f02c4462b490095b0c0c0667bf4fd27dfa5fa61a3707a08e4dff11d62676c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/9",
+          "title": "Update update.json",
+          "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/8",
+          "title": "source code for the app",
+          "body_sha256": "0378a17098273795e3092c7275543abb46c14d3c678bc1f8729de50668dc9dec",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/7",
+          "title": "Serial Number issue",
+          "body_sha256": "472c1ea736bbc518636c92ec78384367fb1039a927a82c9a3b20c0cb58a98d69",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/6",
+          "title": "Update it",
+          "body_sha256": "a1fd7ec25c4813fe50f1e51df4bd654cf6ca2b50629bb63c086fa8fca354c988",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/5",
+          "title": "If I want to go back to the original firmware",
+          "body_sha256": "f53e90105263cec2ed3535950373f1a2fc30e48baee7ebdfc7cbbe944f2bd474",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/4",
+          "title": "Front light is always on ",
+          "body_sha256": "54fa338b2c3c5a4d7ecf302d2558c0aaccdee3cd2b7855a289c0a4986acaffeb",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/3",
+          "title": "Error 03 NIU KQI3PRO ",
+          "body_sha256": "fddc99c5ddcaa9d173f57743498ff733dfe3d81fdd95baab519867ec5dfc1f89",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/2",
+          "title": "escooter no longer connects",
+          "body_sha256": "567d8f54c858a9122af782f597c7c90c2658722c29eccdb39d57b7ad17f2d2db",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/1",
+          "title": "how to flash , need flash tool ,thanks",
+          "body_sha256": "9914fe17601ddefabde874fe24a00ea8c1f89031f48ad59ceee72fcc5856b34e",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/1#issuecomment-1324024301",
+          "title": null,
+          "body_sha256": "a1814fca8b0ad31a9c2377d69e2931385baee73c3ee4e2a1806bbde3ed939cd0",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/2#issuecomment-1474278317",
+          "title": null,
+          "body_sha256": "cda746e960675b439e173724fc0ec598f6f464bd01112f740e4eb1c5211b0c09",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/2#issuecomment-1474410908",
+          "title": null,
+          "body_sha256": "487689d0ae4ebdf5c1f2bc14cba86f151714aa269757219fc33104b70a77c558",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/2#issuecomment-1483132900",
+          "title": null,
+          "body_sha256": "4c2408b9b32204b50657299851fd465388e6af1ca14d582b4a1f613f24ff7cfe",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/5#issuecomment-1676407263",
+          "title": null,
+          "body_sha256": "96255ccc08658fb3fefd06cdb2f90ee4a706aa819b1f9d14dc26a8fd62a13a45",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/7#issuecomment-1684090806",
+          "title": null,
+          "body_sha256": "8dccf256f6d5783e62bba717ef04a6cfcea41d9befffa5ade55235e0b6a0eeb0",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/6#issuecomment-1783622399",
+          "title": null,
+          "body_sha256": "f37bab9dae8f6dfd707b3f99e0f5054db241e0499ce0596ff6d1c7662f180efe",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/3#issuecomment-1817569128",
+          "title": null,
+          "body_sha256": "4b1029be4cf447ad3836a0d66933d8724989c409f2ba2ef99a80cdaee1b09e3e",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2174172945",
+          "title": null,
+          "body_sha256": "e7537a159be109a6787c0518d8905879a122742dcfff949a0e1c5e02b343167c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2183190231",
+          "title": null,
+          "body_sha256": "63855e3e22485791a459df1afc3ee010708be614c551a5bd6f1d95a4bcff237e",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2187211350",
+          "title": null,
+          "body_sha256": "d05395cbf9d0c2d627ba72ef3c41b2dc2eca5421d413a9e35677c4299482c61d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/5#issuecomment-2274288393",
+          "title": null,
+          "body_sha256": "d341dbda3e84be5d340b91b32b677a464690457b685f88ab6e88858e9b07b9fa",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-2274494405",
+          "title": null,
+          "body_sha256": "84177e49ff502640147b72e85e0ecbad911313a000e2efacfaeb369f803715ed",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2364121237",
+          "title": null,
+          "body_sha256": "625be61ddb014c6c9d0470afa5ce973ae2b3b6e3f9f7094bc5ed3584a0b32e3a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-2395590787",
+          "title": null,
+          "body_sha256": "04b5c87a272870b1168e1b8435978d7cdf26a11b7aefc4bab217db0340242b3c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-2494938584",
+          "title": null,
+          "body_sha256": "8ea2216c488c715032f94a518e07c726e140531153d9ab157f85f5a2eedbf73e",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2566015941",
+          "title": null,
+          "body_sha256": "07f13ede03c0a93b765c261c226f877f9781602fe992b94dbbc4403f1cfab44c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/21#issuecomment-2676776746",
+          "title": null,
+          "body_sha256": "a3fbed8de25dde3e464ff519ee575ae3367f24f16cc80fb99953bc1336125c99",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2727254443",
+          "title": null,
+          "body_sha256": "0fc842004163786af125898f2814036df9d2791664d32683ca027cefadecadc4",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/22#issuecomment-2727255513",
+          "title": null,
+          "body_sha256": "41afc6d7fe18493421c4de9d9a5ec5dbd2849417682226846a5ac02025e5fd48",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2727480904",
+          "title": null,
+          "body_sha256": "0808e6f6c2e0a2c09bd1a1579439d09769e76616eba284db44b91c24dd825c3e",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2727586357",
+          "title": null,
+          "body_sha256": "e19d20870fbea3ec29b282ec7a526864dcad4b0c94c4c3e79102ccf700f6f09c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2728245877",
+          "title": null,
+          "body_sha256": "adababf07d3afe13d55abf3b0d2b52d043a956e2db954df8a709021c7ee7742a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2729686011",
+          "title": null,
+          "body_sha256": "d559fa250d48fae23811b0cd9956c14c3bcd7eeb417ef45e9d032456ab4c6f92",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2730221623",
+          "title": null,
+          "body_sha256": "ed3b0882aa846776cab1ea9cfff7efa6f41d9fafe5fa6e6acf1a3bf86c9043f5",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2731606437",
+          "title": null,
+          "body_sha256": "63fc1bb64aab59eac7d38470a3e260855c110f50352014eefab44b1fec5f64fe",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/pull/22#issuecomment-2735246197",
+          "title": null,
+          "body_sha256": "51eabb4425fac96792f400cbe3892b14ca4f9c2ddbb71908c852e6101672b535",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-2767545544",
+          "title": null,
+          "body_sha256": "40ef32dd3f0791a0d30f8b36e47ec30688e8b0533d27ac741a2f22d75562ab12",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-2906970093",
+          "title": null,
+          "body_sha256": "504eeb8e73c43adea316d49395629092fe44915379a22058561859b0feac75ea",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/17#issuecomment-2960252641",
+          "title": null,
+          "body_sha256": "e9b74a73406e0f9120f438e8e2c0b48d434782c369e0eda807d470e965b9304f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/28#issuecomment-2963628242",
+          "title": null,
+          "body_sha256": "e3a0b01fde31fbd4ff5ebdea17ae5bc911875d0ae48e529bc195db304a18129f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/21#issuecomment-2963629537",
+          "title": null,
+          "body_sha256": "e3a0b01fde31fbd4ff5ebdea17ae5bc911875d0ae48e529bc195db304a18129f",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-2963646651",
+          "title": null,
+          "body_sha256": "90fbe92aed4dfc9ac417bd2bf4463c31e257624fb6ce04d940d40c5787b68286",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/27#issuecomment-2964319581",
+          "title": null,
+          "body_sha256": "03d7d6c6eb512ab3495ff631cfd294b8e8751ea36893e28ec6da980fb9283ff4",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-3104994546",
+          "title": null,
+          "body_sha256": "dc7dd80326dd426aa59e8f8848bc856bc658273fc0fc66cac73e021c3c05c6db",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-3219427396",
+          "title": null,
+          "body_sha256": "24043109fcddf0ca651970a09b4118f6ee8618586ef617e0b60cb16327d6bc89",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/15#issuecomment-3221125956",
+          "title": null,
+          "body_sha256": "dffc2cc7468ec212f150601dfe6c59f9cc88c1fb9af41fce9139b0a4bb753b97",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/27#issuecomment-3360644680",
+          "title": null,
+          "body_sha256": "0342919667946702a046a0a78ecd2a2ff51b6894729100a96c88b4862f952101",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-3623357589",
+          "title": null,
+          "body_sha256": "397132775f7fd445d8888bc6f2a3a3709bec2f3522c3fc13f7af775d4d81b20d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/43#issuecomment-3630097770",
+          "title": null,
+          "body_sha256": "94083c5b616d1ca85ce95841fd6a5bcab90ae503f6be8e7328a73be7fee8fcb9",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/43#issuecomment-4286352336",
+          "title": null,
+          "body_sha256": "014afe70ddf33df5b4325fd901d84a8bbea6e885c9b8bcd4a11f8b8094a4100a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-4322752136",
+          "title": null,
+          "body_sha256": "21f30881247a5c565b3657de1bce17fbc0223ab24e25659bc212448427a4ffa1",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/33#issuecomment-4460169252",
+          "title": null,
+          "body_sha256": "61e5a28234ba76778149cf7c9b00a2baa2b362c1e08f2d6dce09f3029b42ce1a",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/45#issuecomment-4468678321",
+          "title": null,
+          "body_sha256": "50e33df3979a85a6c77bc87faebcdc86fc422b56eefa3d2dce67aa1ba5a91bcd",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/45#issuecomment-4468678530",
+          "title": null,
+          "body_sha256": "58d8fafda0fc5b43f80150a04b63b05196aff0b3d8ec68c9e0afe6d079953484",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-4629060285",
+          "title": null,
+          "body_sha256": "2117c770dce7db2116966a8ad8cabc902b0d26b3ff0e393eeb2a89585546c03d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-4699484511",
+          "title": null,
+          "body_sha256": "f7dcb140e72745daff52b8d2e3ae400af2306816c5118b21ed48cde561bd3265",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-4747602113",
+          "title": null,
+          "body_sha256": "9eb77f100f6d2e182f33f46312518f924459a5c9d09452dad25580cc06027c0c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-4849296671",
+          "title": null,
+          "body_sha256": "8035df96f05020a8849dee46f8ac9b9e42c3963e7aaea71690fd0bab54380259",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/46#issuecomment-4884476775",
+          "title": null,
+          "body_sha256": "3d31ea2f74ca0160090a65001ee208f2fa94eac4d210b6c92321290ad7eea448",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/47#issuecomment-4885988254",
+          "title": null,
+          "body_sha256": "e37a00d22e5b96df84400cb29056901e5e6411b4e7193a3a2da07ea04b4dd8d8",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-5122598345",
+          "title": null,
+          "body_sha256": "a9f0ca14907c5b3e3823494b1fe926340a9b9fb566a506cfda2014dbe7ebc3b7",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-5448974945",
+          "title": null,
+          "body_sha256": "3bc98349c8cdc9dba7ba5e390998afa2b1550150647c9cd069c94d5069e27809",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/10#issuecomment-5484476305",
+          "title": null,
+          "body_sha256": "095e3622d370fb6f4415a65cd46a3ff9b940be1b6409b816d2416ee6c4da1c0d",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/scooterhacking/niu_scooters/issues/26#issuecomment-5877678652",
+          "title": null,
+          "body_sha256": "5523b3ead98579bd70c133d668eb7cde5498074935a67fd74f1c987e53aa8641",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repo": "BaesTheorem/niu-kqi",
+      "entries": [
+        {
+          "kind": "issues",
+          "url": "https://github.com/BaesTheorem/niu-kqi/issues/1",
+          "title": "Confirmed working on KQi2 Pro (ble_kick_scooter / BLE-10) — plus a MAC-from-advertisement fallback and field notes",
+          "body_sha256": "5fb8d555e12c1b01167c91c8e99867b8035b48519075a72d81879a76783cc203",
+          "boot_dump_term_match": true,
+          "candidate_links": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repo": "bryanjonas/ScooterHacking",
+      "entries": [],
+      "errors": []
+    },
+    {
+      "repo": "Laufbursche42/niu-unlock",
+      "entries": [],
+      "errors": [
+        {
+          "request_error": "gh: Not Found (HTTP 404)",
+          "endpoint": "repos/Laufbursche42/niu-unlock/issues/comments?per_page=100&page=1"
+        }
+      ]
+    },
+    {
+      "repo": "Meapsa/niu-kqi3-pro-hacking",
+      "entries": [],
+      "errors": []
+    },
+    {
+      "repo": "jerridev/300X-US",
+      "entries": [],
+      "errors": []
+    },
+    {
+      "repo": "belveder79/NIUScooterHacking",
+      "entries": [
+        {
+          "kind": "issues",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/3",
+          "title": "ADC Range incorrect?",
+          "body_sha256": "cc0abee8a3ac283ccc04bb254d07c9c5814c59a8d71584adcef76918dc7416af",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/2",
+          "title": "Odys ALPHA X5 pro - BMS refurbishment",
+          "body_sha256": "3f815407e4e6fcdc583ed6b3abe2954ba69967fa27c6e7ca1705f31ed73fb4b7",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/f17582f1-2c28-44d9-b3d5-ad4d02c42cda",
+            "https://github.com/user-attachments/assets/7fd2709a-317e-4970-8bfc-c1204b6a8cd3",
+            "https://github.com/user-attachments/assets/426c4937-fdf4-4b7a-b3a3-782d3f9ce521",
+            "https://github.com/user-attachments/assets/9e1b9aa3-6452-492a-a0b8-99c3fe458a96"
+          ]
+        },
+        {
+          "kind": "issues",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/1",
+          "title": "[Info] Regarding ESP32 board selection",
+          "body_sha256": "7b00c555300fb0bfff46c1b71f2a4ecd17b6a72c1ebb8eb4d8959f1e83fcbddb",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/7b48091f-9f99-49b4-973c-fafc03a1dc5e",
+            "https://github.com/user-attachments/assets/6a375c70-8717-4774-9ea9-4c0b9061ee46"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/1#issuecomment-4574204772",
+          "title": null,
+          "body_sha256": "1c76c90a50ad9b2dd8d2dcc413dcd85e412bd5b2c2f68899862ad88039bb0ce9",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/2#issuecomment-4639877639",
+          "title": null,
+          "body_sha256": "c382dd3e70d167597131d2c367486619f6081321bd825919b07d8e826ffcd61f",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/094a027d-cd84-4fc2-bc74-2e3596f93146"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/2#issuecomment-4646541635",
+          "title": null,
+          "body_sha256": "f7267b64cf8661181ecdf92f74abb943e7d5ab95abb6906d665dc0a6b7f3b8da",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/1#issuecomment-4886515895",
+          "title": null,
+          "body_sha256": "4deab856f8d248ec111de474fab107dea33244e170dcab5465ff350263ea8a73",
+          "boot_dump_term_match": false,
+          "candidate_links": [
+            "https://github.com/user-attachments/assets/6942d0f9-b7be-4c33-a7c8-c0f596a58e6a"
+          ]
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/1#issuecomment-5004079333",
+          "title": null,
+          "body_sha256": "d15fa1679defce55c84151fe5a6dd024313486293053f3ef8aaf4f128e46268c",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/1#issuecomment-5016562438",
+          "title": null,
+          "body_sha256": "62892501f3c54f23dbed31926a39f3b5bb2103d6ead6ca9d42812a9d79857e93",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        },
+        {
+          "kind": "comments",
+          "url": "https://github.com/belveder79/NIUScooterHacking/issues/3#issuecomment-5095332578",
+          "title": null,
+          "body_sha256": "4fbae52d90fe6f8f761fdb5d7725fd45d9e6493e5f5e540dab9b2ba420689531",
+          "boot_dump_term_match": false,
+          "candidate_links": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "downloads_executed": false,
+  "scooter_commands_sent": 0
+}

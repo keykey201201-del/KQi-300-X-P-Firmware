@@ -1,0 +1,26 @@
+NIU OTA – Altversionen-Test am 26.11.2026
+
+Sechs einzelne authentifizierte v5/ota/checkupdate-Abfragen über die installierte
+Capture-APK. Es wurde dasselbe im NIU-Konto gespeicherte KQi-300X-Fahrzeug verwendet.
+Die Regionscodes DE/EU/US beziehen sich auf die manuell gemeldeten MCU-Versionsstrings;
+die Fahrzeugidentität oder reale Region des Fahrzeugs wurde nicht verändert.
+
+Getestet: KBE38D02, KBE01D02, KBE13D02, KBE38D01, KBE01D01, KBE13D01.
+KBE01D02 ist in einem öffentlichen Nutzerbericht genannt. Die übrigen niedrigeren
+Versionsstrings sind synthetische Testwerte, keine nachgewiesenen veröffentlichten
+Firmwarestände. Weitere gemeldete Versionen: ECU_BT KBQ44V01, DB KBC38V05, BMS K3D35V13.
+Hardwareversionen waren unbekannt; kein Iststand wurde über Bluetooth ausgelesen.
+
+Ergebnis für alle sechs Anfragen: HTTP 200, NIU-Status 0 (Erfolg), alle vier
+Komponenten hasnew=false, url leer. Keine Firmware-Downloadlinks geliefert.
+Es wurde keine Firmwaredatei heruntergeladen und kein Firmwareupdate gestartet.
+Das Ergebnis gilt nur für dieses Fahrzeug und diese Anfrageparameter.
+
+Pro Profil sind HTTP-Body, Metadaten, dekodierte Originalantwort, Zusammenfassung,
+Linkliste und der Herkunftskontext beigefügt. SHA-256 der HTTP-Bodies und die
+Übereinstimmung der gemeldeten/gespiegelten MCU-Versionen wurden geprüft.
+Keine Anfrageheader oder Anmeldetoken wurden vom Capture-Code aufgezeichnet.
+Die Antworten wurden vor der Übergabe des gesperrten leeren Updateangebots gespeichert.
+
+Quelle des EU-Nutzerberichts (03.08.2026):
+https://www.jupoma.de/niu-kqi-300x-tuning-us-mode/

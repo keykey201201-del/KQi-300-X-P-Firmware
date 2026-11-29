@@ -1,0 +1,28 @@
+
+PASS: 51 contract assertions; original response and links preserved; no-update/errors/storage failure/async/ZIP/size bounds verified.
+PASS: 20 hardware cache assertions
+PASS: 22 read-only metadata assertions
+
+
+
+PASS: actual APK contains original-call capture hook and parser interception; three scooter transfer/download methods are return-only; old manual firmware helpers absent; no BLE SDK calls in capture helpers.
+PASS: 483 helper method/field references resolved against APK classes; no duplicate classes.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=NIU Parallel Local, OU=Private APK Clone
+Signer #1 certificate SHA-256 digest: 93b7b25c99cbbdd71d97bb4f73edaa70572d5a7c88a111c0ea9199345b6f2cd3
+Signer #1 certificate SHA-1 digest: 970b8ee5eaeea7301365093be80774d1bb6f47f4
+Signer #1 certificate MD5 digest: 977a4edcbf2bbe23824832bc80a9bee9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: ece2d056a39fb62ba6d308b8484bab0e8f9d8fea8509e541f9f251fe3035852e
+Signer #1 public key SHA-1 digest: 67317a96861f979cde4f749644ac8480725c9aeb
+Signer #1 public key MD5 digest: b73e9f393eedcfb4e7604ff59e4e28de
+
+{"verification": "passed", "apk": "C:\\_codex\\NIU\\dist\\NIU_Patch_OTA_Capture.apk", "sha256": "abe6d6918e188bb36dc9a89e543250e15761765bf5f5e689369848a41335ff83", "native_libraries": 31}

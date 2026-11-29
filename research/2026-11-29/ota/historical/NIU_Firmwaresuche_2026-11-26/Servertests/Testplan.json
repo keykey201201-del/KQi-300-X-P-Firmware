@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "label": "US · D00 · echte Hardware",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D00",
+    "mcu_hard_override": "",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 1,
+    "label": "EU · D02 · passende EU-Hardware im HTTP-Test",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D02",
+    "mcu_hard_override": "KBE01M02",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 2,
+    "label": "DE · D03 · passende DE-Hardware im HTTP-Test",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38M02",
+    "trans_encryption": "2",
+    "device_assign": "ECU_BT,DB,FOC,BMS"
+  },
+  {
+    "index": 3,
+    "label": "US · D00 · nur FOC · encryption 1",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE13D00",
+    "mcu_hard_override": "",
+    "trans_encryption": "1",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 4,
+    "label": "EU · D00 · nur FOC · encryption 1",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE01D00",
+    "mcu_hard_override": "KBE01M02",
+    "trans_encryption": "1",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 5,
+    "label": "DE · D00 · nur FOC · encryption 1",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "KBE38D00",
+    "mcu_hard_override": "KBE38M02",
+    "trans_encryption": "1",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 6,
+    "label": "US · leere Software · echte Hardware",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "",
+    "mcu_hard_override": "",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 7,
+    "label": "EU · leere Software · passende Hardware",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "",
+    "mcu_hard_override": "KBE01M02",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 8,
+    "label": "DE · leere Software · passende Hardware",
+    "endpoint": "v5/ota/checkupdate",
+    "mcu_soft_version": "",
+    "mcu_hard_override": "KBE38M02",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 9,
+    "label": "US · D00 · has_upgrade",
+    "endpoint": "v5/ota/has_upgrade",
+    "mcu_soft_version": "KBE13D00",
+    "mcu_hard_override": "",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 10,
+    "label": "EU · D00 · has_upgrade",
+    "endpoint": "v5/ota/has_upgrade",
+    "mcu_soft_version": "KBE01D00",
+    "mcu_hard_override": "KBE01M02",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 11,
+    "label": "DE · D00 · has_upgrade",
+    "endpoint": "v5/ota/has_upgrade",
+    "mcu_soft_version": "KBE38D00",
+    "mcu_hard_override": "KBE38M02",
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  },
+  {
+    "index": 12,
+    "label": "Updateverlauf · 20 Einträge",
+    "endpoint": "v5/ota/logs",
+    "mcu_soft_version": "",
+    "mcu_hard_override": "",
+    "trans_encryption": "",
+    "device_assign": ""
+  },
+  {
+    "index": 13,
+    "label": "OTA-Limitstatus lesen",
+    "endpoint": "v5/ota/limit",
+    "mcu_soft_version": "",
+    "mcu_hard_override": "",
+    "trans_encryption": "",
+    "device_assign": ""
+  },
+  {
+    "index": 14,
+    "label": "Legacy-Check · US-Hardware",
+    "endpoint": "v5/ota/check",
+    "mcu_soft_version": "KBE13D00",
+    "mcu_hard_override": "",
+    "trans_encryption": "",
+    "device_assign": ""
+  },
+  {
+    "index": 15,
+    "label": "Legacy-Check · DE-Hardware",
+    "endpoint": "v5/ota/check",
+    "mcu_soft_version": "KBE38D03",
+    "mcu_hard_override": "KBE38M02",
+    "trans_encryption": "",
+    "device_assign": ""
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "source": "p300_original_version_lookup",
+  "test_index": 8,
+  "test_label": "300P DE · regionale P01 / Nutzer-D03 · nur FOC",
+  "endpoint": "v5/ota/checkupdate",
+  "vehicle_identity_changed": false,
+  "vehicle_sn_sha256": "<REDACTED>",
+  "declared_versions": [
+    {
+      "devicetype": "FOC",
+      "soft_version": "KBE38D03",
+      "hard_version": "KBE38P01"
+    }
+  ],
+  "hardware_override_in_http_only": true,
+  "trans_encryption": "2",
+  "device_assign": "FOC",
+  "manually_declared_versions": true,
+  "version_evidence": "DE software from direct 300P owner report; regional P01 hardware inference; FOC-only metadata query.",
+  "bluetooth_used": false,
+  "scooter_write": false,
+  "firmware_transfer": false,
+  "parameters_without_vehicle_sn": {
+    "devices": [
+      {
+        "devicetype": "FOC",
+        "soft_version": "KBE38D03",
+        "hard_version": "KBE38P01"
+      }
+    ],
+    "trans_encryption": "2",
+    "device_assign": "FOC"
+  }
+}

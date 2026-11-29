@@ -1,0 +1,50 @@
+{
+  "data": {
+    "items": [
+      {
+        "devicetype": "FOC",
+        "hasnew": false,
+        "devicetype_name": "Motor Control Unit",
+        "soft_version": "KBE38D03",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      },
+      {
+        "devicetype": "DB",
+        "hasnew": false,
+        "devicetype_name": "Dashboard",
+        "soft_version": "KBC38V05",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      },
+      {
+        "devicetype": "BMS",
+        "hasnew": false,
+        "devicetype_name": "Battery",
+        "soft_version": "K3D35V13",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      },
+      {
+        "devicetype": "ECU_BT",
+        "hasnew": false,
+        "devicetype_name": "Bluetooth",
+        "soft_version": "KBQ44V01",
+        "trans_encryption": 1,
+        "size": 0,
+        "url": "",
+        "md5": ""
+      }
+    ],
+    "updateid": ""
+  },
+  "desc": "Erfolg",
+  "status": 0,
+  "trace": "Erfolg"
+}

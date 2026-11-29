@@ -1,0 +1,52 @@
+{
+  "primary_300p_pair": {
+    "source_url": "https://device.report/m/89780c9ab7e26190dba04762335495ef789da22882cd612a4cbe7894e07cd48b.pdf",
+    "source_type": "manufacturer-submitted laboratory report, mirrored PDF",
+    "report_number": "GTSL2025070218F01",
+    "report_date": "2025-06-16",
+    "pages": [
+      5,
+      6
+    ],
+    "model": "KQi 300P",
+    "hardware_version": "KBE13P01",
+    "software_version": "KBE13D05",
+    "motor_power_w": 450,
+    "sample_scope": "Model-difference table in engineering-sample report; not proof that every production unit uses this pair",
+    "comparison_300x": {
+      "hardware": "KBE13M01",
+      "software": "KBE13D06"
+    },
+    "pdf_download_to_pc": "HTTP 403; online extracted PDF text available; no local original PDF included"
+  },
+  "de_owner_software": {
+    "source_url": "https://www.escooter-treff.de/threads/niu-kqi-300-p-x-firmware.19687/post-425988",
+    "source_type": "direct 300P owner statement",
+    "author": "kosta.dxs",
+    "date": "2025-02-14",
+    "software_version": "KBE38D03",
+    "hardware_version": null,
+    "limitation": "No screenshot or hardware value in that post; reported offered target KBE38J38 is expressly uncertain and not used as a verified release"
+  },
+  "eu_owner_software": {
+    "source_url": "https://www.reddit.com/r/ElectricScooters/comments/1jjqrd7",
+    "source_type": "reply to 300P firmware question",
+    "date": "2025-04-11",
+    "reported_text": "Kbe01do3",
+    "normalized_candidate": "KBE01D03",
+    "hardware_version": null,
+    "limitation": "Model, unmodified stock state and letter/number normalization not independently confirmed"
+  },
+  "derived_hardware": {
+    "KBE38P01": "DE-prefix projection from verified US P01 family; not independently found",
+    "KBE01P01": "EU-prefix projection from verified US P01 family; not independently found",
+    "KBE38P02": "Unverified DE/revision hypothesis",
+    "KBE13P02": "Unverified revision hypothesis",
+    "KBE01P02": "Unverified EU/revision hypothesis"
+  },
+  "scope": {
+    "vehicle_available": "User KQi 300X only",
+    "vehicle_identity_in_queries": "same own bound vehicle; no third-party serial numbers",
+    "changes_to_scooter": false
+  }
+}

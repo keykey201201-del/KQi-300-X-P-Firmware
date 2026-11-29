@@ -1,0 +1,14 @@
+{
+  "all_urls": [
+    "https://github.com/hjcday/KQi-300X-Firmware/raw/main/300X/DE/KBE38M02.bin",
+    "https://github.com/hjcday/KQi-300X-Firmware/raw/main/300X/EU/KBE01M02.bin",
+    "https://github.com/hjcday/KQi-300X-Firmware/raw/main/300X/US/KBE13M02.bin",
+    "https://github.com/mojomedia1812/KQi-300-X-P-Firmware/raw/refs/heads/main/300X/DE/KBE38M02.bin",
+    "https://github.com/mojomedia1812/KQi-300-X-P-Firmware/raw/refs/heads/main/300X/EU/KBE01M02.bin",
+    "https://github.com/mojomedia1812/KQi-300-X-P-Firmware/raw/refs/heads/main/300X/US/KBE13M02.bin",
+    "https://github.com/scooterhacking/niu_scooters/raw/main/KQI300/300X/DE/KBE38M02.bin",
+    "https://github.com/scooterhacking/niu_scooters/raw/main/KQI300/300X/EU/KBE01M02.bin",
+    "https://github.com/scooterhacking/niu_scooters/raw/main/KQI300/300X/US/KBE13M02.bin"
+  ],
+  "niu_urls": []
+}

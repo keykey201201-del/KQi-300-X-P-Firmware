@@ -1,0 +1,22 @@
+NIU Patch
+
+Installierbare Datei: NIU_Patch.apk
+Basis: lxckb9.apk, Version 4.8.12
+Angezeigter App-Name: NIU Patch
+Paketkennung: com.niu.lxckb9p
+
+Diese APK aktualisiert die bisherige NIU Parallel mit derselben Paketkennung
+und demselben Signaturschlüssel. Sie kann als Update über die vorhandene
+Parallel-App installiert werden; deren App-Daten und Anmeldung bleiben erhalten.
+Die offizielle NIU-App besitzt weiterhin ihre separate Paketkennung com.niu.manager.
+
+Gegenüber der bisherigen Parallel-APK wurde der Name im Android-Manifest
+geändert. Programmcode, Ressourcen und native Bibliotheken wurden beibehalten.
+Signatur und ZIP-Ausrichtung wurden geprüft.
+
+Weitere Kopie:
+<USER_HOME>\Downloads\NIU_Patch.apk
+
+Prüfbericht: NIU_Patch_verification.json
+Den bisherigen Signaturschlüssel im Ordner signing für spätere
+Updates dieser App aufbewahren.

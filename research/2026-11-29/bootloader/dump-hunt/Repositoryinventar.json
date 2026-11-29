@@ -1,0 +1,590 @@
+{
+  "date": "2026-11-29",
+  "method": "public GitHub GETs: default trees, branches, releases; no history-wide completeness claim",
+  "repositories": [
+    {
+      "repo": "BaesTheorem/niu-kqi",
+      "tree_sha": "2c6e9b12b1f66279c1932ee67c349ec331ae9928",
+      "tree_truncated": false,
+      "files": 59,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "Kris300P/KQi-300-X-P-Firmware",
+      "tree_sha": "dbe234e74df30c9ce4bdb943d7380210917987f5",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Kris300P/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Kris300P/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Kris300P/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "Laufbursche42/niu-unlock",
+      "tree_sha": "2d995704bb260595d61666ab7fd2b864f915033d",
+      "tree_truncated": false,
+      "files": 32,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "Laufbursche42/niu-update",
+      "tree_sha": "18d7980b9ee341a287030b5e9727b043c24697be",
+      "tree_truncated": false,
+      "files": 36,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "Liam300X/NIU-KQi-300-X-Firmware",
+      "tree_sha": "de1e80db171cab59ff6f896151b79dcdc79a5a51",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Liam300X/NIU-KQi-300-X-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Liam300X/NIU-KQi-300-X-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/Liam300X/NIU-KQi-300-X-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "MaximeGSI/KQi-300-X-P-Firmware",
+      "tree_sha": "b145c710397d0884b05b0112954e206bad9279c1",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/MaximeGSI/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/MaximeGSI/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/MaximeGSI/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "Meapsa/niu-kqi3-pro-hacking",
+      "tree_sha": "4d81f54be00f8a5f053ae11128fcdc52b2f68631",
+      "tree_truncated": false,
+      "files": 5,
+      "candidates": [
+        {
+          "path": "firmware_45kph.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2c1cd1d8b102aaef9c78b00c889f5c7b7dd045f3",
+          "size": 27608,
+          "url": "https://api.github.com/repos/Meapsa/niu-kqi3-pro-hacking/git/blobs/2c1cd1d8b102aaef9c78b00c889f5c7b7dd045f3"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "belveder79/NIUScooterHacking",
+      "tree_sha": "e7952cba259fba50cc37aef653579623475a61ca",
+      "tree_truncated": false,
+      "files": 11,
+      "candidates": [
+        {
+          "path": "prebuilts/tasmota32-ulp.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e6fb808978db0b49649a8eb5b729cbff00bb2d38",
+          "size": 2135632,
+          "url": "https://api.github.com/repos/belveder79/NIUScooterHacking/git/blobs/e6fb808978db0b49649a8eb5b729cbff00bb2d38"
+        },
+        {
+          "path": "prebuilts/tasmota32.factory-ulp.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "26f75ac1d06395815fd29b6da2b49ebd7c393a55",
+          "size": 3053136,
+          "url": "https://api.github.com/repos/belveder79/NIUScooterHacking/git/blobs/26f75ac1d06395815fd29b6da2b49ebd7c393a55"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "bryanjonas/ScooterHacking",
+      "tree_sha": "30cf3f2953538becd85abe9615cbae0e90a4ffc0",
+      "tree_truncated": false,
+      "files": 29,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "ciarkazz/KQi-300-X-P-Firmware",
+      "tree_sha": "81d36cf6717061bffd4b85dc6ce9cb7091cba9cf",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/ciarkazz/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/ciarkazz/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/ciarkazz/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "gamalnibras-source/KQi-300-X-P-Firmware",
+      "tree_sha": "dbe234e74df30c9ce4bdb943d7380210917987f5",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/gamalnibras-source/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/gamalnibras-source/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/gamalnibras-source/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "hjcday/KQi-300-X-P-Firmware",
+      "tree_sha": "dbe234e74df30c9ce4bdb943d7380210917987f5",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hjcday/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hjcday/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hjcday/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "hoshpac/KQi-300-X-P-Firmware",
+      "tree_sha": "dbe234e74df30c9ce4bdb943d7380210917987f5",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hoshpac/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hoshpac/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/hoshpac/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "jerridev/300X-US",
+      "tree_sha": "634216711d2543c9c3d80da77f9c5ca129199e25",
+      "tree_truncated": false,
+      "files": 5,
+      "candidates": [
+        {
+          "path": "KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/jerridev/300X-US/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/jerridev/300X-US/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "liamrabetian/KQi-300-X-P-Firmware",
+      "tree_sha": "dbe234e74df30c9ce4bdb943d7380210917987f5",
+      "tree_truncated": false,
+      "files": 7,
+      "candidates": [
+        {
+          "path": "300X/DE/KBE38M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "888683d14b46b021acd088686879d3d542909693",
+          "size": 29696,
+          "url": "https://api.github.com/repos/liamrabetian/KQi-300-X-P-Firmware/git/blobs/888683d14b46b021acd088686879d3d542909693"
+        },
+        {
+          "path": "300X/EU/KBE01M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a254185da95a59247f20cb7d482ef92040cbf85f",
+          "size": 29696,
+          "url": "https://api.github.com/repos/liamrabetian/KQi-300-X-P-Firmware/git/blobs/a254185da95a59247f20cb7d482ef92040cbf85f"
+        },
+        {
+          "path": "300X/US/KBE13M02.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446",
+          "size": 29696,
+          "url": "https://api.github.com/repos/liamrabetian/KQi-300-X-P-Firmware/git/blobs/a35c2d5b48bcc79e19b56a7fdbcdc805d74a0446"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "m67206444-afk/niu-kqi-300x-guide",
+      "tree_sha": "8d56885c8148af6dcadbd05b1ee2a0c1c45c30dd",
+      "tree_truncated": false,
+      "files": 178,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "claude/epic-fermi-wa8avq",
+        "main"
+      ],
+      "additional_branch_candidates": [
+        {
+          "branch": "claude/epic-fermi-wa8avq",
+          "candidates": [],
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repo": "scooterhacking/niu_scooters",
+      "tree_sha": "c3fe07771c701cfd8f53d4a8f2c0fc01c7497f40",
+      "tree_truncated": false,
+      "files": 25,
+      "candidates": [
+        {
+          "path": "KQI2/Pro/DE/OTA_NIU_K2E38J23_20KPH_Pro_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "42eab561aeaabb1fa213823a7b82fb7074910e07",
+          "size": 27544,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/42eab561aeaabb1fa213823a7b82fb7074910e07"
+        },
+        {
+          "path": "KQI2/Pro/EU/OTA_NIU_K2E01J23_25KPH_Pro_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a0d115f01a327e3495767b1c2a147617e76b8bba",
+          "size": 27956,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/a0d115f01a327e3495767b1c2a147617e76b8bba"
+        },
+        {
+          "path": "KQI2/Pro/US/OTA_NIU_K2E13J23_28KPH_Pro_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "00d943a61fbbefc7610268285caa47f26e21d91c",
+          "size": 27956,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/00d943a61fbbefc7610268285caa47f26e21d91c"
+        },
+        {
+          "path": "KQI3/Max/DE/OTA_NIU_K3E38J23_21KPH_MAX_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7bd98712c7d96ffda4b05edc278828e50df333b2",
+          "size": 27412,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/7bd98712c7d96ffda4b05edc278828e50df333b2"
+        },
+        {
+          "path": "KQI3/Max/EU/OTA_NIU_K3E01J23_25KPH_MAX_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "83a4d14761f37f357411384613802b3151a4f924",
+          "size": 27820,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/83a4d14761f37f357411384613802b3151a4f924"
+        },
+        {
+          "path": "KQI3/Max/US/OTA_NIU_K3E13J23_32KPH_MAX_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3945b749ef4b6b58641630e279e6b4b97297ce7b",
+          "size": 27792,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/3945b749ef4b6b58641630e279e6b4b97297ce7b"
+        },
+        {
+          "path": "KQI3/Pro/DE/OTA_NIU_K3E38J23_20KPH_Pro_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a21296a77154851c622eff0a5ec4b3f1b7ba7634",
+          "size": 27196,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/a21296a77154851c622eff0a5ec4b3f1b7ba7634"
+        },
+        {
+          "path": "KQI3/Pro/EU/OTA_NIU_K3E01J23_25KPH_Pro_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3505f8b0fc6371c3826b8bcf355c654ab79eb0b4",
+          "size": 27576,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/3505f8b0fc6371c3826b8bcf355c654ab79eb0b4"
+        },
+        {
+          "path": "KQI3/Pro/US/OTA_NIU_K3E13J23_32KPH_Pro_220718(1).bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "05f5d533e8f332a10394f0494494d83405ac52c0",
+          "size": 27608,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/05f5d533e8f332a10394f0494494d83405ac52c0"
+        },
+        {
+          "path": "KQI3/Sport/DE/OTA_NIU_K3E38J23_20KPH_Sport_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "caf7b11fdfa5df008bf23aeb013968cde5a91727",
+          "size": 27456,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/caf7b11fdfa5df008bf23aeb013968cde5a91727"
+        },
+        {
+          "path": "KQI3/Sport/EU/OTA_NIU_K3E01J23_25KPH_Sport_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e04531c2b0d9c81e7273f453e32b1bc072736c6b",
+          "size": 27836,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/e04531c2b0d9c81e7273f453e32b1bc072736c6b"
+        },
+        {
+          "path": "KQI3/Sport/US/OTA_NIU_K3E13J23_28KPH_Sport_220718.bin",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "fcdfc51e8e2c4a0532feecaa827188eaba0487cf",
+          "size": 27828,
+          "url": "https://api.github.com/repos/scooterhacking/niu_scooters/git/blobs/fcdfc51e8e2c4a0532feecaa827188eaba0487cf"
+        }
+      ],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    },
+    {
+      "repo": "zeeeeeelek/niu-kqi3-pro",
+      "tree_sha": "d37a07e702864763448aaf3f96caa27846f35cbb",
+      "tree_truncated": false,
+      "files": 1,
+      "candidates": [],
+      "release_assets": [],
+      "branches": [
+        "main"
+      ],
+      "additional_branch_candidates": [],
+      "errors": []
+    }
+  ],
+  "own_published_analysis_excluded": true,
+  "vehicle_access": false
+}
